@@ -1,0 +1,105 @@
+/* Design tokens — Ormoc DRRM Operations (v1.1 City palette)
+   Light blue for the page and selections, navy for text and primary actions, gray for
+   structure, orange as the brand accent (active marks, focus, seal rings).
+   White / Blue / Red stay reserved for the EOC activation level. The EOC Blue is a vivid
+   royal blue so it is never confused with the brand blues. Values are "R G B" triplets.
+   Contrast of every text and control pair is checked for WCAG 2.1 AA (light and dark). */
+:root {
+  --paper: 238 245 251;      /* #EEF5FB light-blue page wash */
+  --surface: 255 255 255;
+  --sunken: 227 235 242;     /* #E3EBF2 gray-blue wells and hover */
+  --ink: 19 40 61;           /* #13283D navy text */
+  --muted: 81 96 110;        /* #51606E gray secondary text (5.9:1 on paper) */
+  --line: 201 213 224;       /* #C9D5E0 dividers */
+  --action: 15 61 102;       /* #0F3D66 navy primary button */
+  --on-action: 255 255 255;
+  --sky: 47 134 200;         /* #2F86C8 light-blue brand (marks, icons) */
+  --sky-soft: 220 238 251;   /* #DCEEFB selected and highlighted rows */
+  --accent: 214 104 18;      /* #D66812 orange accent for active marks (3:1+ on white) */
+  --accent-bright: 240 122 26; /* #F07A1A decorative orange (rings, stripes; never text) */
+  --accent-ink: 168 74 5;    /* #A84A05 orange text, when orange must be read */
+  --accent-soft: 252 232 216;  /* #FCE8D8 soft orange fill (EOC capability 'largely unmet' chip, ADR-035) */
+  --on-strong: 255 255 255;  /* text on ok / warn / bad / info fills */
+  --on-level: 255 255 255;   /* text on the Blue and Red level bands */
+  --scrim: 7 22 38;          /* dialog backdrop (navy) */
+  --focus: 209 96 12;        /* #D1600C orange focus ring */
+
+  --ok: 11 112 70;   --ok-soft: 221 242 231;
+  --warn: 122 86 0;  --warn-soft: 251 240 211;   /* ochre, kept apart from the brand orange */
+  --bad: 180 35 24;  --bad-soft: 252 231 229;
+  --info: 31 100 168; --info-soft: 223 237 250;
+
+  --lvl-white: 255 255 255;  --lvl-white-ink: 19 40 61;
+  --lvl-blue: 30 63 194;     /* #1E3FC2 EOC Blue */
+  --lvl-red: 177 30 22;      /* #B11E16 EOC Red */
+
+  /* RACI board (1.19, ADR-033): R navy blue, A dark green, C gold, I white. Reserved for RACI duty chips.
+     Text on R/A/C fills is --raci-on-strong; the I chip uses --raci-i-ink and a --line border. All pairs pass WCAG 2.1 AA. */
+  --raci-r: 29 78 137;       /* #1D4E89 navy blue - Responsible */
+  --raci-a: 15 90 60;        /* #0F5A3C dark green - Accountable */
+  --raci-c: 138 109 0;       /* #8A6D00 gold - Consulted */
+  --raci-i: 255 255 255;     /* white - Informed */
+  --raci-on-strong: 255 255 255;
+  --raci-i-ink: 19 40 61;
+
+  /* Maturity: one light-to-dark blue ramp (magnitude, not status). */
+  --mat-0: 227 235 242; --mat-1: 190 218 240; --mat-2: 122 180 224; --mat-3: 47 134 200; --mat-4: 15 61 102;
+  --backdrop-opacity: 0.09;
+  /* 1.17 (ADR-031): the four DRRM pillar accents for Library separators. Kept clear of the EOC alert colours. */
+  --pillar-prevention: 15 118 110; --pillar-prevention-soft: 221 242 239;
+  --pillar-preparedness: 146 100 8; --pillar-preparedness-soft: 251 240 211;
+  --pillar-response: 159 37 69; --pillar-response-soft: 251 229 235;
+  --pillar-recovery: 109 62 168; --pillar-recovery-soft: 239 230 251;
+  color-scheme: light;
+}
+/* Dark: by device setting unless the person chose Light, or always when they chose Dark (ThemeProvider). */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --paper: 10 22 34; --surface: 17 34 58; --sunken: 24 45 72;
+    --ink: 230 238 246; --muted: 162 179 196; --line: 37 64 95;
+    --action: 140 200 242; --on-action: 10 22 34;
+    --sky: 120 186 238; --sky-soft: 22 52 84;
+    --accent: 255 148 70; --accent-bright: 255 148 70; --accent-ink: 255 168 104; --accent-soft: 74 42 14;
+    --focus: 255 148 70; --scrim: 0 0 0;
+    --on-strong: 10 22 34;   /* status fills are light in dark mode, so their text is dark */
+    --ok: 95 207 151;  --ok-soft: 18 58 42;
+    --warn: 242 192 96; --warn-soft: 61 48 16;
+    --bad: 255 138 126; --bad-soft: 69 32 29;
+    --info: 141 190 245; --info-soft: 22 48 79;
+    --lvl-white: 17 34 58; --lvl-white-ink: 230 238 246;
+    --lvl-blue: 46 85 224; --lvl-red: 196 42 32;
+    --raci-r: 127 168 224; --raci-a: 95 191 149; --raci-c: 227 185 78; --raci-i: 230 238 246;
+    --raci-on-strong: 10 22 34; --raci-i-ink: 10 22 34;
+    --mat-0: 37 64 95; --mat-1: 33 82 128; --mat-2: 47 120 180; --mat-3: 92 164 225; --mat-4: 160 210 246;
+    --backdrop-opacity: 0.14;
+    --pillar-prevention: 94 208 196; --pillar-prevention-soft: 16 52 48;
+    --pillar-preparedness: 242 192 96; --pillar-preparedness-soft: 61 48 16;
+    --pillar-response: 244 148 172; --pillar-response-soft: 66 24 38;
+    --pillar-recovery: 196 160 250; --pillar-recovery-soft: 43 31 66;
+    color-scheme: dark;
+  }
+}
+:root.dark {
+    --paper: 10 22 34; --surface: 17 34 58; --sunken: 24 45 72;
+    --ink: 230 238 246; --muted: 162 179 196; --line: 37 64 95;
+    --action: 140 200 242; --on-action: 10 22 34;
+    --sky: 120 186 238; --sky-soft: 22 52 84;
+    --accent: 255 148 70; --accent-bright: 255 148 70; --accent-ink: 255 168 104; --accent-soft: 74 42 14;
+    --focus: 255 148 70; --scrim: 0 0 0;
+    --on-strong: 10 22 34;   /* status fills are light in dark mode, so their text is dark */
+    --ok: 95 207 151;  --ok-soft: 18 58 42;
+    --warn: 242 192 96; --warn-soft: 61 48 16;
+    --bad: 255 138 126; --bad-soft: 69 32 29;
+    --info: 141 190 245; --info-soft: 22 48 79;
+    --lvl-white: 17 34 58; --lvl-white-ink: 230 238 246;
+    --lvl-blue: 46 85 224; --lvl-red: 196 42 32;
+    --raci-r: 127 168 224; --raci-a: 95 191 149; --raci-c: 227 185 78; --raci-i: 230 238 246;
+    --raci-on-strong: 10 22 34; --raci-i-ink: 10 22 34;
+    --mat-0: 37 64 95; --mat-1: 33 82 128; --mat-2: 47 120 180; --mat-3: 92 164 225; --mat-4: 160 210 246;
+    --backdrop-opacity: 0.14;
+    --pillar-prevention: 94 208 196; --pillar-prevention-soft: 16 52 48;
+    --pillar-preparedness: 242 192 96; --pillar-preparedness-soft: 61 48 16;
+    --pillar-response: 244 148 172; --pillar-response-soft: 66 24 38;
+    --pillar-recovery: 196 160 250; --pillar-recovery-soft: 43 31 66;
+    color-scheme: dark;
+  }
