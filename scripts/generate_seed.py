@@ -868,6 +868,11 @@ def main():
                                  label=CONSOLIDATED_LABEL, body_md=path.read_text(encoding='utf-8'),
                                  change_note=f'Loaded from reference/moo/consolidated/{fname} (split from MOO_Consolidated_v1.0.md, 12 Nov 2026)',
                                  status='draft'))
+    # Chapter 1 v1.3 (24 Dec 2026): loaded after the consolidated text, so it is the newest draft of the chapter.
+    consolidated.append(dict(id=uid('docver', 'MOO Ch.1', 'v1.3 working draft'), document_id=uid('doc', 'MOO Ch.1'),
+                             label='v1.3 working draft', body_md=(ROOT / 'reference' / 'moo' / 'MOO_Ch1_v1.3.md').read_text(encoding='utf-8'),
+                             change_note='Current CDRRMO arrangement, key terms, clusters and EOC, OpCen and field handover (24 Dec 2026)',
+                             status='draft'))
     for d in docs:
         if d['kind'] == 'chapter' and d['status'] != 'superseded' and d['id'] != uid('doc', 'MOO Ch.0'):
             n = sum(1 for x in docs if x['parent_id'] == d['id'] and x['status'] != 'superseded')
