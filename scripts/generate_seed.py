@@ -868,11 +868,12 @@ def main():
                                  label=CONSOLIDATED_LABEL, body_md=path.read_text(encoding='utf-8'),
                                  change_note=f'Loaded from reference/moo/consolidated/{fname} (split from MOO_Consolidated_v1.0.md, 12 Nov 2026)',
                                  status='draft'))
-    # Chapter 1 v1.3 (24 Dec 2026): loaded after the consolidated text, so it is the newest draft of the chapter.
-    consolidated.append(dict(id=uid('docver', 'MOO Ch.1', 'v1.3 working draft'), document_id=uid('doc', 'MOO Ch.1'),
-                             label='v1.3 working draft', body_md=(ROOT / 'reference' / 'moo' / 'MOO_Ch1_v1.3.md').read_text(encoding='utf-8'),
-                             change_note='Current CDRRMO arrangement, key terms, clusters and EOC, OpCen and field handover (24 Dec 2026)',
-                             status='draft'))
+    # 24 Dec 2026: Chapter 1 and 2 v1.3, loaded after the consolidated text so each is the newest draft of its chapter.
+    out['_new_drafts'] = [dict(id=uid('docver', f'MOO Ch.{n}', 'v1.3 working draft'), document_id=uid('doc', f'MOO Ch.{n}'),
+                               label='v1.3 working draft', body_md=(ROOT / 'reference' / 'moo' / f'MOO_Ch{n}_v1.3.md').read_text(encoding='utf-8'),
+                               change_note=note, status='draft')
+                          for n, note in ((1, 'Current CDRRMO arrangement, key terms, clusters and EOC, OpCen and field handover (24 Dec 2026)'),
+                                          (2, 'Three-unit CDRRMO structure, stakeholder roles and unit mandates (24 Dec 2026)'))]
     for d in docs:
         if d['kind'] == 'chapter' and d['status'] != 'superseded' and d['id'] != uid('doc', 'MOO Ch.0'):
             n = sum(1 for x in docs if x['parent_id'] == d['id'] and x['status'] != 'superseded')
@@ -961,8 +962,9 @@ def main():
     write_sql(out)
     consolidated = out.pop('_consolidated_versions')
     out.pop('_late_codes'); out.pop('_late_ids')
+    drafts = out.pop('_new_drafts')
     newest = {}
-    for v in out['moo_versions'] + consolidated:  # loaded in order, so the last one per document is the newest
+    for v in out['moo_versions'] + consolidated + drafts:  # loaded in order, so the last one per document is the newest
         newest[v['document_id']] = v
     out['moo_versions'] = list(newest.values())
     (ROOT / 'src' / 'data').mkdir(parents=True, exist_ok=True)
@@ -1210,6 +1212,15 @@ def write_late(o, part_dir):
                     'begin;\n\n' + preflight_docs(text, doc_ids) + text + 'commit;\n')
             (part_dir / f'41{letter}_{name}.sql').write_text(body)
     print(f'late parts: {n} (41a-41{chr(96 + n)})')
+    for old in part_dir.glob('42?_*.sql'):
+        old.unlink()
+    drafts = _pack(version_statements(o['_new_drafts']))
+    for i, part in enumerate(drafts):
+        text = ''.join(t for _, t in part)
+        body = (HEADER + f'-- Part 42{chr(97 + i)} ({i + 1} of {len(drafts)}): Chapter 1 and 2 v1.3 drafts.\n'
+                '-- Run after parts 01 to 41. A part can be run again safely.\n'
+                'begin;\n\n' + preflight_docs(text, doc_ids) + text + 'commit;\n')
+        (part_dir / f'42{chr(97 + i)}_chapter_drafts.sql').write_text(body)
 
 
 def write_sql(o):
@@ -1220,7 +1231,7 @@ def write_sql(o):
     cons = template_statements([r for r in o['form_templates'] if r['code'] in late],
                                [r for r in o['protocol_templates'] if r['code'] in late],
                                [r for r in o['protocol_steps'] if r['template_id'] in o['_late_ids']])
-    cons += version_statements(o['_consolidated_versions'])
+    cons += version_statements(o['_consolidated_versions']) + version_statements(o['_new_drafts'])
     (seed_dir / 'seed.sql').write_text(HEADER + 'begin;\n\n' + ''.join(t for _, t in st + cons) + 'commit;\n')
 
     # Pack statements into parts, in order (parents before children).
