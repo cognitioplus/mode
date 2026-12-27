@@ -14,6 +14,7 @@ import { Sheet } from '@/components/Sheet';
 import { useToast } from '@/components/Toast';
 import type { MooVersion } from '@/types';
 import { Markdown } from './Markdown';
+import { VisualEditor } from './VisualEditor';
 import { CORRECTION_ROLES, CorrectionSheet, CorrectionsLog } from './Corrections';
 import { DOC_STATUS } from './labels';
 import { APPROVAL, StatusBadge } from '@/components/StatusBadge';
@@ -46,7 +47,18 @@ export function DocumentPage() {
   const current = versions.find((v) => v.id === doc.current_version_id);
   const shown = versions.find((v) => v.id === viewId) ?? (isAuthor || canCorrect ? versions[0] : current) ?? current;
 
+  // Unsaved typing is kept on this device, so it survives closing the app, online or offline.
+  const keepKey = `mode-edit:${doc.id}`;
+  const change = (next: NonNullable<typeof edit>) => {
+    setEdit(next);
+    try { localStorage.setItem(keepKey, JSON.stringify(next)); } catch { /* storage full or blocked: Save draft still works */ }
+  };
+  const forget = () => { try { localStorage.removeItem(keepKey); } catch { /* nothing to clear */ } };
   const startEdit = () => {
+    try {
+      const kept = localStorage.getItem(keepKey);
+      if (kept) { setEdit(JSON.parse(kept)); toast('Restored your unsaved changes'); return; }
+    } catch { /* start from the newest version */ }
     const base = versions[0];
     const n = versions.length;
     setEdit({ label: `v0.${n + 1} draft`, body: base?.body_md ?? `# ${doc.code} ${doc.title}\n`, note: '' });
@@ -55,7 +67,7 @@ export function DocumentPage() {
     if (!edit) return;
     const v: MooVersion & { _new: true } = { _new: true, id: uuid(), document_id: doc.id, label: edit.label.trim(), body_md: edit.body, change_note: edit.note.trim() || null, status: 'draft', version: 1 };
     await save('moo_versions', v, `New version of ${doc.code}`);
-    setEdit(null); setViewId(v.id); toast('Draft saved');
+    forget(); setEdit(null); setViewId(v.id); toast('Draft saved');
   };
   const setStatus = async (v: MooVersion, status: MooVersion['status']) => {
     await save('moo_versions', { ...v, status, review_note: reviewNote.trim() || v.review_note || null }, `${status === 'approved' ? 'Approve' : status === 'in_review' ? 'Submit' : 'Return'} ${doc.code} ${v.label}`);
@@ -129,11 +141,11 @@ export function DocumentPage() {
       </div>
       {correcting && versions[0] && <CorrectionSheet open={correcting} onClose={() => setCorrecting(false)} doc={doc} base={versions[0]} />}
       <Sheet open={!!edit} onClose={() => setEdit(null)} title={`New version of ${doc.code}`}
-        footer={<><Button tip="Close without saving" variant="secondary" onClick={() => setEdit(null)}>Cancel</Button><Button tip="Save as a draft version" disabled={!edit?.label.trim()} onClick={persist}>Save draft</Button></>}>
+        footer={<><Button tip="Close without saving" variant="secondary" onClick={() => setEdit(null)}>Cancel</Button><Button variant="secondary" tip="Throw away your unsaved changes" onClick={() => { if (window.confirm('Discard your unsaved changes?')) { forget(); setEdit(null); } }}>Discard</Button><Button tip="Save as a draft version" disabled={!edit?.label.trim()} onClick={persist}>Save draft</Button></>}>
         {edit && <>
-          <Field label="Version label">{(fid) => <Input id={fid} value={edit.label} onChange={(e) => setEdit({ ...edit, label: e.target.value })} />}</Field>
-          <Field label="Text" hint="Markdown: # heading, ## subheading, - list item, **bold**.">{(fid, d) => <Textarea id={fid} aria-describedby={d} rows={16} className="font-sans" value={edit.body} onChange={(e) => setEdit({ ...edit, body: e.target.value })} />}</Field>
-          <Field label="What changed" optional>{(fid) => <Input id={fid} value={edit.note} onChange={(e) => setEdit({ ...edit, note: e.target.value })} />}</Field>
+          <Field label="Version label">{(fid) => <Input id={fid} value={edit.label} onChange={(e) => change({ ...edit, label: e.target.value })} />}</Field>
+          <VisualEditor value={edit.body} onChange={(body) => change({ ...edit, body })} />
+          <Field label="What changed" optional>{(fid) => <Input id={fid} value={edit.note} onChange={(e) => change({ ...edit, note: e.target.value })} />}</Field>
         </>}
       </Sheet>
     </div>
