@@ -888,6 +888,24 @@ select tests.expect_ok('staff withdraw a designation',
 select tests.expect_error('a withdrawn designation stays on record',
   $$update public.eoc_designations set status = 'approved' where id = 'd0000000-0000-0000-0000-000000000002'$$, '42501');
 select tests.expect_eq('depth view counts it', (select approved::text || '/' || two_deep::text from public.v_eoc_depth where code = 'EOC-MGR'), '1/false');
+-- Chapter 2 v1.3: staffing interface and designation register
+select tests.expect_ok('EOC staff record the written designation, source, training and availability',
+  $$insert into public.eoc_designations (id, position_id, rank, designee_position, status, staff_source, designation_ref, training, availability, valid_until) values
+    ('d0000000-0000-0000-0000-000000000003', (select id from public.eoc_positions where code = 'LOG-CHIEF'), 1, 'GSO supply officer', 'approved',
+     'city_augmentee', 'Office Order No. 1, s. 2027', 'ICS 100', 'Day shift', current_date)$$);
+select tests.expect_eq('depth view counts the written designation', (select has_primary::text || '/' || written::text from public.v_eoc_depth where code = 'LOG-CHIEF'), 'true/1');
+select tests.expect_error('an unknown staff source is refused',
+  $$update public.eoc_designations set staff_source = 'friend' where id = 'd0000000-0000-0000-0000-000000000003'$$, '23514');
+select tests.expect_ok('the designation period ends', $$update public.eoc_designations set valid_from = current_date - 9, valid_until = current_date - 1 where id = 'd0000000-0000-0000-0000-000000000003'$$);
+select tests.expect_eq('an expired written designation no longer counts', (select approved::text || '/' || written::text from public.v_eoc_depth where code = 'LOG-CHIEF'), '0/0');
+select tests.expect_rows('all six barangay desks report to the situation unit', $$select count(*) from public.eoc_positions where code like 'BRGY-D%' and reports_to = 'PLAN-SIT'$$, 6);
+select tests.expect_rows('25 seats a shift at Red besides the cluster desks (Ch.2 sec. 10.1)', $$select count(*) from public.eoc_positions where is_active and section <> 'cluster_desk'$$, 25);
+select tests.expect_rows('eleven City clusters, each with its desk', $$select count(*) from public.response_clusters c join public.eoc_positions p on p.cluster_code = c.code and p.code = 'DESK-' || c.code$$, 11);
+select tests.expect_rows('WASH has the state of Health in every plan', $$select count(*) from public.cp_activation_items h left join public.cp_activation_items w
+  on w.plan_id = h.plan_id and w.item_kind = 'cluster' and w.item_code = 'WASH' and w.state = h.state and w.min_level = h.min_level
+  where h.item_kind = 'cluster' and h.item_code = 'HEALTH' and w.id is null$$, 0);
+select tests.expect_rows('no form still lists WASH inside Health', $$select count(*) from public.form_templates where schema::text like '%Health (WASH%'$$, 0);
+select tests.expect_rows('every EOC position but command staff has its Table 2.6 source', $$select count(*) from public.eoc_positions where section <> 'command_staff' and (staffing_source is null or designation_control is null)$$, 0);
 
 select tests.login('00000000-0000-0000-0000-000000000013');  -- EOC staff
 select tests.expect_error('EOC staff cannot activate a plan',
@@ -1464,10 +1482,10 @@ select tests.expect_eq('the typhoon plan covers tropical cyclone, storm surge an
   (select array_to_string(hazard_codes, ',') from public.contingency_plans where code = 'CP-FLOOD-LUNOP'), 'tropical_cyclone,storm_surge,flood');
 select tests.expect_eq('the earthquake plan also covers tsunami',
   (select ('tsunami' = any (hazard_codes))::text from public.contingency_plans where code = 'CP-EARTHQUAKE'), 'true');
-select tests.expect_eq('flash flood: SRR and CCCM lead, Health and FNFI on standby',
+select tests.expect_eq('flash flood: SRR and CCCM lead, Health, WASH and FNFI on standby',
   (select string_agg(i.item_code || ':' || i.state, ' ' order by i.item_code) from public.cp_activation_items i
      join public.contingency_plans p on p.id = i.plan_id where p.code = 'CP-FLASHFLOOD' and i.item_kind = 'cluster'),
-  'CCCM:lead FNFI:standby HEALTH:standby SRR:lead');
+  'CCCM:lead FNFI:standby HEALTH:standby SRR:lead WASH:standby');
 select tests.expect_eq('flash flood CCCM is anchored on the CSWD districts and the City centres',
   (select (i.note like '%six CSWD districts%' and i.note like '%Dolores (District 1)%')::text from public.cp_activation_items i
      join public.contingency_plans p on p.id = i.plan_id where p.code = 'CP-FLASHFLOOD' and i.item_code = 'CCCM'), 'true');

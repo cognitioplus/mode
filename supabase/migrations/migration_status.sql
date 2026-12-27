@@ -97,6 +97,8 @@ from (values
                                                       (select attnum from pg_attribute where attrelid = to_regclass('public.barangays') and attname = 'district_id'))
                                                       like 'CSWD social-welfare district%', false)),
   ('20261128004100_bmap_validation',          exists (select 1 from pg_proc
-                                                      where proname = 'verify_review_evidence' and pronamespace = 'public'::regnamespace))
+                                                      where proname = 'verify_review_evidence' and pronamespace = 'public'::regnamespace)),
+  ('20261227004200_ch2_eoc_staffing',         exists (select 1 from pg_attribute
+                                                      where attrelid = to_regclass('public.response_clusters') and attname = 'reporting_schedule' and not attisdropped))
 ) as m(migration, present)
 order by m.migration;

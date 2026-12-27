@@ -548,14 +548,15 @@ def eoc_structure_sql():
     out += [',\n'.join(rows), 'on conflict (code) do nothing;', '',
             'insert into public.cp_activation_items (id, plan_id, item_kind, item_code, state, min_level, note) values',
             ',\n'.join(items), 'on conflict (plan_id, item_kind, item_code) do nothing;', '',
-            'insert into public.eoc_positions (id, code, title, section, min_level, cluster_code, sort) values',
-            ',\n'.join(f"({lit(uid('eocpos', c))}::uuid, {lit(c)}, {lit(t)}, {lit(sec)}, '{lv}', {lit(cl)}, {k})"
+            'insert into public.eoc_positions (id, code, title, section, min_level, cluster_code, sort, required_depth, reports_to, staffing_source, designation_control) values',
+            ',\n'.join(f"({lit(uid('eocpos', c))}::uuid, {lit(c)}, {lit(t)}, {lit(sec)}, '{lv}', {lit(cl)}, {k}, {2 if c in E.SUPPORT_SEATS else 3}, "
+                        f"{lit(E.REPORTS_TO.get(c))}, {lit(E.STAFFING_BY_CODE.get(c) or E.STAFFING.get(sec, (None, None))[0])}, {lit(E.STAFFING.get(sec, (None, None))[1])})"
                         for k, (c, t, sec, lv, cl) in enumerate(E.POSITIONS, 1)),
             'on conflict (code) do nothing;', '',
-            'insert into public.barangay_clusters (id, code, name, is_pilot, pilot_from, pilot_to, note) values',
+            'insert into public.barangay_clusters (id, code, name, is_pilot, pilot_from, pilot_to, note, backup_comms) values',
             ',\n'.join(f"({lit(uid('bcluster', c))}::uuid, {lit(c)}, {lit(n)}, {lit(p)}, "
                         f"{lit('2027-06-01' if p else None)}::date, {lit('2027-11-30' if p else None)}::date, "
-                        f"{lit('Pilot cluster, June-November 2027 (MOO Ch.2 sec. 10.2)' if p else None)})"
+                        f"{lit('Pilot cluster, June-November 2027 (Manual Ch.2 sec. 10.2)' if p else None)}, {lit(E.BACKUP_COMMS.get(c))})"
                         for c, n, p in E.BRGY_CLUSTERS),
             'on conflict (code) do nothing;', '']
     tagrows = []
@@ -573,7 +574,10 @@ def eoc_structure_sql():
             '  hazard_tags = case when b.hazard_tags = \'{}\' then v.tags else b.hazard_tags end,',
             f'  hazard_tag_source = coalesce(b.hazard_tag_source, {lit(E.TAG_SOURCE)})',
             'from (values', ',\n'.join(tagrows), ') as v(nm, cluster, tags)',
-            "where regexp_replace(lower(regexp_replace(b.name, '\\s*\\(.*\\)', '')), '[^a-z0-9]', '', 'g') = v.nm;", '']
+            "where regexp_replace(lower(regexp_replace(b.name, '\\s*\\(.*\\)', '')), '[^a-z0-9]', '', 'g') = v.nm;", '',
+            '-- The other barangays: the clusters follow the six CSWD districts (20261123000100). A cluster set in the app is kept.',
+            "update public.barangays b set cluster_id = c.id from public.barangay_clusters c",
+            " where b.cluster_id is null and c.code = 'D' || b.district_id;", '']
     p = E.EOC_POINT
     out += ['insert into public.geo_reference_points (id, code, name, kind, lat, lng, altitude_m, source, note, vault_document_id)',
             f"select {lit(uid('geopoint', p['code']))}::uuid, {lit(p['code'])}, {lit(p['name'])}, {lit(p['kind'])}, {p['lat']}, {p['lng']}, "

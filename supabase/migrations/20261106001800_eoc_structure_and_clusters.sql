@@ -1,7 +1,7 @@
 -- =============================================================================
 -- 1.9.0 (6 Nov 2026) - EOC structure, contingency-plan clustering, barangay clusters (ADR-017).
 --
--- MOO Ch.1 sec. 6.3 (Figures 1.3-1.4, Table 1.4) and Ch.2 sec. 10.1-10.2 (Annex 2-D):
+-- Manual Ch.1 v1.3 sec. 6.3 (Figures 1.6-1.7, Table 1.12) and Ch.2 v1.3 sec. 10-10.2 (Tables 2.6-2.7, Annex 2-D):
 -- 1. Response clusters: the City's clusters, aligned to the national cluster approach,
 --    each with a lead office. Edited by the CDRRMO Head.
 -- 2. Contingency plans and their activation sets: each plan lists the clusters and EOC
@@ -18,8 +18,17 @@
 --
 -- Supports MR-07 (EOC operations), MR-08 (response clusters), MR-09 (staffing),
 -- MR-11 (barangay interface). Indicators B1.4, B4.1, B4.2, B4.4, B6.1, A8.5, B5.2, A7.3.
--- Safe to run again.
+-- Changed since by 20261118003500 (roster edited directly), 20261128004000 (level change, plan activation) and
+-- 20261227004200 (Chapter 2 v1.3 staffing). Do NOT run this file again after those: it would put the old rules back.
+-- The check below stops that. It does nothing on a new database.
 -- =============================================================================
+
+do $$ begin
+  if exists (select 1 from pg_proc where pronamespace = 'app'::regnamespace and proname = 'guard_eoc_designation'
+               and prosrc like '%roster edits are direct%') then
+    raise exception '20261106001800 is already applied and newer migrations replaced parts of it. Nothing was changed. Run 20261227004200_ch2_eoc_staffing.sql instead.';
+  end if;
+end $$;
 
 -- ---------------------------------------------------------------- 1. response clusters
 -- Re-run safety (1.9.0 fix, 6 Nov 2026): app.track() from the core migration creates its triggers without
