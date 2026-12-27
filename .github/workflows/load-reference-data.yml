@@ -68,25 +68,41 @@ jobs:
           fi
           echo "Target: $TARGET; ref: $REF; check only: $CHECK_ONLY"
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Postgres client
         run: command -v psql >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q postgresql-client; }
 
       - name: Load
         env:
-          SUPABASE_DB_URL: ${{ inputs.target == 'production' && secrets.SUPABASE_DB_URL_PRODUCTION || secrets.SUPABASE_DB_URL_TRAINING }}
-          SECRET_NAME: ${{ inputs.target == 'production' && 'SUPABASE_DB_URL_PRODUCTION' || 'SUPABASE_DB_URL_TRAINING' }}
+          # Both are passed and the script picks one. An "a && b || c" expression would silently fall back to
+          # the training database when the production secret is not set.
+          URL_PRODUCTION: ${{ secrets.SUPABASE_DB_URL_PRODUCTION }}
+          URL_TRAINING: ${{ secrets.SUPABASE_DB_URL_TRAINING }}
+          PRODUCTION_REF: jmctsspadywjcbbqwweh
+          TARGET: ${{ inputs.target }}
           CHECK_ONLY: ${{ inputs.check_only }}
           IAT_UPDATE: ${{ inputs.iat_update }}
           APPLY_MIGRATIONS: ${{ inputs.apply_migrations }}
           PGSSLMODE: require
           PGCONNECT_TIMEOUT: '20'
         run: |
+          if [ "$TARGET" = production ]; then
+            SECRET_NAME=SUPABASE_DB_URL_PRODUCTION; SUPABASE_DB_URL="$URL_PRODUCTION"
+          else
+            SECRET_NAME=SUPABASE_DB_URL_TRAINING; SUPABASE_DB_URL="$URL_TRAINING"
+          fi
           if [ -z "$SUPABASE_DB_URL" ]; then
             echo "::error::Repository secret $SECRET_NAME is not set (Settings -> Secrets and variables -> Actions)."
             exit 1
           fi
+          # Never load the wrong project: the project ref is part of the connection string.
+          case "$TARGET:$SUPABASE_DB_URL" in
+            production:*"$PRODUCTION_REF"*) ;;
+            production:*) echo "::error::$SECRET_NAME is not the City production project ($PRODUCTION_REF)."; exit 1 ;;
+            training:*"$PRODUCTION_REF"*) echo "::error::$SECRET_NAME points at the production project ($PRODUCTION_REF)."; exit 1 ;;
+          esac
+          export SUPABASE_DB_URL
           args=()
           [ "$CHECK_ONLY" = true ] && args+=(--check-only)
           [ "$IAT_UPDATE" = true ] || args+=(--no-iat-update)

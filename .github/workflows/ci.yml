@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
@@ -14,8 +17,8 @@ jobs:
     name: Typecheck
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: 26
           cache: npm
@@ -26,8 +29,8 @@ jobs:
     name: Unit tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: 26
           cache: npm
@@ -38,20 +41,19 @@ jobs:
     name: Build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: 26
           cache: npm
       - run: npm ci --no-audit --no-fund
-      # CI-only placeholder values: they must only satisfy the format check in
-      # src/lib/envCheck.ts. Never put the real project keys here.
-      - name: Placeholder environment
-        run: |
-          KEY=$(python3 -c "import base64,json; b=lambda o: base64.urlsafe_b64encode(json.dumps(o).encode()).decode().rstrip('='); print(b({'alg':'none'})+'.'+b({'role':'anon'})+'.ci')")
-          printf 'VITE_SUPABASE_URL=https://ci-build-placeholder.supabase.co\nVITE_SUPABASE_PUBLISHABLE_KEY=%s\n' "$KEY" > .env
+      # The City project's address and publishable key. Both are public by design (every browser that
+      # opens MODE downloads them; RLS protects the data). Never put a secret (sb_secret_...) key here.
       - run: npm run build
-      - uses: actions/upload-artifact@v4
+        env:
+          VITE_SUPABASE_URL: https://jmctsspadywjcbbqwweh.supabase.co
+          VITE_SUPABASE_PUBLISHABLE_KEY: sb_publishable_h5PAp3kkdTexb1HEiacFrg_U4u8PHLB
+      - uses: actions/upload-artifact@v6
         with:
           name: dist
           path: dist
@@ -77,7 +79,16 @@ jobs:
       PGUSER: postgres
       PGPASSWORD: postgres
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+      # Renaming this 4 MB file in GitHub's web editor once emptied it, which failed later with a confusing
+      # foreign-key error. Say plainly what is wrong instead.
+      - name: seed.sql is not empty
+        run: |
+          size=$(wc -c < supabase/seed/seed.sql)
+          if [ "$size" -lt 1000000 ]; then
+            echo "::error file=supabase/seed/seed.sql::seed.sql is only $size bytes. Restore it, or run npm run seed:generate."
+            exit 1
+          fi
       - run: npm run test:db
       # ADR-034: the "Load reference data" workflow's script loads the seed over the test database and
       # verifies it, then repeats the check, so the one-click loader cannot drift from the seed.

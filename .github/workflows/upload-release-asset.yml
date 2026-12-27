@@ -28,8 +28,10 @@
 #   Functions   Only the changed ones are deployed. Each keeps its live JWT setting.
 #   Migrations  Only files ADDED by that merge run, once each, and only when the
 #               name starts with a timestamp, such as 20261222093000_add_x.sql.
+#   The project is jmctsspadywjcbbqwweh (PROJECT_REF below).
 #   It needs two repository secrets (Settings > Secrets and variables > Actions):
-#     SUPABASE_ACCESS_TOKEN  from supabase.com/dashboard/account/tokens
+#     SUPABASE_ACCESS_TOKEN  from supabase.com/dashboard/account/tokens, made
+#                            in the account that owns that project
 #     SUPABASE_DB_PASSWORD   the database password (only used for migrations)
 #
 # Vercel CI runs the turbo.json tasks tagged "ci" on every push by itself. It has
@@ -267,7 +269,7 @@ jobs:
               if skipped:
                   notes.append("Left out for safety: " + ", ".join(f"`{s}`" for s in sorted(set(skipped))) + ".")
 
-              # A ZIP often wraps everything in one folder, such as "bird-2035-main/".
+              # A ZIP often wraps everything in one folder, such as "mode-main/".
               # Drop it only when what is inside lines up with this repository.
               existing = tracked()
               top_level = {p.split("/")[0] for p in existing}
@@ -563,7 +565,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      PROJECT_REF: vlhhkrzvygabrcyuhoxd
+      PROJECT_REF: jmctsspadywjcbbqwweh # City production project (MODE)
     steps:
       - name: Check out the merged code
         uses: actions/checkout@v6
@@ -584,6 +586,11 @@ jobs:
           : > "$migrations"
 
           if [[ "$GITHUB_EVENT_NAME" == "push" ]]; then
+            # A first push or a force push has no usable "before" commit.
+            if [[ "$BEFORE_SHA" =~ ^0+$ ]] || ! git cat-file -e "$BEFORE_SHA^{commit}" 2>/dev/null; then
+              echo "::warning::The commit before this push is not available, so nothing was run or deployed on Supabase."
+              BEFORE_SHA="$GITHUB_SHA"
+            fi
             while IFS= read -r -d '' file; do
               name="${file##*/}"
               if [[ "$name" =~ ^[0-9]{12,14}_[A-Za-z0-9._-]+\.sql$ ]]; then
@@ -598,7 +605,10 @@ jobs:
             if grep -qE '^_|\.' <<< "$changed"; then REQUESTED="all"; else REQUESTED="${changed//$'\n'/ }"; fi
           fi
 
-          if [[ "$REQUESTED" == "all" ]]; then
+          if [[ "$REQUESTED" == "all" && ! -d supabase/functions ]]; then
+            echo "- No functions to deploy: this repository has no supabase/functions folder." >> "$GITHUB_STEP_SUMMARY"
+            REQUESTED=""
+          elif [[ "$REQUESTED" == "all" ]]; then
             REQUESTED=$(find supabase/functions -mindepth 1 -maxdepth 1 -type d -printf '%f ')
           fi
           read -ra requested <<< "$REQUESTED"
@@ -620,7 +630,7 @@ jobs:
         env:
           PGPORT: "5432"
           PGDATABASE: postgres
-          PGUSER: postgres.vlhhkrzvygabrcyuhoxd
+          PGUSER: postgres.jmctsspadywjcbbqwweh
           PGPASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           PGSSLMODE: require
