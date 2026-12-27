@@ -71,28 +71,15 @@ status() {  # prints "<version_name>|applied|missing" lines; a database with no 
 
 echo "Migrations"
 "${PSQL[@]}" -At -c "select '  connected to ' || current_database() || ' as ' || current_user"
-missing=$(status | awk -F'|' '$2 != "applied" {print $1}')
-if [ "$MIGRATIONS" = 1 ] && [ "$CHECK_ONLY" = 0 ] && [ -n "$missing" ]; then
-  for name in $missing; do
-    f="supabase/migrations/$name.sql"
-    [ -f "$f" ] || { echo "  migration_status.sql names $name but $f does not exist" >&2; exit 1; }
-    start=$SECONDS
-    if ! "${PSQL[@]}" -f "$f" >/tmp/apply_db.$$ 2>&1; then
-      echo "  FAILED  $f"; grep -E 'ERROR|DETAIL|HINT' /tmp/apply_db.$$ | sed 's/^/          /' | head -6
-      rm -f /tmp/apply_db.$$; exit 1
-    fi
-    rm -f /tmp/apply_db.$$
-    echo "  applied  $name ($((SECONDS - start))s)"
-  done
-elif [ -n "$missing" ]; then
-  echo "  not applied (this run does not apply migrations):"; printf '    %s\n' $missing
-fi
 
 # Record every applied migration in the history the Supabase GitHub integration reads.
-applied=$(status | awk -F'|' '$2 == "applied" {print $1}')
-if [ "$CHECK_ONLY" = 0 ] && [ -n "$applied" ]; then
+record_history() {
+  local applied values
+  applied=$(status | awk -F'|' '$2 == "applied" {print $1}')
+  [ -n "$applied" ] || return 0
   values=$(for name in $applied; do printf "('%s','%s')," "${name%%_*}" "${name#*_}"; done)
   "${PSQL[@]}" <<SQL
+set client_min_messages = warning;
 create schema if not exists supabase_migrations;
 create table if not exists supabase_migrations.schema_migrations (version text not null primary key);
 alter table supabase_migrations.schema_migrations add column if not exists statements text[];
@@ -100,11 +87,38 @@ alter table supabase_migrations.schema_migrations add column if not exists name 
 insert into supabase_migrations.schema_migrations (version, name) values ${values%,}
 on conflict (version) do nothing;
 SQL
+}
+
+missing=$(status | awk -F'|' '$2 != "applied" {print $1}')
+if [ "$MIGRATIONS" = 1 ] && [ "$CHECK_ONLY" = 0 ] && [ -n "$missing" ]; then
+  OUT=$(mktemp); trap 'rm -f "$OUT"' EXIT
+  for name in $missing; do
+    f="supabase/migrations/$name.sql"
+    [ -f "$f" ] || { echo "  migration_status.sql names $name but $f does not exist" >&2; exit 1; }
+    # One transaction per file, so a failing migration changes nothing and can be run again. A file that
+    # manages its own transaction is run as written.
+    TX=(-1)
+    if grep -qiE '^[[:space:]]*(begin|commit)([[:space:]]+(work|transaction))?[[:space:]]*;' "$f"; then TX=(); fi
+    start=$SECONDS
+    if ! "${PSQL[@]}" "${TX[@]+"${TX[@]}"}" -f "$f" >"$OUT" 2>&1; then
+      echo "  FAILED  $f"
+      # Fall back to the last lines: a dropped connection prints no ERROR line.
+      { grep -E 'ERROR|DETAIL|HINT' "$OUT" || tail -6 "$OUT"; } | sed -n '1,6s/^/          /p'
+      record_history || true   # keep the history right for the migrations that did apply
+      exit 1
+    fi
+    echo "  applied  $name ($((SECONDS - start))s)"
+  done
+elif [ -n "$missing" ]; then
+  echo "  not applied (this run does not apply migrations):"; printf '%s\n' "$missing" | sed 's/^/    /'
 fi
+
+[ "$CHECK_ONLY" = 1 ] || record_history
 total=$(migration_files | wc -l | tr -d ' ')
-n_applied=$(printf '%s\n' $applied | grep -c . || true)
+final=$(status)
+n_applied=$(printf '%s\n' "$final" | awk -F'|' '$2 == "applied"' | wc -l | tr -d ' ')
 echo "  migration status: $n_applied of $total applied"
-status | awk -F'|' '{printf "    %-48s %s\n", $1, $2}'
+printf '%s\n' "$final" | awk -F'|' '{printf "    %-48s %s\n", $1, $2}'
 if [ "$n_applied" != "$total" ]; then
   echo "  Not every migration is applied, so reference data cannot load. Run without --check-only/--no-migrations."
   exit 1
