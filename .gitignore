@@ -155,3 +155,55 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# ---------------------------------------------------------------- MODE
+# Playwright browser tests
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+e2e/.auth/
+
+# Service worker built by "npm run dev" (vite-plugin-pwa)
+dev-dist/
+
+# Python scripts in scripts/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Output of scripts/build_basemap.sh
+basemap-build/
+
+# Vercel and Netlify CLI (local project link and build output)
+.vercel
+.netlify
+
+# Supabase CLI (local link, may hold the database address)
+supabase/.temp/
+supabase/.branches/
+supabase/functions/.env*
+
+# Keys and database dumps: never in this repository
+*.pem
+*.key
+*.p12
+*.dump
+*.backup
+
+# Git worktrees kept inside the project
+.worktrees/
+
+# Computer and editor clutter
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+desktop.ini
+~$*
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
