@@ -7,7 +7,7 @@
 |---|---|
 | **Product** | Mobile-first, offline-capable Progressive Web App |
 | **Version** | 1.36.1 (`package.json`) |
-| **Repository** | https://github.com/asilvainnovations/ormoc-drrmo |
+| **Repository** | https://github.com/cognitioplus/mode |
 | **Production site** | https://www.mode-cddrmo-ormoc.online |
 | **Backend region** | Supabase `ap-northeast-1` (Tokyo) — project `jmctsspadywjcbbqwweh` ([ADR-021](docs/adr/021-production-region-tokyo.md)) |
 | **License** | Apache License 2.0 (see [LICENSE](LICENSE)) |
