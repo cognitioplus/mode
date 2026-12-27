@@ -9,8 +9,10 @@
 -- migration list comes last (1.13.0); the grants check runs first.
 -- Grants that must hold on a real Supabase project (ADR-013). Every row should say "ok".
 select t.tbl,
-       case when has_table_privilege('authenticated', t.tbl, 'DELETE') then 'DELETE STILL GRANTED' else 'ok' end as delete_check,
-       case when has_table_privilege('authenticated', t.tbl, 'TRUNCATE') then 'TRUNCATE STILL GRANTED' else 'ok' end as truncate_check
+       case when to_regclass(t.tbl) is null then 'not created yet'
+            when has_table_privilege('authenticated', to_regclass(t.tbl), 'DELETE') then 'DELETE STILL GRANTED' else 'ok' end as delete_check,
+       case when to_regclass(t.tbl) is null then 'not created yet'
+            when has_table_privilege('authenticated', to_regclass(t.tbl), 'TRUNCATE') then 'TRUNCATE STILL GRANTED' else 'ok' end as truncate_check
 from unnest(array['public.declarations', 'public.aa_disbursements', 'public.pdra_sessions', 'public.aa_fund_years',
                   'public.logbook_entries', 'public.sitreps', 'public.vault_documents', 'public.audit_log',
                   'public.connected_apps', 'public.form_templates', 'public.eoc_designations', 'public.activation_clusters',
@@ -87,12 +89,12 @@ from (values
   ('20261128003900_eoc_coordination',         exists (select 1 from pg_proc
                                                       where proname = 'eoc_call_checkin' and pronamespace = 'public'::regnamespace)),
   ('20261128004000_eoc_modules_by_scenario',  exists (select 1 from pg_attribute
-                                                      where attrelid = 'public.camp_reports'::regclass and attname = 'families_apart' and not attisdropped)),
+                                                      where attrelid = to_regclass('public.camp_reports') and attname = 'families_apart' and not attisdropped)),
   -- Added 28 Nov 2026 (CI: "41 of 43 applied"): the CSWD district migrations of 23 Nov.
   ('20261123000000_add_district_id_to_barangays', exists (select 1 from pg_attribute
-                                                      where attrelid = 'public.barangays'::regclass and attname = 'district_id' and not attisdropped)),
-  ('20261123000100_correct_cswd_district_assignments', coalesce(col_description('public.barangays'::regclass,
-                                                      (select attnum from pg_attribute where attrelid = 'public.barangays'::regclass and attname = 'district_id'))
+                                                      where attrelid = to_regclass('public.barangays') and attname = 'district_id' and not attisdropped)),
+  ('20261123000100_correct_cswd_district_assignments', coalesce(col_description(to_regclass('public.barangays'),
+                                                      (select attnum from pg_attribute where attrelid = to_regclass('public.barangays') and attname = 'district_id'))
                                                       like 'CSWD social-welfare district%', false)),
   ('20261128004100_bmap_validation',          exists (select 1 from pg_proc
                                                       where proname = 'verify_review_evidence' and pronamespace = 'public'::regnamespace))
