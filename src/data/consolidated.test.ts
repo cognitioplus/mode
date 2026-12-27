@@ -26,7 +26,7 @@ describe('Consolidated Draft 1.0 in the offline bundle', () => {
       const d = docs.find((x) => x.code === `Chapter ${n}`);
       expect(d, `Chapter ${n}`).toBeTruthy();
       const v = versions.find((x) => x.document_id === d!.id)!;
-      expect(v.label).toBe(n === 1 ? 'v1.3 working draft' : 'Consolidated Draft 1.0'); // Chapter 1 has a newer draft
+      expect(v.label).toBe(n <= 2 ? 'v1.3 working draft' : 'Consolidated Draft 1.0'); // Chapters 1 and 2 have newer drafts
       expect(v.body_md.startsWith(`# Chapter ${n}. `)).toBe(true);
     }
     expect(docs.some((d) => d.code === 'Annex A')).toBe(true);
