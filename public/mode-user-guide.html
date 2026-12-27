@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<script src="/site/mode-theme.js"></script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MODE User Guide | City of Ormoc CDRRMO and EOC</title>
+<meta name="description" content="Mobile-first plain-language guide to MODE, the Ormoc City DRRMO and EOC Manual of Operations platform. Learn the workspace, local search, offline sync, EOC, DRRM, validation and accessibility.">
+<meta name="keywords" content="MODE, Ormoc CDRRMO, EOC, user guide, Manual of Operations, DRRM, offline PWA, SitRep, validation">
+<meta name="author" content="City Government of Ormoc CDRRMO">
+<meta name="robots" content="index,follow"><link rel="canonical" href="https://www.mode-cddrmo-ormoc.online/mode-user-guide.html">
+<meta name="theme-color" content="#123b67"><link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/site/mode-site.css">
+<style>
+:root{color-scheme:light;--bg:#f4f8fc;--surface:#fff;--ink:#16253c;--muted:#52657b;--line:#d5e1ec;--blue:#165d91;--blue2:#0d3f70;--soft:#e7f2fb;--orange:#c96d1f;--shadow:0 10px 30px #183c5c12}
+[data-theme=dark]{color-scheme:dark;--bg:#0d1927;--surface:#15263a;--ink:#eef5fc;--muted:#bccbdb;--line:#344a60;--blue:#85c5f2;--blue2:#a7d8fa;--soft:#223b55;--orange:#f3ae68;--shadow:0 10px 30px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5.5rem}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--ms-font-body)}a{color:var(--blue);text-underline-offset:3px}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:3px}.wrap{width:min(1100px,100% - 32px);margin:auto}.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 95%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.bar{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800}.brand img{width:38px;height:38px;object-fit:contain}.brand small{display:block;font-size:11px;color:var(--muted);font-weight:600}.nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.nav a{font-size:13px;font-weight:700;text-decoration:none}.btn{border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);padding:9px 13px;font-weight:700;cursor:pointer}.hero{padding:52px 0 34px;background:linear-gradient(135deg,var(--soft),var(--bg))}.eyebrow{color:var(--blue);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.08;max-width:840px;margin:10px 0 16px;letter-spacing:-.04em}.lead{font-size:clamp(1.05rem,2.5vw,1.25rem);color:var(--muted);max-width:780px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.primary{background:var(--blue2);color:white;border-color:var(--blue2);text-decoration:none}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:28px;padding:28px 0 64px}.toc{position:sticky;top:88px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;padding:15px;border:1px solid var(--line);background:var(--surface);border-radius:16px}.toc b{display:block;margin-bottom:10px}.toc a{display:block;padding:6px 4px;font-size:13px;text-decoration:none;color:var(--muted)}.toc a:hover{color:var(--blue)}main{min-width:0}.section{scroll-margin-top:85px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:23px;margin-bottom:16px;box-shadow:var(--shadow)}h2{font-size:clamp(1.3rem,3.6vw,1.8rem);line-height:1.2;margin:0 0 12px}h3{font-size:1.08rem;margin:16px 0 6px}p{margin:9px 0}ul,ol{padding-left:1.25rem}li{margin:6px 0}.muted{color:var(--muted)}.note{border-left:4px solid var(--orange);padding:10px 14px;background:var(--soft);border-radius:8px;margin:14px 0}.feature{border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:16px}.feature h3{margin-top:0}.chip{display:inline-block;background:var(--soft);color:var(--blue2);border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}.search{width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--surface);color:var(--ink);font:inherit}.result{padding:10px 0;border-bottom:1px solid var(--line)}.result:last-child{border:0}.footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--surface);padding:10px;z-index:99}.hidden{display:none!important}
+@media(max-width:760px){.layout{grid-template-columns:1fr;padding-top:16px}.toc{position:static;max-height:none}.grid{grid-template-columns:1fr}.nav a:not(.always){display:none}.hero{padding-top:34px}.section{padding:18px}.bar{min-height:60px}.brand span{font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+h1,h2,h3{font-family:var(--ms-font-display)}
+</style>
+<script src="/site/mode-site.js" defer></script>
+</head>
+<body>
+<!-- mode:shell-header -->
+<a class="ms-skip" href="#ms-main">Skip to content</a>
+<header class="ms-header">
+ <div class="ms-bar">
+  <div class="ms-brand">
+   <a class="ms-seal" href="https://ormoc.gov.ph/" target="_blank" rel="noopener noreferrer" title="City Government of Ormoc website, opens in a new tab" aria-label="City Government of Ormoc website (opens in a new tab)"><img src="/brand/ormoc-city-seal-128.webp" width="36" height="36" alt=""></a>
+   <a class="ms-seal" href="/" title="Ormoc City CDRRMO: MODE home" aria-label="Ormoc City CDRRMO, MODE home"><img src="/brand/cdrrmo-seal-128.webp" width="36" height="36" alt=""></a>
+   <a class="ms-name" href="/" title="MODE home">MODE <span>Ormoc City DRRMO and EOC</span></a>
+  </div>
+  <nav class="ms-nav" aria-label="Public">
+   <a href="/about" title="What MODE is and how it works">About</a>
+   <a href="/mode-overview.html" title="How MODE turns the Manual into daily work">Overview</a>
+   <a href="/mode-user-guide.html" title="Staff guide to every part of MODE">User Guide</a>
+   <a href="/systems-diagnosis.html" title="Systems diagnosis of the CDRRMO and EOC">Systems Diagnosis</a>
+   <a href="/validation.html" title="Validation register, decisions and workshop agenda">Validation</a>
+   <a href="/support" title="Help, privacy requests and contacts">Support</a>
+  </nav>
+  <div class="ms-actions">
+   <button type="button" class="ms-theme" data-ms-theme title="Switch theme" aria-label="Switch between light and dark theme" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+   <details class="ms-menu">
+    <summary title="Open the menu" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+    <nav class="ms-menu-panel" aria-label="Menu">
+     <a class="ms-menu-cta" href="/today">Open workspace</a>
+     <a href="/">Home</a>
+     <a href="/about">About MODE</a>
+     <a href="/mode-overview.html">Overview</a>
+     <a href="/mode-user-guide.html">User Guide</a>
+     <a href="/systems-diagnosis.html">Systems Diagnosis</a>
+     <a href="/validation.html">Validation</a>
+     <a href="/faq">Questions</a>
+     <a href="/support">Support</a>
+     <hr>
+     <a href="/policies/privacy">Privacy Policy</a>
+     <a href="/policies/terms">Terms of Use</a>
+     <a href="/policies/accessibility">Accessibility Statement</a>
+     <a href="/policies/cookies">Cookies and Device Storage</a>
+    </nav>
+   </details>
+   <a class="ms-cta" href="/today" title="Open your MODE workspace (sign in if asked)">Open workspace</a>
+  </div>
+ </div>
+</header>
+<span id="ms-main" class="ms-anchor" tabindex="-1"></span>
+<!-- /mode:shell-header -->
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Staff guide · Offline-ready</div>
+<h1>Find the right page. Understand the next step. Keep the record clear.</h1>
+<p class="lead">This guide explains how to use MODE in everyday City work—from Today and Validation through the EOC, DRRM processes, the Manual Library and Settings. It uses simple language and points you back to the responsible process and official source.</p>
+<div class="actions"><a class="btn primary" href="/today">Open MODE workspace</a><a class="btn" href="#search-guide">Find a topic in this guide</a></div>
+<p class="muted">The approved Manual, City issuances and competent-agency advisories remain authoritative. MODE supports access, coordination and records; it does not create legal authority.</p>
+</div></section>
+<div class="wrap layout">
+<aside class="toc" aria-label="Guide contents"><b>In this guide</b>
+<a href="#start">Start here</a><a href="#today">Today</a><a href="#validation">Validation</a><a href="#eoc">EOC</a><a href="#drrm">DRRM</a><a href="#library">Library</a><a href="#vault">Vault</a><a href="#assessment">Assess</a><a href="#tools">Tools</a><a href="#raci">RACI and capability</a><a href="#search-guide">Search and Intelligence</a><a href="#offline">Offline and sync</a><a href="#settings">Settings</a><a href="#roles">Roles and access</a><a href="#privacy">Privacy and warnings</a><a href="#accessibility">Accessibility and language</a><a href="#faq">Common questions</a>
+</aside>
+<main id="content">
+<section class="section" id="start"><span class="chip">START HERE</span><h2>Welcome to MODE</h2>
+<p>MODE is the digital workspace for the Ormoc City Disaster Risk Reduction and Management Office (CDRRMO) and Emergency Operations Center (EOC). It supports the integrated Manual of Operations through assessment, Manual access, workflows, protocols, forms, operational records and learning.</p>
+<div class="note"><strong>Important:</strong> MODE is not a public warning service, an evacuation-order system or a replacement for the approved Manual. Always follow the authority and procedure established by law and valid City issuances.</div>
+<h3>Before using the workspace</h3><ol><li>Sign in using your registered account.</li><li>Confirm that your administrator has assigned the correct role.</li><li>Check the status band for connection and sync information.</li><li>Use Search or the guide to find the right area before entering a record.</li></ol>
+<p><a href="/today">Go to Today →</a></p></section>
+
+<section class="section" id="today"><h2>1. Today — your starting point</h2>
+<p>Today brings together information and actions relevant to your assigned work. Depending on your role and the records available on this device, it may show priority indicators, follow-up tasks, current notices, recent activity and quick links.</p>
+<h3>How to use it</h3><ol><li>Read the card title and its short interpretation.</li><li>Check the source, reporting period and last-updated information.</li><li>Open the linked record or workspace to take action.</li><li>Do not treat an offline figure as live information.</li></ol>
+<p><a href="/today">Open Today →</a></p></section>
+
+<section class="section" id="validation"><h2>2. Validation — review and follow-through</h2>
+<p>Validation brings together the Manual review register, outstanding decisions, stakeholders and workshop follow-through. It helps offices see what needs review, who owns the next action, what evidence is needed and whether a decision has been closed.</p>
+<p>A review comment or validation input is not formal approval. Manual text remains a draft until the authorised City process is completed and the CDRRMO Head approves the relevant version.</p>
+<p><a href="/governance">Open Validation →</a></p></section>
+
+<section class="section" id="eoc"><h2>3. EOC — coordinate the operational picture</h2>
+<p>The EOC workspace supports operational coordination and records: operational level, logbook, Situation Reports (SitReps), resource requests, coordination, plans and anticipatory-action records.</p>
+<h3>Remember</h3><ul><li>White, Blue and Red are MODE's operational level names. Their triggers and authority must come from the approved City EOC Executive Order and contingency plans.</li><li>Changing the EOC level is an authority action and requires a live connection.</li><li>EOC activation does not itself declare a State of Calamity or State of Imminent Disaster.</li><li>Current event records must be checked against their activation and time window.</li></ul>
+<p><a href="/eoc">Open EOC →</a></p></section>
+
+<section class="section" id="drrm"><h2>4. DRRM — workflows, protocols and forms</h2>
+<p>DRRM groups operational templates by the four thematic areas. Use the right template for the job and check its status before starting.</p>
+<div class="grid"><div class="feature"><h3>SOP</h3><p>The controlled Manual text: who does what, when and under what authority.</p></div><div class="feature"><h3>Protocol</h3><p>A point-of-action checklist used during an event or duty shift.</p></div><div class="feature"><h3>Workflow</h3><p>A multi-office management cycle carried out over days or months.</p></div><div class="feature"><h3>Form</h3><p>The record that closes a process step and becomes evidence.</p></div></div>
+<div class="note">A template is not itself an SOP. Check its controlling SOP, process owner, status and policy references. A draft is not an approved City procedure.</div>
+<p><a href="/drrm">Open DRRM →</a></p></section>
+
+<section class="section" id="library"><h2>5. Library — the Manual in one place</h2>
+<p>The Library presents the integrated Manual by Part, functional area, chapter and annex. Use its search, headings and cross-references to find controlled content and links to related forms, protocols and indicators.</p>
+<p>Check version and status. The approved Manual remains the legal and institutional reference. A draft chapter or new platform entry does not automatically change it.</p>
+<p><a href="/library">Open Library →</a></p></section>
+
+<section class="section" id="vault"><h2>6. Vault — controlled reference documents</h2>
+<p>The Document Vault is available only to authorised roles. It organises laws, guidelines, City issuances, plans and evidence documents used for review. Check source, issue date, access level and review status before relying on a document.</p>
+<p><a href="/vault">Open Vault →</a></p></section>
+
+<section class="section" id="assessment"><h2>7. Assess — institutional assessment</h2>
+<p>The Institutional Assessment Tool records indicator responses and evidence for a defined assessment cycle. Read results together with the indicator criteria, evidence strength, validation state and applicable denominator. An uploaded file is not automatically validated, and a score alone is not proof of legal compliance or operational readiness.</p>
+<p>On phones, Assess may be opened from Today cards or Search; on wider screens it is available in the side navigation.</p>
+<p><a href="/assess">Open Assess →</a></p></section>
+
+<section class="section" id="tools"><h2>8. Tools — practice and planning support</h2>
+<p>Tools include learning and readiness workbenches such as the ICS simulator, Public Service Continuity Plan workbench, Gawad KALASAG self-check and evacuation/camp tools. Use exercise functions for practice and keep the official record in the appropriate workspace.</p>
+<p>Linked hazard services open at their source. MODE does not rewrite or replace the technical meaning of an agency warning, map or forecast.</p>
+<p><a href="/tools">Open Tools →</a></p></section>
+
+<section class="section" id="raci"><h2>9. RACI and EOC capability assessment</h2>
+<p>The RACI board helps clarify who is Responsible, Accountable, Consulted and Informed for a documented activity. It does not transfer statutory authority. The EOC capability assessment presents checklist items alongside their mapped evidence and improvement links; review source and validation status before using a result.</p>
+<div class="actions"><a href="/raci" class="btn">Open RACI board →</a><a href="/eoc-assessment" class="btn">Open EOC capability →</a></div></section>
+
+<section class="section" id="search-guide"><h2>10. Search and MODE Intelligence</h2>
+<p>Use Search to find screens, Manual sections, workflows, protocols and forms. Press <strong>Ctrl+K</strong> on Windows/Linux or <strong>⌘K</strong> on Mac, or open Search from the status band.</p>
+<p>MODE Intelligence adds plain-language explanations and guided navigation. It uses local curated help and the Manual/procedure/form catalogue already available on this device. It does not call a paid AI service, read restricted person-level operational records, decide what the City should do or replace the approved Manual.</p>
+<p><a href="/today">Open the workspace and MODE Intelligence →</a></p></section>
+
+<section class="section" id="offline"><h2>11. Offline work and synchronisation</h2>
+<p>MODE reads from the copy stored on this device. Offline-capable entries are saved locally and placed in the sync queue. When the connection returns, the sync service sends eligible changes for the current account.</p>
+<ol><li>Check the status band for connection and pending activity.</li><li>Open Settings → Sync to review waiting, refused or conflicting items.</li><li>Resolve refusals and conflicts using the instructions shown.</li><li>Keep the device available until important entries show as synced.</li></ol>
+<div class="note"><strong>Not every action works offline.</strong> EOC level changes, approvals, declaration steps, disbursements and role grants require a live connection and are never queued for later.</div>
+<p><a href="/settings/sync">Check sync status →</a></p></section>
+
+<section class="section" id="settings"><h2>12. Settings — your account and device</h2>
+<p>Settings contains your account and assigned roles, device appearance and language, offline/sync controls, notifications and (depending on your role) administrative options. Choose Light, Dark or System in Appearance.</p>
+<h3>Notifications</h3><p>The bell and Settings → Notifications show in-app prompts derived from records available to your account on this device. They are not public warnings or push messages, do not reach a closed app and are not proof that an action was completed.</p>
+<p><a href="/settings">Open Settings →</a> · <a href="/settings/notifications">Notification preferences →</a></p></section>
+
+<section class="section" id="roles"><h2>13. Roles and access</h2>
+<p>An account without an assigned role reads no City data. An administrator grants the appropriate role after account verification. MODE has ten roles: CDRRMO Head, EOC Manager, EOC staff, duty officer, assessor, validator, lead-office focal, author, viewer and administrator.</p>
+<p>Database rules enforce permissions. A visible menu or button is not an authority grant. Contact the CDRRMO administrator if your access appears incorrect.</p></section>
+
+<section class="section" id="privacy"><h2>14. Privacy, warnings and legal authority</h2>
+<ul><li>Do not enter names of evacuees, patients or informants. Use aggregate counts.</li><li>A blank count means not reported; it does not mean zero.</li><li>Do not share passwords, one-time codes or restricted records in email or chat.</li><li>MODE risk screens are decision-support information, not forecasts or official alerts.</li><li>Follow current advisories from PAGASA, PHIVOLCS, MGB and other competent agencies.</li><li>Protective action and evacuation must follow the authority assigned by law and valid City issuances.</li></ul>
+<p><a href="/policies/privacy">Read the Privacy Policy →</a></p></section>
+
+<section class="section" id="accessibility"><h2>15. Accessibility and language</h2>
+<p>Open the compact accessibility icon at the lower-left of the workspace to change text size, contrast, plainer font and motion preferences. The toolbar also provides English, Filipino (Tagalog) and Ormocanon (Bisaya), and a shortcut to notification preferences.</p>
+<p>Language selection applies to navigation and selected dashboard text. The Manual, controlled procedures, legal citations and tooltips remain in English so official wording stays exact. Translations of authoritative content require local and legal review.</p>
+<p>MODE is designed with keyboard focus, labelled controls, touch targets and reduced-motion preferences. No independent formal accessibility audit has yet been completed. Please report any barrier through <a href="mailto:mode-support@asilvainnovations.com">MODE Support</a>.</p>
+<p><a href="/policies/accessibility">Read the Accessibility Statement →</a></p></section>
+
+<section class="section" id="faq"><h2>Common questions</h2>
+<h3>Can I change the EOC level while offline?</h3><p>No. This is an authority action and needs a live connection.</p>
+<h3>Does EOC activation declare a State of Calamity?</h3><p>No. These are separate legal and operational actions.</p>
+<h3>Are a protocol and an SOP the same?</h3><p>No. An SOP is controlled Manual text. A protocol is an action checklist. A workflow is a multi-office management cycle. A form records a completed step.</p>
+<h3>Do notifications work when MODE is closed?</h3><p>No. Current notifications are in-app prompts based on records on this device.</p>
+<h3>Who do I contact for help?</h3><p>Email <a href="mailto:mode-support@asilvainnovations.com">mode-support@asilvainnovations.com</a>.</p></section>
+
+<section class="section"><h2>Need help with a task?</h2><p>Open the relevant workspace page, check its source and status, and follow the approved process. For a technical issue, include the page/module, time, device and browser—but never include passwords or private information about affected people.</p><a href="mailto:mode-support@asilvainnovations.com?subject=MODE%20platform%20support" class="btn primary">Contact MODE Support →</a></section>
+</main></div>
+<!-- mode:shell-footer -->
+<footer class="ms-footer">
+ <div class="ms-foot">
+  <div>
+   <p class="ms-foot-title">Ormoc City DRRMO &amp; EOC Manual of Operations Development Platform</p>
+   <p>City Government of Ormoc, through the City Disaster Risk Reduction and Management Office (CDRRMO). New Ormoc City Hall, Anubing St., Brgy. Cogon, Ormoc City, Leyte.</p>
+   <p>Technical support: <a href="mailto:mode-support@asilvainnovations.com">mode-support@asilvainnovations.com</a></p>
+   <p>CDRRMO and privacy requests: <a href="mailto:cdrrmo.ormoccity@gmail.com">cdrrmo.ormoccity@gmail.com</a></p>
+  </div>
+  <nav aria-label="Explore">
+   <h2>Explore</h2>
+   <ul>
+    <li><a href="/">MODE home</a></li>
+    <li><a href="/about">About MODE</a></li>
+    <li><a href="/faq">Frequently asked questions</a></li>
+    <li><a href="/support">Support</a></li>
+    <li><a href="/mode-overview.html">Overview</a></li>
+    <li><a href="/mode-user-guide.html">User Guide</a></li>
+    <li><a href="/systems-diagnosis.html">Systems Diagnosis</a></li>
+    <li><a href="/validation.html">Validation</a></li>
+   </ul>
+  </nav>
+  <nav aria-label="Policies">
+   <h2>Policies</h2>
+   <ul>
+    <li><a href="/policies/privacy">Privacy Policy</a></li>
+    <li><a href="/policies/terms">Terms of Use</a></li>
+    <li><a href="/policies/accessibility">Accessibility Statement</a></li>
+    <li><a href="/policies/cookies">Cookies and Device Storage</a></li>
+   </ul>
+  </nav>
+ </div>
+ <p class="ms-limit">MODE is a decision-support, workflow and records platform. It does not issue official hazard warnings or evacuation orders, declare a State of Calamity or State of Imminent Disaster, or command field operations. Draft content stays draft until it is validated and approved.</p>
+</footer>
+<!-- /mode:shell-footer -->
+</body></html>

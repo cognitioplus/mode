@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" data-ms-light-only>
+ <head>
+  <meta charset="utf-8">
+<script src="/site/mode-theme.js"></script>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0F3D66">
+  <title>Validation | MODE · Ormoc City DRRMO &amp; EOC</title>
+  <meta name="description" content="Public, read-only view of the validation register, outstanding decisions, chapter review map and workshop agenda for the Ormoc City CDRRMO and EOC Manual of Operations.">
+  <link rel="icon" href="/favicon.png">
+  <script src="/site/mode-icons.js"></script>
+  <link rel="stylesheet" href="/site/mode-site.css">
+<style>
+:root{color-scheme:light;--navy:#0F3D66;--ink:#13283D;--muted:#51606E;--line:#C9D5E0;--bg:#EEF5FB;--red:#b7353c;--orange:#a66614;--green:#287258;--blue:#245d88}
+*{box-sizing:border-box}body,button,input,select,textarea{font-family:var(--ms-font-body)}h1,h2,h3,.brand-mark{font-family:var(--ms-font-display)}body{margin:0;background:var(--bg);color:var(--ink)}button,input,select,textarea{font-size:14px}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #5a9fcb;outline-offset:2px}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--ms-font-display);letter-spacing:-.035em}h1{font-size:28px}h2{font-size:20px}h3{font-size:15px}small,.muted{color:var(--muted)}.shell{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}.sidebar{background:var(--navy);color:#fff;padding:29px 15px;position:sticky;top:0;height:100vh}.brand{padding:0 13px 27px;border-bottom:1px solid #ffffff24}.brand-mark{display:flex;align-items:center;gap:10px;font-family:var(--ms-font-display);font-size:19px;font-weight:800}.brand-mark b{background:#d7ecf0;color:var(--navy);border-radius:9px;padding:7px;font-size:13px;letter-spacing:.03em}.brand small{color:#aab9c8;display:block;margin-top:10px;line-height:1.5}.nav{padding-top:22px;display:grid;gap:5px}.nav button{border:0;background:none;color:#bac9d7;text-align:left;padding:13px 12px;min-height:46px;border-radius:9px;display:flex;align-items:center;gap:11px;font-weight:700}.nav button svg{width:18px;height:18px}.nav button.active,.nav button:hover{background:#ffffff18;color:white}.nav .nav-count{margin-left:auto;border-radius:20px;background:#bd4246;color:white;padding:2px 7px;font-size:11px}.side-foot{position:absolute;bottom:25px;left:27px;right:25px;color:#aab9c8;font-size:11px;line-height:1.6}.main{min-width:0}.topbar{height:74px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px;gap:14px}.eyebrow{font-size:11px;color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.12em}.topbar strong{font-size:14px}.top-actions{display:flex;align-items:center;gap:10px}.icon-btn,.secondary,.primary{border:1px solid var(--line);background:white;border-radius:9px;min-height:44px;padding:0 14px;font-weight:700;color:var(--ink)}.icon-btn{min-width:44px;display:inline-flex;align-items:center;justify-content:center;position:relative}.icon-btn svg{width:19px}.badge-dot{position:absolute;top:3px;right:3px;background:#d1464b;color:white;border-radius:20px;font-size:10px;min-width:16px;padding:2px}.primary{background:#163f61;color:white;border-color:#163f61}.content{max-width:1530px;margin:auto;padding:30px 34px 70px}.page-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:24px}.page-head p{color:var(--muted);margin-bottom:0;line-height:1.5}.page-head h1{margin:4px 0 6px}.pill{display:inline-flex;align-items:center;gap:6px;border-radius:30px;padding:6px 10px;font-size:11px;font-weight:800;white-space:nowrap}.pill.red{background:#fce8e8;color:#ae333a}.pill.orange{background:#fff0d8;color:#945b0d}.pill.green{background:#e3f3ea;color:#246c51}.pill.grey{background:#edf1f4;color:#586a7a}.pill.blue{background:#e4eff8;color:#245d88}.grid{display:grid;gap:15px}.metrics{grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:18px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:20px;box-shadow:0 2px 10px #17304b06}.metric{min-height:125px}.metric .label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}.metric .num{font-family:var(--ms-font-display);font-size:36px;font-weight:800;line-height:1.3;margin-top:12px}.metric .hint{font-size:11px;color:var(--muted)}.two-col{grid-template-columns:1.1fr .9fr;margin-bottom:18px}.card h2{margin-bottom:17px}.bar-row{display:grid;grid-template-columns:125px 1fr 30px;gap:10px;align-items:center;margin:13px 0;font-size:12px;font-weight:700}.bar-track{height:9px;background:#eef1f4;border-radius:9px;overflow:hidden}.bar-fill{height:100%;border-radius:9px;background:#a6b5c1}.bar-fill.red{background:#bd484b}.bar-fill.orange{background:#dc9a43}.bar-fill.green{background:#5aa685}.chapter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.chapter-tile{background:#f4f7f9;border-radius:9px;padding:12px;font-size:12px}.chapter-tile b{display:block;font-size:21px;color:#173d5a}.pathway{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.step{border-top:3px solid #4c84a6;padding:14px 8px 5px}.step b{color:#2d6a90;font-size:12px}.step strong{display:block;font-size:12px;margin:7px 0}.step p{font-size:11px;color:var(--muted);line-height:1.45}.toolbar{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:15px}.toolbar input,.toolbar select,.field input,.field select,.field textarea{background:white;border:1px solid #d5dfe6;border-radius:8px;padding:10px 12px;min-height:44px;color:var(--ink)}.toolbar input{flex:2;min-width:190px}.toolbar select{flex:1;min-width:150px}.field{display:grid;gap:6px;font-size:12px;font-weight:800;margin:14px 0}.field textarea{min-height:92px;resize:vertical}.table-wrap{overflow:auto}.data-table{width:100%;border-collapse:collapse;text-align:left;font-size:12px}.data-table th{background:#f8fafb;color:#718093;text-transform:uppercase;font-size:10px;letter-spacing:.06em}.data-table th,.data-table td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}.data-table tr:last-child td{border-bottom:0}.data-table td strong{display:block;color:#183e5c}.data-table .row-action{border:0;background:none;color:#17628a;text-decoration:underline;font-weight:800;padding:10px 0;min-height:44px;text-align:left}.notice{padding:13px 16px;border:1px solid #d7e6ed;background:#edf6fa;color:#36586a;border-radius:10px;font-size:12px;line-height:1.5;margin-bottom:18px}.notice.warn{background:#fff5e7;border-color:#f2dfbd;color:#865a18}.notice.error{background:#fff0ef;border-color:#efc8c8;color:#a13939}.section-view{display:none}.section-view.active{display:block}.list-card{padding:0}.list-item{padding:18px 20px;border-bottom:1px solid var(--line)}.list-item:last-child{border:0}.list-item h3{margin:7px 0}.list-item p{font-size:13px;line-height:1.5;color:#566779;margin-bottom:8px}.list-item .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:11px;color:var(--muted)}.list-item button{margin-top:10px}.modal-backdrop{position:fixed;inset:0;background:#0b1e30a8;z-index:20;display:none;align-items:center;justify-content:center;padding:16px}.modal-backdrop.open{display:flex}.modal{background:white;border-radius:16px;width:min(720px,100%);max-height:92vh;overflow:auto;padding:24px}.modal-header{display:flex;justify-content:space-between;gap:12px}.modal-header h2{margin:5px 0 12px}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.detail-copy{font-size:13px;line-height:1.55;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}.detail-copy b{display:block;font-size:11px;text-transform:uppercase;color:var(--muted);letter-spacing:.05em;margin-bottom:4px}.modal-footer{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}.empty{text-align:center;padding:55px 20px;color:var(--muted)}.empty svg{margin:auto auto 10px}.mobile-nav{display:none}.statusline{font-size:11px;color:var(--muted)}.notification-item{border-left:3px solid #cf654b;padding:12px 15px;background:#fafbfc;margin:9px 0;border-radius:5px;font-size:12px}.notification-item b{display:block;margin-bottom:4px}.notification-item p{margin:0;color:var(--muted)}.inline-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:1100px){.metrics{grid-template-columns:repeat(3,1fr)}.two-col{grid-template-columns:1fr}}@media(max-width:760px){.shell{display:block}.sidebar{display:none}.mobile-nav{display:flex;position:sticky;bottom:0;z-index:10;background:var(--navy);overflow:auto;padding:6px;gap:2px}.mobile-nav button{background:none;border:0;color:#cbd9e4;min-width:76px;min-height:54px;font-size:10px;display:grid;justify-items:center;align-content:center;gap:3px}.mobile-nav svg{width:18px;height:18px}.mobile-nav .active{color:white;background:#ffffff22;border-radius:8px}.topbar{height:65px;padding:0 16px}.topbar strong{font-size:11px}.top-actions .statusline{display:none}.content{padding:24px 16px 95px}.metrics{grid-template-columns:repeat(2,1fr);gap:9px}.metric{padding:14px;min-height:105px}.metric .num{font-size:28px}.page-head{align-items:flex-start;flex-direction:column}.chapter-grid{grid-template-columns:repeat(2,1fr)}.pathway{grid-template-columns:1fr}.step{border-top:0;border-left:3px solid #4c84a6;padding:4px 14px}.data-table thead{display:none}.data-table,.data-table tbody,.data-table tr,.data-table td{display:block;width:100%}.data-table tr{border-bottom:1px solid var(--line);padding:12px}.data-table td{border:0;padding:3px}.data-table td[data-label]:before{content:attr(data-label) " · ";font-weight:800;color:var(--muted)}.detail-grid{grid-template-columns:1fr}.modal{padding:18px}.bar-row{grid-template-columns:112px 1fr 24px}}
+</style>
+ <script src="/site/mode-site.js" defer></script>
+</head>
+ <body>
+<!-- mode:shell-header -->
+<a class="ms-skip" href="#ms-main">Skip to content</a>
+<header class="ms-header">
+ <div class="ms-bar">
+  <div class="ms-brand">
+   <a class="ms-seal" href="https://ormoc.gov.ph/" target="_blank" rel="noopener noreferrer" title="City Government of Ormoc website, opens in a new tab" aria-label="City Government of Ormoc website (opens in a new tab)"><img src="/brand/ormoc-city-seal-128.webp" width="36" height="36" alt=""></a>
+   <a class="ms-seal" href="/" title="Ormoc City CDRRMO: MODE home" aria-label="Ormoc City CDRRMO, MODE home"><img src="/brand/cdrrmo-seal-128.webp" width="36" height="36" alt=""></a>
+   <a class="ms-name" href="/" title="MODE home">MODE <span>Ormoc City DRRMO and EOC</span></a>
+  </div>
+  <nav class="ms-nav" aria-label="Public">
+   <a href="/about" title="What MODE is and how it works">About</a>
+   <a href="/mode-overview.html" title="How MODE turns the Manual into daily work">Overview</a>
+   <a href="/mode-user-guide.html" title="Staff guide to every part of MODE">User Guide</a>
+   <a href="/systems-diagnosis.html" title="Systems diagnosis of the CDRRMO and EOC">Systems Diagnosis</a>
+   <a href="/validation.html" title="Validation register, decisions and workshop agenda">Validation</a>
+   <a href="/support" title="Help, privacy requests and contacts">Support</a>
+  </nav>
+  <div class="ms-actions">
+   <button type="button" class="ms-theme" data-ms-theme title="Switch theme" aria-label="Switch between light and dark theme" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+   <details class="ms-menu">
+    <summary title="Open the menu" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+    <nav class="ms-menu-panel" aria-label="Menu">
+     <a class="ms-menu-cta" href="/today">Open workspace</a>
+     <a href="/">Home</a>
+     <a href="/about">About MODE</a>
+     <a href="/mode-overview.html">Overview</a>
+     <a href="/mode-user-guide.html">User Guide</a>
+     <a href="/systems-diagnosis.html">Systems Diagnosis</a>
+     <a href="/validation.html">Validation</a>
+     <a href="/faq">Questions</a>
+     <a href="/support">Support</a>
+     <hr>
+     <a href="/policies/privacy">Privacy Policy</a>
+     <a href="/policies/terms">Terms of Use</a>
+     <a href="/policies/accessibility">Accessibility Statement</a>
+     <a href="/policies/cookies">Cookies and Device Storage</a>
+    </nav>
+   </details>
+   <a class="ms-cta" href="/today" title="Open your MODE workspace (sign in if asked)">Open workspace</a>
+  </div>
+ </div>
+</header>
+<span id="ms-main" class="ms-anchor" tabindex="-1"></span>
+<!-- /mode:shell-header -->
+  <div class="shell">
+   <aside class="sidebar canva-sidebar">
+    <div class="brand">
+     <div class="brand-mark">
+      <b>MODE</b> Validation
+     </div><small>Ormoc City CDRRMO–EOC Manual<br>
+      Review workspace</small>
+    </div>
+    <nav id="desktop-nav" class="nav canva-menu" aria-label="Main navigation"></nav>
+    <div class="side-foot">
+     CONTROLLED WORKING DRAFT<br>
+     12 November 2026<br>
+     For validation · Not adopted City policy
+    </div>
+   </aside>
+   <div class="main">
+    <header class="topbar canva-header">
+     <div>
+      <div class="eyebrow">
+       CDRRMO / EOC · Decision support
+      </div><strong id="top-title">Validation overview</strong>
+     </div>
+     <div class="top-actions">
+      <span id="connection" class="statusline">Connecting…</span><button id="install-btn" class="icon-btn canva-button" title="Install information" aria-label="Install information"><i data-lucide="download"></i></button><button id="bell-btn" class="icon-btn canva-button" title="Notification centre" aria-label="Notification centre"><i data-lucide="bell"></i><span id="bell-count" class="badge-dot" hidden>0</span></button>
+     </div>
+    </header>
+    <main class="content">
+     <section id="dashboard" class="section-view active canva-section">
+      <div class="page-head">
+       <div>
+        <div class="eyebrow">
+         Operational snapshot
+        </div>
+        <h1>Validation overview</h1>
+        <p>Track what needs evidence, who needs to decide, and what is ready to close.</p>
+       </div><span class="pill grey canva-tag">69 consolidated register items</span>
+      </div>
+      <div class="notice warn canva-banner">
+       <b>IAT v1.7 baseline, draft.</b> Institutional Maturity Index 1.98 of 4.00 (Developing); Mandatory compliance 32.9%; 30 high-priority gaps. All 140 indicators remain “Pending validation”. Evidence from interviews or group discussions alone is capped at score 2. Scores become final only after validation and approval by the CDRRMO Head.
+      </div>
+      <div id="metrics" class="grid metrics"></div>
+      <div class="grid two-col">
+       <div class="card canva-card">
+        <h2>Validation load</h2>
+        <div id="priority-bars"></div>
+        <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+        <h2>Status summary</h2>
+        <div id="status-bars"></div>
+       </div>
+       <div class="card canva-card">
+        <h2>Register items by chapter</h2>
+        <p class="muted" style="font-size:12px">Chapters 2 and 3 are covered in the review map but have no consolidated register rows.</p>
+        <div id="chapter-tiles" class="chapter-grid"></div>
+       </div>
+      </div>
+      <div class="card canva-card">
+       <h2>Illustrated validation &amp; decision pathway</h2>
+       <div class="pathway">
+        <div class="step">
+         <b>01</b><strong>Review the draft</strong>
+         <p>Read the chapter and identify the exact issue.</p>
+        </div>
+        <div class="step">
+         <b>02</b><strong>Validate evidence</strong>
+         <p>Check laws, certified issuances, records and data.</p>
+        </div>
+        <div class="step">
+         <b>03</b><strong>Deliberate</strong>
+         <p>Record the validator’s finding and any dissent.</p>
+        </div>
+        <div class="step">
+         <b>04</b><strong>Decide / endorse</strong>
+         <p>Refer policy or authority questions to the proper body.</p>
+        </div>
+        <div class="step">
+         <b>05</b><strong>Close &amp; control</strong>
+         <p>Log evidence, owner, date and approved revision.</p>
+        </div>
+       </div>
+      </div>
+     </section>
+     <section id="register" class="section-view canva-section">
+      <div class="page-head">
+       <div>
+        <div class="eyebrow">
+         69 consolidated open items · baseline
+        </div>
+        <h1>Validation Register</h1>
+        <p>One accountable lead per row. Status is not presumed validated.</p>
+       </div><span id="result-count" class="pill blue canva-tag"></span>
+      </div>
+      <div class="toolbar">
+       <label class="sr-only" for="search">Search register</label><input id="search" class="canva-input" type="search" placeholder="Search ID, issue, action, source, owner…"><label class="sr-only" for="priority-filter">Priority</label><select id="priority-filter" class="canva-dropdown"><option value="">All priorities</option><option>Critical &amp; Urgent</option><option>Important</option><option>Standard review</option></select><label class="sr-only" for="owner-filter">Owner</label><select id="owner-filter" class="canva-dropdown"><option value="">All lead validators</option></select><label class="sr-only" for="chapter-filter">Chapter</label><select id="chapter-filter" class="canva-dropdown"><option value="">All chapters</option></select><label class="sr-only" for="status-filter">Status</label><select id="status-filter" class="canva-dropdown"><option value="">All statuses</option><option>Not started</option><option>In progress</option><option>For decision</option><option>Validated</option><option>Closed</option><option>Deferred</option><option>Not applicable</option></select>
+      </div>
+      <div class="card list-card canva-card">
+       <div class="table-wrap">
+        <table class="data-table canva-table">
+         <thead>
+          <tr>
+           <th>Item / issue</th>
+           <th>Chapter</th>
+           <th>Lead validator / task owner</th>
+           <th>Priority</th>
+           <th>Status</th>
+           <th>Workshop</th>
+          </tr>
+         </thead>
+         <tbody id="register-body"></tbody>
+        </table>
+       </div>
+      </div>
+     </section>
+     <section id="decisions" class="section-view canva-section">
+      <div class="page-head">
+       <div>
+        <div class="eyebrow">
+         Decision log
+        </div>
+        <h1>Outstanding Decisions</h1>
+        <p>18 baseline decisions · 9 critical and 9 important. Evidence is required before closure.</p>
+       </div>
+      </div>
+      <div id="decision-list" class="card list-card canva-card"></div>
+     </section>
+     <section id="chapters" class="section-view canva-section">
+      <div class="page-head">
+       <div>
+        <div class="eyebrow">
+         Coverage and review focus
+        </div>
+        <h1>Chapter Review Map</h1>
+        <p>Proposed reviewer assignments require workshop validation.</p>
+       </div>
+      </div>
+      <div id="chapter-list" class="card list-card canva-card"></div>
+     </section>
+     <section id="stakeholders" class="section-view canva-section">
+      <div class="page-head">
+       <div>
+        <div class="eyebrow">
+         Institutional coordination
+        </div>
+        <h1>Stakeholder &amp; Cluster Matrix</h1>
+        <p>Response-cluster leads are proposed, not confirmed designations. Reconcile with the actual EOC EO and ICS EO.</p>
+       </div>
+      </div>
+      <div id="stakeholder-list" class="card list-card canva-card"></div>
+     </section>
+     <section id="agenda" class="section-view canva-section">
+      <div class="page-head">
+       <div>
+        <div class="eyebrow">
+         10–11 December 2026 · CDRRM Office
+        </div>
+        <h1>Validation Workshop Agenda</h1>
+        <p>9:00 AM – 4:00 PM both days. Programme prepared by the Consultant and noted by the CDRRMO Head. Groups A, B and C stay the same on both days. Breaks are not listed.</p>
+       </div>
+      </div>
+      <div id="agenda-list" class="card list-card canva-card"></div>
+     </section>
+     <section id="notifications" class="section-view canva-section">
+      <div class="page-head">
+       <div>
+        <div class="eyebrow">
+         Assignment awareness
+        </div>
+        <h1>Notification centre</h1>
+        <p>High-priority work for the selected task owner, shown while this workspace is open.</p>
+       </div>
+      </div>
+      <div class="notice warn canva-banner">
+       Browser notifications require permission and a supported browser. Reminders here are in-app; this workspace does not provide background push, email, or guaranteed delivery. Workshop target dates shown in the workbook are historical and are not treated as newly assigned deadlines.
+      </div>
+      <div class="card canva-card">
+       <div class="inline-controls">
+        <label for="notification-owner"><strong>Task owner</strong></label><select id="notification-owner" class="canva-dropdown" style="min-height:44px;max-width:100%;padding:9px;border:1px solid #d5dfe6;border-radius:8px"><option value="">Choose an owner</option></select><button id="permission-btn" class="secondary canva-button">Enable browser alerts</button><button id="mark-read" class="secondary canva-button">Mark viewed</button>
+       </div>
+       <p id="permission-state" class="muted" style="font-size:12px;margin:12px 0 0"></p>
+       <div id="notification-list"></div>
+      </div>
+     </section>
+     <div id="app-message" role="status" aria-live="polite" style="margin-top:18px"></div>
+    </main>
+    <nav id="mobile-nav" class="mobile-nav canva-menu" aria-label="Mobile navigation"></nav>
+   </div>
+  </div>
+  <div id="detail-overlay" class="modal-backdrop" role="presentation">
+   <div class="modal canva-panel" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div class="modal-header">
+     <div>
+      <div id="detail-id" class="eyebrow"></div>
+      <h2 id="detail-title"></h2>
+     </div><button id="close-detail" class="icon-btn canva-button" aria-label="Close details"><i data-lucide="x"></i></button>
+    </div>
+    <div id="detail-content"></div>
+   </div>
+  </div>
+  <script src="/site/validation.js"></script>
+ <!-- mode:shell-footer -->
+<footer class="ms-footer">
+ <div class="ms-foot">
+  <div>
+   <p class="ms-foot-title">Ormoc City DRRMO &amp; EOC Manual of Operations Development Platform</p>
+   <p>City Government of Ormoc, through the City Disaster Risk Reduction and Management Office (CDRRMO). New Ormoc City Hall, Anubing St., Brgy. Cogon, Ormoc City, Leyte.</p>
+   <p>Technical support: <a href="mailto:mode-support@asilvainnovations.com">mode-support@asilvainnovations.com</a></p>
+   <p>CDRRMO and privacy requests: <a href="mailto:cdrrmo.ormoccity@gmail.com">cdrrmo.ormoccity@gmail.com</a></p>
+  </div>
+  <nav aria-label="Explore">
+   <h2>Explore</h2>
+   <ul>
+    <li><a href="/">MODE home</a></li>
+    <li><a href="/about">About MODE</a></li>
+    <li><a href="/faq">Frequently asked questions</a></li>
+    <li><a href="/support">Support</a></li>
+    <li><a href="/mode-overview.html">Overview</a></li>
+    <li><a href="/mode-user-guide.html">User Guide</a></li>
+    <li><a href="/systems-diagnosis.html">Systems Diagnosis</a></li>
+    <li><a href="/validation.html">Validation</a></li>
+   </ul>
+  </nav>
+  <nav aria-label="Policies">
+   <h2>Policies</h2>
+   <ul>
+    <li><a href="/policies/privacy">Privacy Policy</a></li>
+    <li><a href="/policies/terms">Terms of Use</a></li>
+    <li><a href="/policies/accessibility">Accessibility Statement</a></li>
+    <li><a href="/policies/cookies">Cookies and Device Storage</a></li>
+   </ul>
+  </nav>
+ </div>
+ <p class="ms-limit">MODE is a decision-support, workflow and records platform. It does not issue official hazard warnings or evacuation orders, declare a State of Calamity or State of Imminent Disaster, or command field operations. Draft content stays draft until it is validated and approved.</p>
+</footer>
+<!-- /mode:shell-footer -->
+</body>
+</html>
