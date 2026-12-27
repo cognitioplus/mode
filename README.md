@@ -139,8 +139,8 @@ retired on 9 Dec 2026 are in `legacy/public-pages/` and redirect to their app sc
 
 ```bash
 # Prerequisites: Node 26.x, Git
-git clone https://github.com/asilvainnovations/ormoc-drrmo.git
-cd ormoc-drrmo
+git clone https://github.com/cognitioplus/mode.git
+cd mode
 cp .env.example .env   # set VITE_SUPABASE_URL and publishable key (training project preferred)
 npm install
 npm run dev            # Vite dev server
