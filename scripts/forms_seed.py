@@ -7,7 +7,8 @@ persons, evacuees, patients or informants. Loaded as drafts; the CDRRMO Head app
 
 HAZARD_OPTS = ['Tropical cyclone', 'Storm surge', 'Riverine flood', 'Flash flood', 'Rain-induced landslide', 'Drought (El Nino)',
                'Extreme heat', 'Earthquake', 'Tsunami', 'Industrial / geothermal incident', 'Disease outbreak', 'Other']
-CLUSTER_OPTS = ['Food and Non-Food Items', 'Camp Coordination and Camp Management', 'Protection', 'Health (WASH, nutrition, MHPSS)',
+CLUSTER_OPTS = ['Food and Non-Food Items', 'Camp Coordination and Camp Management', 'Protection', 'Health (medical, nutrition, MHPSS)',
+                'Water, Sanitation and Hygiene (WASH)',
                 'Logistics', 'Emergency Telecommunications', 'Education', 'Search, Rescue and Retrieval', 'Law and Order',
                 'Management of the Dead and Missing']
 STREAMS = ['City Traffic Monitoring', 'Public Safety', 'Emergency Monitoring']

@@ -8,13 +8,14 @@ insert into public.response_clusters (id, code, name, national_lead, lead_office
 ('52e37fc5-77bb-56b3-a050-dc791bec4fb2'::uuid, 'FNFI', 'Food and Non-Food Items', 'DSWD', '2a4b7581-aa86-53dc-80f7-a5981f8ff245'::uuid, 'Prepositioning and distribution of family food packs and non-food items.', 1),
 ('e3b36ad4-0c91-5060-9d74-e63eab234f78'::uuid, 'CCCM', 'Camp Coordination and Camp Management', 'DSWD', '2a4b7581-aa86-53dc-80f7-a5981f8ff245'::uuid, 'Evacuation centre management; City CCCM Team (EO s. 2022).', 2),
 ('6bdc1ad0-ba12-5c72-a2f2-f2ef0d7b7519'::uuid, 'PROT', 'Protection', 'DSWD', '2a4b7581-aa86-53dc-80f7-a5981f8ff245'::uuid, 'Protection of women, children, older persons and persons with disability in evacuation.', 3),
-('11071c27-8c45-5fdd-9b4b-4cbcdcd92181'::uuid, 'HEALTH', 'Health (WASH, nutrition, MHPSS)', 'DOH', 'b9f74b42-f104-5d8a-8c41-b1e65361f1f7'::uuid, 'Medical, public health, WASH, nutrition and mental health and psychosocial support.', 4),
-('edb7ea2f-c4e9-55c9-b215-563bb0a0a162'::uuid, 'LOG', 'Logistics', 'OCD', '90ce7749-688c-5509-90de-530025585eb1'::uuid, 'Warehousing, transport, fuel and supply chain.', 5),
-('4f405ee9-55a6-5267-ae32-7414967f3be1'::uuid, 'ETC', 'Emergency Telecommunications', 'OCD / DICT', '02f015dc-c1db-5e63-b70c-adf7b7f61118'::uuid, 'Radio, satellite and data links for the EOC, field teams and barangays.', 6),
-('b1fd65d7-f80d-5419-81f6-509b5e6953eb'::uuid, 'EDUC', 'Education', 'DepEd', 'bccb6441-da50-5d73-866d-0b1b629fc454'::uuid, 'School safety, use of schools as evacuation centres and learning continuity.', 7),
-('c7ecd4fc-0cc7-54fb-942f-9aa6846888d8'::uuid, 'SRR', 'Search, Rescue and Retrieval', 'AFP', '02f015dc-c1db-5e63-b70c-adf7b7f61118'::uuid, 'CDRRMO rescue team with BFP and partners.', 8),
-('c91440a3-eec5-5e0b-8a1a-c6b5c4d8d59d'::uuid, 'LAO', 'Law and Order', 'PNP', '3d6a7312-a568-5afb-b01a-ffa7c191c933'::uuid, 'Security of evacuation centres, traffic and relief convoys.', 9),
-('88118bd8-4cf1-56e1-b27f-c43d69da853e'::uuid, 'MDM', 'Management of the Dead and Missing', 'DILG', 'b9f74b42-f104-5d8a-8c41-b1e65361f1f7'::uuid, 'MDM cluster protocol (CDRRMC Res. No. 06 s. 2021, to be widened to all hazards).', 10)
+('11071c27-8c45-5fdd-9b4b-4cbcdcd92181'::uuid, 'HEALTH', 'Health (medical, nutrition, MHPSS)', 'DOH', 'b9f74b42-f104-5d8a-8c41-b1e65361f1f7'::uuid, 'Medical, public health, nutrition and mental health and psychosocial support.', 4),
+('6d821a3c-0bbb-5f41-9c7a-b5f8c0c48b4b'::uuid, 'WASH', 'Water, Sanitation and Hygiene', 'DOH', 'b9f74b42-f104-5d8a-8c41-b1e65361f1f7'::uuid, 'Safe water, sanitation, hygiene and vector control in evacuation centres and affected barangays.', 5),
+('edb7ea2f-c4e9-55c9-b215-563bb0a0a162'::uuid, 'LOG', 'Logistics', 'OCD', '90ce7749-688c-5509-90de-530025585eb1'::uuid, 'Warehousing, transport, fuel and supply chain.', 6),
+('4f405ee9-55a6-5267-ae32-7414967f3be1'::uuid, 'ETC', 'Emergency Telecommunications', 'OCD / DICT', '02f015dc-c1db-5e63-b70c-adf7b7f61118'::uuid, 'Radio, satellite and data links for the EOC, field teams and barangays.', 7),
+('b1fd65d7-f80d-5419-81f6-509b5e6953eb'::uuid, 'EDUC', 'Education', 'DepEd', 'bccb6441-da50-5d73-866d-0b1b629fc454'::uuid, 'School safety, use of schools as evacuation centres and learning continuity.', 8),
+('c7ecd4fc-0cc7-54fb-942f-9aa6846888d8'::uuid, 'SRR', 'Search, Rescue and Retrieval', 'AFP', '02f015dc-c1db-5e63-b70c-adf7b7f61118'::uuid, 'CDRRMO rescue team with BFP and partners.', 9),
+('c91440a3-eec5-5e0b-8a1a-c6b5c4d8d59d'::uuid, 'LAO', 'Law and Order', 'PNP', '3d6a7312-a568-5afb-b01a-ffa7c191c933'::uuid, 'Security of evacuation centres, traffic and relief convoys.', 10),
+('88118bd8-4cf1-56e1-b27f-c43d69da853e'::uuid, 'MDM', 'Management of the Dead and Missing', 'DILG', 'b9f74b42-f104-5d8a-8c41-b1e65361f1f7'::uuid, 'MDM cluster protocol (CDRRMC Res. No. 06 s. 2021, to be widened to all hazards).', 11)
 on conflict (code) do nothing;
 
 insert into public.contingency_plans (id, code, title, hazard_code, scenario, warning_time, activation_triggers, status, adopted_ref, adopted_on, valid_until, vault_document_id, hazard_codes) values
@@ -45,6 +46,7 @@ insert into public.cp_activation_items (id, plan_id, item_kind, item_code, state
 ('37f5f8c5-cd40-5d1e-950e-644e795f9c5e'::uuid, 'f608bb90-0195-50b8-9ff3-0213328a196d'::uuid, 'cluster', 'LAO', 'on', 'red', null),
 ('4e8413dd-c7e5-50e9-b80c-6e30890682af'::uuid, 'f608bb90-0195-50b8-9ff3-0213328a196d'::uuid, 'cluster', 'EDUC', 'standby', 'red', null),
 ('cac1b0c1-b428-5b51-9311-857532366549'::uuid, 'f608bb90-0195-50b8-9ff3-0213328a196d'::uuid, 'cluster', 'MDM', 'standby', 'red', null),
+('c3014039-b347-55cd-afe4-1b3564b79d3d'::uuid, 'f608bb90-0195-50b8-9ff3-0213328a196d'::uuid, 'cluster', 'WASH', 'on', 'red', null),
 ('c3df6a00-ae86-5d6e-af80-ccaa19cdc1ac'::uuid, '2548f9ea-6875-570b-a58f-f40e23ce242e'::uuid, 'module', 'operations', 'on', 'red', null),
 ('3bf04069-ac99-5a75-8196-2f6b1b6d9488'::uuid, '2548f9ea-6875-570b-a58f-f40e23ce242e'::uuid, 'module', 'planning', 'on', 'blue', null),
 ('274c44d9-165d-5121-b050-c7541f7b021c'::uuid, '2548f9ea-6875-570b-a58f-f40e23ce242e'::uuid, 'module', 'logistics', 'on', 'blue', null),
@@ -62,6 +64,7 @@ insert into public.cp_activation_items (id, plan_id, item_kind, item_code, state
 ('ff90f553-c8c5-5872-b4a6-e19cb557b959'::uuid, '2548f9ea-6875-570b-a58f-f40e23ce242e'::uuid, 'cluster', 'LAO', 'on', 'red', null),
 ('c25f5d3e-ae19-5c1a-964f-fc44c7de823f'::uuid, '2548f9ea-6875-570b-a58f-f40e23ce242e'::uuid, 'cluster', 'PROT', 'on', 'red', null),
 ('b984112d-cfbe-5336-8516-3a2c10ab4010'::uuid, '2548f9ea-6875-570b-a58f-f40e23ce242e'::uuid, 'cluster', 'EDUC', 'standby', 'red', null),
+('38460619-109e-58ca-83b9-648d58048e84'::uuid, '2548f9ea-6875-570b-a58f-f40e23ce242e'::uuid, 'cluster', 'WASH', 'on', 'red', null),
 ('b6c8feaf-127d-5f47-988c-00c2014f4502'::uuid, 'c556ad66-a171-59fb-abb2-9f4f0977138a'::uuid, 'module', 'operations', 'on', 'red', null),
 ('87de87e9-8314-5516-a9d5-5f6c1018346d'::uuid, 'c556ad66-a171-59fb-abb2-9f4f0977138a'::uuid, 'module', 'planning', 'on', 'blue', null),
 ('4eb91ecb-9fe7-5ad8-a1e9-262cf05865cb'::uuid, 'c556ad66-a171-59fb-abb2-9f4f0977138a'::uuid, 'module', 'logistics', 'on', 'blue', null),
@@ -70,6 +73,7 @@ insert into public.cp_activation_items (id, plan_id, item_kind, item_code, state
 ('4411662e-7c97-578d-8fe7-2f3b92683a7f'::uuid, 'c556ad66-a171-59fb-abb2-9f4f0977138a'::uuid, 'cluster', 'CCCM', 'lead', 'red', 'Lead. Anchored on the six CSWD districts: each District Camp Coordinator runs the centres in that district. Current City centres: Dolores (District 1), Curva and Margen (District 2), Danhug (District 4). Families move and stay together.'),
 ('f936867e-c567-52ed-a3c1-ad5b468c5a66'::uuid, 'c556ad66-a171-59fb-abb2-9f4f0977138a'::uuid, 'cluster', 'HEALTH', 'standby', 'red', null),
 ('2d52b89c-d223-5b0b-9ca6-0bb91974b962'::uuid, 'c556ad66-a171-59fb-abb2-9f4f0977138a'::uuid, 'cluster', 'FNFI', 'standby', 'red', null),
+('8f161ab8-3af8-5c41-8551-3af9f51df206'::uuid, 'c556ad66-a171-59fb-abb2-9f4f0977138a'::uuid, 'cluster', 'WASH', 'standby', 'red', null),
 ('6eb5f0c7-c571-5f99-94f9-d8cf958333e1'::uuid, '69cb356d-4217-5eac-a41a-8ae3cc1bcf1b'::uuid, 'module', 'operations', 'on', 'red', null),
 ('692c54ad-0746-532f-beb1-219c32e78b54'::uuid, '69cb356d-4217-5eac-a41a-8ae3cc1bcf1b'::uuid, 'module', 'planning', 'on', 'blue', null),
 ('718f0f8f-c858-5c5e-9e8d-69148aa8f0fb'::uuid, '69cb356d-4217-5eac-a41a-8ae3cc1bcf1b'::uuid, 'module', 'logistics', 'on', 'blue', null),
@@ -77,68 +81,81 @@ insert into public.cp_activation_items (id, plan_id, item_kind, item_code, state
 ('bec66389-a583-5333-8e8f-681b5fb9523b'::uuid, '69cb356d-4217-5eac-a41a-8ae3cc1bcf1b'::uuid, 'cluster', 'SRR', 'lead', 'red', null),
 ('64772a1a-c53e-5568-9e9a-de2b0eeb58fc'::uuid, '69cb356d-4217-5eac-a41a-8ae3cc1bcf1b'::uuid, 'cluster', 'HEALTH', 'lead', 'red', null),
 ('850c58aa-2db1-5c81-8b96-e8a767220908'::uuid, '69cb356d-4217-5eac-a41a-8ae3cc1bcf1b'::uuid, 'cluster', 'LOG', 'standby', 'red', null),
+('ff9ebfc1-eabb-568f-b569-5939c3246f15'::uuid, '69cb356d-4217-5eac-a41a-8ae3cc1bcf1b'::uuid, 'cluster', 'WASH', 'lead', 'red', null),
 ('ac47d829-280f-53ae-8a5b-aaa350488678'::uuid, 'f42766ec-cd0f-5e95-836a-4523d5298c5c'::uuid, 'module', 'planning', 'on', 'blue', null),
 ('12c43c0e-e288-5c44-856a-51f6afd05a82'::uuid, 'f42766ec-cd0f-5e95-836a-4523d5298c5c'::uuid, 'module', 'cluster_desks', 'lead', 'blue', null),
 ('8f5e1cef-aff0-5ccb-b7f4-4c568ad6ae3a'::uuid, 'f42766ec-cd0f-5e95-836a-4523d5298c5c'::uuid, 'cluster', 'HEALTH', 'lead', 'blue', null),
 ('1890a074-1347-5541-8c0a-86e44466eebf'::uuid, 'f42766ec-cd0f-5e95-836a-4523d5298c5c'::uuid, 'cluster', 'FNFI', 'standby', 'blue', null),
+('ea7accc0-f369-53df-9529-dcb787583cee'::uuid, 'f42766ec-cd0f-5e95-836a-4523d5298c5c'::uuid, 'cluster', 'WASH', 'lead', 'blue', null),
 ('c0d56373-640f-5b7d-9c6f-bffb9c01b6da'::uuid, '65a0c281-83a6-5e4c-9d4d-7c159d6ffe59'::uuid, 'module', 'planning', 'on', 'blue', null),
 ('5b7f226a-ed60-5eea-a19b-602bea7e7c2c'::uuid, '65a0c281-83a6-5e4c-9d4d-7c159d6ffe59'::uuid, 'module', 'logistics', 'on', 'blue', null),
 ('b51e8112-9e5b-5290-9d4d-72a3ab94405f'::uuid, '65a0c281-83a6-5e4c-9d4d-7c159d6ffe59'::uuid, 'module', 'finance_admin', 'on', 'blue', null),
 ('e3f537e3-9b11-5443-9858-cc3a68a95857'::uuid, '65a0c281-83a6-5e4c-9d4d-7c159d6ffe59'::uuid, 'module', 'cluster_desks', 'lead', 'blue', null),
 ('6bac854e-df6d-5b30-9323-4f3e7bcb0218'::uuid, '65a0c281-83a6-5e4c-9d4d-7c159d6ffe59'::uuid, 'cluster', 'HEALTH', 'lead', 'blue', null),
 ('6ebe8d67-07ca-5f95-ab1d-78590fc3d5a1'::uuid, '65a0c281-83a6-5e4c-9d4d-7c159d6ffe59'::uuid, 'cluster', 'LOG', 'standby', 'blue', null),
+('63e7b478-bd4d-5541-ad2a-b6cae3673907'::uuid, '65a0c281-83a6-5e4c-9d4d-7c159d6ffe59'::uuid, 'cluster', 'WASH', 'lead', 'blue', null),
 ('dcbd6453-507f-52f8-b528-7b4bcc70a318'::uuid, '5dbc72ee-d4a9-5451-b428-a0849ff4e0bd'::uuid, 'module', 'operations', 'on', 'red', null),
 ('be927e1d-01eb-53e4-99a3-3a59572504c4'::uuid, '5dbc72ee-d4a9-5451-b428-a0849ff4e0bd'::uuid, 'module', 'planning', 'on', 'blue', null),
 ('0a081d78-297d-5f77-ae19-49084fb191d7'::uuid, '5dbc72ee-d4a9-5451-b428-a0849ff4e0bd'::uuid, 'module', 'cluster_desks', 'lead', 'red', null),
 ('eb3918e3-c7fe-57be-84dc-6ee9f73d7aa2'::uuid, '5dbc72ee-d4a9-5451-b428-a0849ff4e0bd'::uuid, 'cluster', 'LAO', 'lead', 'red', null),
 ('32055703-bee7-5b2c-8f65-f11612441db7'::uuid, '5dbc72ee-d4a9-5451-b428-a0849ff4e0bd'::uuid, 'cluster', 'SRR', 'lead', 'red', null),
-('f06bfd15-7927-50d6-a827-fab511296b22'::uuid, '5dbc72ee-d4a9-5451-b428-a0849ff4e0bd'::uuid, 'cluster', 'HEALTH', 'standby', 'red', null)
+('f06bfd15-7927-50d6-a827-fab511296b22'::uuid, '5dbc72ee-d4a9-5451-b428-a0849ff4e0bd'::uuid, 'cluster', 'HEALTH', 'standby', 'red', null),
+('0895f022-0b18-50a1-bf7d-84433bc2af17'::uuid, '5dbc72ee-d4a9-5451-b428-a0849ff4e0bd'::uuid, 'cluster', 'WASH', 'standby', 'red', null)
 on conflict (plan_id, item_kind, item_code) do nothing;
 
-insert into public.eoc_positions (id, code, title, section, min_level, cluster_code, sort) values
-('ea0936a0-3c78-53ee-ba6f-661fb157c18f'::uuid, 'EOC-MGR', 'EOC Manager', 'command', 'blue', null, 1),
-('44fd7c8c-d6de-5ea4-82d9-a8e95654104c'::uuid, 'CMD-PIO', 'Public Information Officer', 'command_staff', 'red', null, 2),
-('ba49e430-9e18-5006-97d3-31d9cc754bca'::uuid, 'CMD-LIAISON', 'Liaison Officer', 'command_staff', 'red', null, 3),
-('47917ed0-7fcc-5a83-9db5-29c64f535cc6'::uuid, 'CMD-SAFETY', 'Safety Officer', 'command_staff', 'red', null, 4),
-('e0fa1bba-31e8-559f-af82-e8e2397c9af5'::uuid, 'OPS-CHIEF', 'Operations Section Chief', 'operations', 'red', null, 5),
-('8b85a3b9-f8c8-599b-9ef2-7af7514af179'::uuid, 'PLAN-CHIEF', 'Planning Section Chief', 'planning', 'red', null, 6),
-('48ef4631-9f67-5441-87bb-c256bfdca052'::uuid, 'PLAN-SIT', 'Situation Unit (SitReps)', 'planning', 'blue', null, 7),
-('418f9e1a-d210-525b-9b10-db7441cb968a'::uuid, 'PLAN-PDRA', 'PDRA and Anticipatory Action Desk', 'planning', 'blue', null, 8),
-('71899bd0-a735-5edb-8b39-137f5c89c849'::uuid, 'PLAN-GIS', 'GIS and Information Management (Geo-COP)', 'planning', 'blue', null, 9),
-('c7225476-7602-56db-969b-19cc061b6057'::uuid, 'LOG-CHIEF', 'Logistics Section Chief', 'logistics', 'blue', null, 10),
-('49489829-3e79-5785-a1b4-fee4f068b89e'::uuid, 'FIN-CHIEF', 'Finance and Administration Section Chief', 'finance_admin', 'red', null, 11),
-('4c1e2b3a-8087-5e63-81fa-8941ce083a58'::uuid, 'DESK-FNFI', 'Food and Non-Food Items cluster desk', 'cluster_desk', 'red', 'FNFI', 12),
-('6fe4e7b0-c8a6-5cac-a173-9d2847301275'::uuid, 'DESK-CCCM', 'Camp Coordination and Camp Management cluster desk', 'cluster_desk', 'red', 'CCCM', 13),
-('6916578c-9d31-5699-b4e9-f9ddf6aed6f8'::uuid, 'DESK-PROT', 'Protection cluster desk', 'cluster_desk', 'red', 'PROT', 14),
-('e4d4b5fc-ebf3-548d-ad09-c39980579ba0'::uuid, 'DESK-HEALTH', 'Health (WASH, nutrition, MHPSS) cluster desk', 'cluster_desk', 'red', 'HEALTH', 15),
-('94b15d52-0c52-523a-b8b6-8a746346d1e6'::uuid, 'DESK-LOG', 'Logistics cluster desk', 'cluster_desk', 'red', 'LOG', 16),
-('83576e76-672c-53f2-abb7-246026e0d3d8'::uuid, 'DESK-ETC', 'Emergency Telecommunications cluster desk', 'cluster_desk', 'red', 'ETC', 17),
-('978a89a6-e7c2-5247-825c-a5a6a56a1973'::uuid, 'DESK-EDUC', 'Education cluster desk', 'cluster_desk', 'red', 'EDUC', 18),
-('84642fba-abdc-5e3b-a05a-958ab6479a0d'::uuid, 'DESK-SRR', 'Search, Rescue and Retrieval cluster desk', 'cluster_desk', 'red', 'SRR', 19),
-('500de9be-25e7-5566-86b5-348bfe4c8b01'::uuid, 'DESK-LAO', 'Law and Order cluster desk', 'cluster_desk', 'red', 'LAO', 20),
-('c9886f0b-f34f-572d-b39c-c9db33a0375e'::uuid, 'DESK-MDM', 'Management of the Dead and Missing cluster desk', 'cluster_desk', 'red', 'MDM', 21),
-('29ec75cc-705b-5d8e-9942-42e110e2d965'::uuid, 'BRGY-D1', 'Barangay Liaison Desk, cluster D1', 'barangay_desk', 'red', null, 22),
-('c352c98e-ab59-5052-9050-10ab20a4d17e'::uuid, 'BRGY-D2', 'Barangay Liaison Desk, cluster D2', 'barangay_desk', 'red', null, 23),
-('d12c67fe-decb-5c22-80f5-d1f7d4e26ee9'::uuid, 'BRGY-D3', 'Barangay Liaison Desk, cluster D3', 'barangay_desk', 'red', null, 24),
-('57fb21dc-e592-58a1-ae7c-d9e52d1f4c59'::uuid, 'BRGY-D4', 'Barangay Liaison Desk, cluster D4', 'barangay_desk', 'red', null, 25),
-('2e6efd0a-a827-5e0a-9611-2e69ddbd624f'::uuid, 'BRGY-D5', 'Barangay Liaison Desk, cluster D5', 'barangay_desk', 'red', null, 26),
-('722ab28b-1b89-59d8-85ce-165869e59c29'::uuid, 'BRGY-D6', 'Barangay Liaison Desk, cluster D6', 'barangay_desk', 'red', null, 27)
+insert into public.eoc_positions (id, code, title, section, min_level, cluster_code, sort, required_depth, reports_to, staffing_source, designation_control) values
+('ea0936a0-3c78-53ee-ba6f-661fb157c18f'::uuid, 'EOC-MGR', 'EOC Manager', 'command', 'blue', null, 1, 3, null, 'Designated by competent authority; from the CDRRMO or another qualified official as approved.', 'Written designation, role profile, authority limits and alternate.'),
+('44fd7c8c-d6de-5ea4-82d9-a8e95654104c'::uuid, 'CMD-PIO', 'Public Information Officer', 'command_staff', 'red', null, 2, 3, 'EOC-MGR', null, null),
+('ba49e430-9e18-5006-97d3-31d9cc754bca'::uuid, 'CMD-LIAISON', 'Liaison Officer', 'command_staff', 'red', null, 3, 3, 'EOC-MGR', null, null),
+('47917ed0-7fcc-5a83-9db5-29c64f535cc6'::uuid, 'CMD-SAFETY', 'Safety Officer', 'command_staff', 'red', null, 4, 3, 'EOC-MGR', null, null),
+('e0fa1bba-31e8-559f-af82-e8e2397c9af5'::uuid, 'OPS-CHIEF', 'Operations Section Chief', 'operations', 'red', null, 5, 3, 'EOC-MGR', 'CDRRMO Operations, Training and Field Monitoring Unit and response-agency representatives.', 'Competency and role-specific job action sheet.'),
+('8b85a3b9-f8c8-599b-9ef2-7af7514af179'::uuid, 'PLAN-CHIEF', 'Planning Section Chief', 'planning', 'red', null, 6, 3, 'EOC-MGR', 'CDRRMO Research and Planning Unit, GIS/ICT and agency information focal persons.', 'Data access, reporting standards and information-quality requirements.'),
+('48ef4631-9f67-5441-87bb-c256bfdca052'::uuid, 'PLAN-SIT', 'Situation Unit (SitReps)', 'planning', 'blue', null, 7, 3, 'PLAN-CHIEF', 'CDRRMO Research and Planning Unit, with OpCen duty staff of the Administration and Warning Unit.', 'Data access, reporting standards and information-quality requirements.'),
+('418f9e1a-d210-525b-9b10-db7441cb968a'::uuid, 'PLAN-PDRA', 'PDRA and Anticipatory Action Desk', 'planning', 'blue', null, 8, 3, 'PLAN-CHIEF', 'CDRRMO Research and Planning Unit, GIS/ICT and agency information focal persons.', 'Data access, reporting standards and information-quality requirements.'),
+('71899bd0-a735-5edb-8b39-137f5c89c849'::uuid, 'PLAN-GIS', 'GIS and Information Management (Geo-COP)', 'planning', 'blue', null, 9, 3, 'PLAN-CHIEF', 'CDRRMO Research and Planning Unit, GIS/ICT and agency information focal persons.', 'Data access, reporting standards and information-quality requirements.'),
+('a3c2bd48-02f8-5827-aacf-32c0eb006d1d'::uuid, 'PLAN-DOC', 'Documentation Unit (logbook, decisions, records)', 'planning', 'red', null, 10, 2, 'PLAN-CHIEF', 'CDRRMO Research and Planning Unit, GIS/ICT and agency information focal persons.', 'Data access, reporting standards and information-quality requirements.'),
+('c7225476-7602-56db-969b-19cc061b6057'::uuid, 'LOG-CHIEF', 'Logistics Section Chief', 'logistics', 'blue', null, 11, 3, 'EOC-MGR', 'CDRRMO support staff and City supply, property, procurement and transport offices.', 'Clear separation of operational request, procurement, custody and financial approval.'),
+('3b872e66-8d74-50f7-9684-e3c6f2503c7f'::uuid, 'LOG-SUP', 'Supplies and Warehouse', 'logistics', 'red', null, 12, 2, 'LOG-CHIEF', 'CDRRMO support staff and City supply, property, procurement and transport offices.', 'Clear separation of operational request, procurement, custody and financial approval.'),
+('9621b939-6a5d-5c90-b5a8-58e06eccda0c'::uuid, 'LOG-TRN', 'Transport and Fuel', 'logistics', 'red', null, 13, 2, 'LOG-CHIEF', 'CDRRMO support staff and City supply, property, procurement and transport offices.', 'Clear separation of operational request, procurement, custody and financial approval.'),
+('5c046ae8-560f-52f8-b475-5221c32ebbe1'::uuid, 'LOG-FAC', 'EOC Facility, Meals and Staff Care', 'logistics', 'red', null, 14, 2, 'LOG-CHIEF', 'CDRRMO support staff and City supply, property, procurement and transport offices.', 'Clear separation of operational request, procurement, custody and financial approval.'),
+('456eb23a-1a64-518e-8c75-5ecf32fa251a'::uuid, 'LOG-COM', 'Communications and Equipment', 'logistics', 'red', null, 15, 2, 'LOG-CHIEF', 'CDRRMO support staff and City supply, property, procurement and transport offices.', 'Clear separation of operational request, procurement, custody and financial approval.'),
+('49489829-3e79-5785-a1b4-fee4f068b89e'::uuid, 'FIN-CHIEF', 'Finance and Administration Section Chief', 'finance_admin', 'red', null, 16, 3, 'EOC-MGR', 'Authorised administrative, budget, accounting and HR personnel.', 'Maintain lawful approval and transaction controls.'),
+('2aa024fa-39a1-51a3-a68e-d4b4fc8bc018'::uuid, 'FIN-FUND', 'QRF and Anticipatory Action Fund Tracking', 'finance_admin', 'red', null, 17, 2, 'FIN-CHIEF', 'Authorised administrative, budget, accounting and HR personnel.', 'Maintain lawful approval and transaction controls.'),
+('0a364a5c-3c4a-5d87-a5e2-b73f0059cabe'::uuid, 'FIN-REC', 'Procurement, Cost and Donation Records', 'finance_admin', 'red', null, 18, 2, 'FIN-CHIEF', 'Authorised administrative, budget, accounting and HR personnel.', 'Maintain lawful approval and transaction controls.'),
+('5274453b-6bc9-59b0-967c-f132e6548c7b'::uuid, 'FIN-TIME', 'Staff Time and Personnel', 'finance_admin', 'red', null, 19, 2, 'FIN-CHIEF', 'Authorised administrative, budget, accounting and HR personnel.', 'Maintain lawful approval and transaction controls.'),
+('4c1e2b3a-8087-5e63-81fa-8941ce083a58'::uuid, 'DESK-FNFI', 'Food and Non-Food Items cluster desk', 'cluster_desk', 'red', 'FNFI', 20, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('6fe4e7b0-c8a6-5cac-a173-9d2847301275'::uuid, 'DESK-CCCM', 'Camp Coordination and Camp Management cluster desk', 'cluster_desk', 'red', 'CCCM', 21, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('6916578c-9d31-5699-b4e9-f9ddf6aed6f8'::uuid, 'DESK-PROT', 'Protection cluster desk', 'cluster_desk', 'red', 'PROT', 22, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('e4d4b5fc-ebf3-548d-ad09-c39980579ba0'::uuid, 'DESK-HEALTH', 'Health (medical, nutrition, MHPSS) cluster desk', 'cluster_desk', 'red', 'HEALTH', 23, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('65bbe849-514d-5ff6-8964-bd1653327c6d'::uuid, 'DESK-WASH', 'Water, Sanitation and Hygiene cluster desk', 'cluster_desk', 'red', 'WASH', 24, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('94b15d52-0c52-523a-b8b6-8a746346d1e6'::uuid, 'DESK-LOG', 'Logistics cluster desk', 'cluster_desk', 'red', 'LOG', 25, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('83576e76-672c-53f2-abb7-246026e0d3d8'::uuid, 'DESK-ETC', 'Emergency Telecommunications cluster desk', 'cluster_desk', 'red', 'ETC', 26, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('978a89a6-e7c2-5247-825c-a5a6a56a1973'::uuid, 'DESK-EDUC', 'Education cluster desk', 'cluster_desk', 'red', 'EDUC', 27, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('84642fba-abdc-5e3b-a05a-958ab6479a0d'::uuid, 'DESK-SRR', 'Search, Rescue and Retrieval cluster desk', 'cluster_desk', 'red', 'SRR', 28, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('500de9be-25e7-5566-86b5-348bfe4c8b01'::uuid, 'DESK-LAO', 'Law and Order cluster desk', 'cluster_desk', 'red', 'LAO', 29, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('c9886f0b-f34f-572d-b39c-c9db33a0375e'::uuid, 'DESK-MDM', 'Management of the Dead and Missing cluster desk', 'cluster_desk', 'red', 'MDM', 30, 3, null, 'Focal person of the cluster lead office or partner agency.', 'Written focal-person designation and alternate; the agency keeps its mandate.'),
+('29ec75cc-705b-5d8e-9942-42e110e2d965'::uuid, 'BRGY-D1', 'Barangay Liaison Desk, cluster D1', 'barangay_desk', 'red', null, 31, 3, 'PLAN-SIT', 'Barangay cluster coordinator (proposal for validation, Ch.2 sec. 10.2).', 'Advises only: the evacuation decision stays with the Punong Barangay or the Mayor.'),
+('c352c98e-ab59-5052-9050-10ab20a4d17e'::uuid, 'BRGY-D2', 'Barangay Liaison Desk, cluster D2', 'barangay_desk', 'red', null, 32, 3, 'PLAN-SIT', 'Barangay cluster coordinator (proposal for validation, Ch.2 sec. 10.2).', 'Advises only: the evacuation decision stays with the Punong Barangay or the Mayor.'),
+('d12c67fe-decb-5c22-80f5-d1f7d4e26ee9'::uuid, 'BRGY-D3', 'Barangay Liaison Desk, cluster D3', 'barangay_desk', 'red', null, 33, 3, 'PLAN-SIT', 'Barangay cluster coordinator (proposal for validation, Ch.2 sec. 10.2).', 'Advises only: the evacuation decision stays with the Punong Barangay or the Mayor.'),
+('57fb21dc-e592-58a1-ae7c-d9e52d1f4c59'::uuid, 'BRGY-D4', 'Barangay Liaison Desk, cluster D4', 'barangay_desk', 'red', null, 34, 3, 'PLAN-SIT', 'Barangay cluster coordinator (proposal for validation, Ch.2 sec. 10.2).', 'Advises only: the evacuation decision stays with the Punong Barangay or the Mayor.'),
+('2e6efd0a-a827-5e0a-9611-2e69ddbd624f'::uuid, 'BRGY-D5', 'Barangay Liaison Desk, cluster D5', 'barangay_desk', 'red', null, 35, 3, 'PLAN-SIT', 'Barangay cluster coordinator (proposal for validation, Ch.2 sec. 10.2).', 'Advises only: the evacuation decision stays with the Punong Barangay or the Mayor.'),
+('722ab28b-1b89-59d8-85ce-165869e59c29'::uuid, 'BRGY-D6', 'Barangay Liaison Desk, cluster D6', 'barangay_desk', 'red', null, 36, 3, 'PLAN-SIT', 'Barangay cluster coordinator (proposal for validation, Ch.2 sec. 10.2).', 'Advises only: the evacuation decision stays with the Punong Barangay or the Mayor.')
 on conflict (code) do nothing;
 
-insert into public.barangay_clusters (id, code, name, is_pilot, pilot_from, pilot_to, note) values
-('d4c4b928-08e8-5e68-b211-7ede898638d6'::uuid, 'D1', 'East: uplands and city fringe', true, '2027-06-01'::date, '2027-11-30'::date, 'Pilot cluster, June-November 2027 (MOO Ch.2 sec. 10.2)'),
-('1abf4250-2da8-559f-a5c8-e2feb766963e'::uuid, 'D2', 'Western plain', false, null::date, null::date, null),
-('d0b5adc7-bad3-5e87-bed2-bef9d7d6d0a6'::uuid, 'D3', 'West coast by the poblacion', true, '2027-06-01'::date, '2027-11-30'::date, 'Pilot cluster, June-November 2027 (MOO Ch.2 sec. 10.2)'),
-('1813152b-345b-5a85-99ae-708eb698a9bc'::uuid, 'D4', 'Southeast coast and hills', false, null::date, null::date, null),
-('ce6a17dd-207f-5ef2-af03-852f5fe87cc1'::uuid, 'D5', 'Northwest', false, null::date, null::date, null),
-('2bcb6358-fdb6-5cb0-bd1d-be5cab0e832a'::uuid, 'D6', 'City center', false, null::date, null::date, null)
+insert into public.barangay_clusters (id, code, name, is_pilot, pilot_from, pilot_to, note, backup_comms) values
+('d4c4b928-08e8-5e68-b211-7ede898638d6'::uuid, 'D1', 'East: uplands and city fringe', true, '2027-06-01'::date, '2027-11-30'::date, 'Pilot cluster, June-November 2027 (Manual Ch.2 sec. 10.2)', 'Radio or satellite: this cluster can be cut off.'),
+('1abf4250-2da8-559f-a5c8-e2feb766963e'::uuid, 'D2', 'Western plain', false, null::date, null::date, null, null),
+('d0b5adc7-bad3-5e87-bed2-bef9d7d6d0a6'::uuid, 'D3', 'West coast by the poblacion', true, '2027-06-01'::date, '2027-11-30'::date, 'Pilot cluster, June-November 2027 (Manual Ch.2 sec. 10.2)', null),
+('1813152b-345b-5a85-99ae-708eb698a9bc'::uuid, 'D4', 'Southeast coast and hills', false, null::date, null::date, null, null),
+('ce6a17dd-207f-5ef2-af03-852f5fe87cc1'::uuid, 'D5', 'Northwest', false, null::date, null::date, null, null),
+('2bcb6358-fdb6-5cb0-bd1d-be5cab0e832a'::uuid, 'D6', 'City center', false, null::date, null::date, null, null)
 on conflict (code) do nothing;
 
 -- Barangays named in the proposal, matched by name once the PSGC list is loaded (Settings -> Barangay list).
 -- A cluster or tags already set in the app are kept.
 update public.barangays b set cluster_id = coalesce(b.cluster_id, v.cluster),
   hazard_tags = case when b.hazard_tags = '{}' then v.tags else b.hazard_tags end,
-  hazard_tag_source = coalesce(b.hazard_tag_source, 'Cluster proposal (CDRRMO internal paper, 2026); replace with the updated CDRA (MOO Ch.2 Table 2.4, condition 2)')
+  hazard_tag_source = coalesce(b.hazard_tag_source, 'Cluster proposal (CDRRMO internal paper, 2026); replace with the updated CDRA (Manual Ch.2 Table 2.7, condition 2)')
 from (values
 ('cabaonan', 'd4c4b928-08e8-5e68-b211-7ede898638d6'::uuid, array['landslide']::text[]),
 ('cabintan', 'd4c4b928-08e8-5e68-b211-7ede898638d6'::uuid, array['landslide']::text[]),
@@ -177,6 +194,10 @@ from (values
 ('mahayag', '2bcb6358-fdb6-5cb0-bd1d-be5cab0e832a'::uuid, array['landslide']::text[])
 ) as v(nm, cluster, tags)
 where regexp_replace(lower(regexp_replace(b.name, '\s*\(.*\)', '')), '[^a-z0-9]', '', 'g') = v.nm;
+
+-- The other barangays: the clusters follow the six CSWD districts (20261123000100). A cluster set in the app is kept.
+update public.barangays b set cluster_id = c.id from public.barangay_clusters c
+ where b.cluster_id is null and c.code = 'D' || b.district_id;
 
 insert into public.geo_reference_points (id, code, name, kind, lat, lng, altitude_m, source, note, vault_document_id)
 select 'b3558a9e-c8d8-5a9b-b280-fdac0728ba4e'::uuid, 'EOC', 'Ormoc City EOC', 'eoc', 11.01389600057808, 124.6042871572453, 7.471268260529933, 'KML placemark 0A9E71EA9142E2E2B044 (Google Earth) supplied for MOO development, 6 Nov 2026', 'Initial Geo-COP reference. Not the verified facility footprint; confirm the entrance and building by field survey (EOC Module safeguard 1).', (select id from public.vault_documents where id = '37ed24c0-a5ae-5359-9b43-00692429fe77'::uuid)

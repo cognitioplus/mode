@@ -26,10 +26,10 @@ describe('Figure 1.7 parity: the seed seats exactly the modules the Manual shows
       expect(items.some((i) => i.plan_id === id && i.item_kind === 'cluster' && i.state === 'lead'), code).toBe(true);
     }
   });
-  it('flash flood: SRR and CCCM lead, Health and FNFI on standby', () => {
+  it('flash flood: SRR and CCCM lead, Health, WASH and FNFI on standby', () => {
     const id = [...planIds].find(([, c]) => c === 'CP-FLASHFLOOD')![0];
     const cl = Object.fromEntries(items.filter((i) => i.plan_id === id && i.item_kind === 'cluster').map((i) => [i.item_code, i.state]));
-    expect(cl).toEqual({ SRR: 'lead', CCCM: 'lead', HEALTH: 'standby', FNFI: 'standby' });
+    expect(cl).toEqual({ SRR: 'lead', CCCM: 'lead', HEALTH: 'standby', WASH: 'standby', FNFI: 'standby' });
   });
   it('seats only Planning, the PDRA and AA desk and Logistics from Blue on a Red plan (Table 1.12)', () => {
     const blue = items.filter((i) => i.item_kind === 'module' && i.min_level === 'blue' && planIds.get(i.plan_id) === 'CP-FLOOD-LUNOP').map((i) => i.item_code).sort();

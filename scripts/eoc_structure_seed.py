@@ -1,8 +1,7 @@
 """1.9.0 City EOC structure seed (operational file 06): response clusters, contingency plans and their
 activation sets, EOC positions, barangay clusters and the EOC reference point.
 
-Sources: MOO Ch.1 Draft 1.2 sec. 6.3 (Figures 1.3-1.4, Table 1.4) and Ch.2 Draft 1.2 sec. 10 (Figure 2.5,
-Table 2.4); CDRRMC Res. Nos. 2-A and 2-B s. 2021 (contingency plans); EO s. 2022 on the CCCM Team; the KML
+Sources: Manual Ch.1 v1.3 sec. 6.3 (Figures 1.6-1.7, Table 1.12) and Ch.2 v1.3 sec. 10 (Tables 2.6-2.7); CDRRMC Res. Nos. 2-A and 2-B s. 2021 (contingency plans); EO s. 2022 on the CCCM Team; the KML
 supplied for the Manual. Everything here is a draft for the 1-4 December 2026 validation workshop and is
 edited in the app afterwards; the seed never overwrites a row once loaded."""
 
@@ -11,7 +10,10 @@ CLUSTERS = [
     ('FNFI', 'Food and Non-Food Items', 'DSWD', 'CSWDO', 'Prepositioning and distribution of family food packs and non-food items.'),
     ('CCCM', 'Camp Coordination and Camp Management', 'DSWD', 'CSWDO', 'Evacuation centre management; City CCCM Team (EO s. 2022).'),
     ('PROT', 'Protection', 'DSWD', 'CSWDO', 'Protection of women, children, older persons and persons with disability in evacuation.'),
-    ('HEALTH', 'Health (WASH, nutrition, MHPSS)', 'DOH', 'CHO', 'Medical, public health, WASH, nutrition and mental health and psychosocial support.'),
+    ('HEALTH', 'Health (medical, nutrition, MHPSS)', 'DOH', 'CHO', 'Medical, public health, nutrition and mental health and psychosocial support.'),
+    # Its own City cluster (docs/Ormoc CDRRMO Structure Agreed Understanding.md; Manual Ch.1 v1.3 sec. 6.3.1). DOH AO No. 2020-0032,
+    # Annex 3: the City Health Office leads WASH in independent component cities.
+    ('WASH', 'Water, Sanitation and Hygiene', 'DOH', 'CHO', 'Safe water, sanitation, hygiene and vector control in evacuation centres and affected barangays.'),
     ('LOG', 'Logistics', 'OCD', 'GSO', 'Warehousing, transport, fuel and supply chain.'),
     ('ETC', 'Emergency Telecommunications', 'OCD / DICT', 'CDRRMO', 'Radio, satellite and data links for the EOC, field teams and barangays.'),
     ('EDUC', 'Education', 'DepEd', 'DEPED-SDO', 'School safety, use of schools as evacuation centres and learning continuity.'),
@@ -62,6 +64,10 @@ PLANS = [
      dict(operations='on', planning='on', cluster_desks='lead'), dict(LAO='lead', SRR='lead', HEALTH='standby'), 'red'),
 ]
 
+# WASH is switched on with Health in every plan, as it was while the two were one cluster.
+for _p in PLANS:
+    if 'HEALTH' in _p[12]: _p[12]['WASH'] = _p[12]['HEALTH']
+
 # 1.33.0: hazards each plan covers (hazards.code), to suggest a plan for the hazard named when the level is raised.
 # Extreme heat and disease have no mapping on purpose (no plan; no biological hazard code).
 PLAN_HAZARDS = {
@@ -92,18 +98,63 @@ POSITIONS = [
     ('PLAN-SIT', 'Situation Unit (SitReps)', 'planning', 'blue', None),
     ('PLAN-PDRA', 'PDRA and Anticipatory Action Desk', 'planning', 'blue', None),
     ('PLAN-GIS', 'GIS and Information Management (Geo-COP)', 'planning', 'blue', None),
+    ('PLAN-DOC', 'Documentation Unit (logbook, decisions, records)', 'planning', 'red', None),
     ('LOG-CHIEF', 'Logistics Section Chief', 'logistics', 'blue', None),
+    ('LOG-SUP', 'Supplies and Warehouse', 'logistics', 'red', None),
+    ('LOG-TRN', 'Transport and Fuel', 'logistics', 'red', None),
+    ('LOG-FAC', 'EOC Facility, Meals and Staff Care', 'logistics', 'red', None),
+    ('LOG-COM', 'Communications and Equipment', 'logistics', 'red', None),
     ('FIN-CHIEF', 'Finance and Administration Section Chief', 'finance_admin', 'red', None),
+    ('FIN-FUND', 'QRF and Anticipatory Action Fund Tracking', 'finance_admin', 'red', None),
+    ('FIN-REC', 'Procurement, Cost and Donation Records', 'finance_admin', 'red', None),
+    ('FIN-TIME', 'Staff Time and Personnel', 'finance_admin', 'red', None),
 ] + [(f'DESK-{c[0]}', f'{c[1]} cluster desk', 'cluster_desk', 'red', c[0]) for c in CLUSTERS] \
   + [(f'BRGY-D{i}', f'Barangay Liaison Desk, cluster D{i}', 'barangay_desk', 'red', None) for i in range(1, 7)]
 
-# Barangay clusters from the internal proposal (MOO Ch.2 sec. 10.2). Pilot: D1 and D3, June-November 2027.
+# Seats at Red: 25 besides the cluster desks, the "about 25 a shift" of Ch.2 sec. 10.1. The Manual gives the total, not a list.
+# These follow the unit boxes of Ch.1 Figure 1.6 and the five functions of NDRRMC Memorandum No. 131, s. 2018, sec. 9.3.1; sec. 9.3.3
+# leaves the duty composition to the City. Support seats are two deep (two 12-hour shifts, Ch.1 Table 1.12); the rest three deep.
+SUPPORT_SEATS = ['PLAN-DOC', 'LOG-SUP', 'LOG-TRN', 'LOG-FAC', 'LOG-COM', 'FIN-FUND', 'FIN-REC', 'FIN-TIME']
+
+# Manual Ch.2 v1.3 Table 2.6: section -> (staffing source, Chapter 2 control). Same text as migration 20261227004200.
+STAFFING = {
+    'command': ('Designated by competent authority; from the CDRRMO or another qualified official as approved.',
+        'Written designation, role profile, authority limits and alternate.'),
+    'operations': ('CDRRMO Operations, Training and Field Monitoring Unit and response-agency representatives.',
+        'Competency and role-specific job action sheet.'),
+    'planning': ('CDRRMO Research and Planning Unit, GIS/ICT and agency information focal persons.',
+        'Data access, reporting standards and information-quality requirements.'),
+    'logistics': ('CDRRMO support staff and City supply, property, procurement and transport offices.',
+        'Clear separation of operational request, procurement, custody and financial approval.'),
+    'finance_admin': ('Authorised administrative, budget, accounting and HR personnel.',
+        'Maintain lawful approval and transaction controls.'),
+    'cluster_desk': ('Focal person of the cluster lead office or partner agency.',
+        'Written focal-person designation and alternate; the agency keeps its mandate.'),
+    'barangay_desk': ('Barangay cluster coordinator (proposal for validation, Ch.2 sec. 10.2).',
+        'Advises only: the evacuation decision stays with the Punong Barangay or the Mayor.'),
+}
+# The Situation Unit works beside the OpCen, which the Administration and Warning Unit runs (Agreed Understanding; Memo 131 sec. 9.2.3).
+STAFFING_BY_CODE = {'PLAN-SIT': 'CDRRMO Research and Planning Unit, with OpCen duty staff of the Administration and Warning Unit.'}
+# Who each position reports to (Ch.1 v1.3 Figure 1.6; Ch.2 Table 2.7, condition 3). Cluster desks: no line is drawn.
+REPORTS_TO = {
+    'CMD-PIO': 'EOC-MGR', 'CMD-LIAISON': 'EOC-MGR', 'CMD-SAFETY': 'EOC-MGR', 'OPS-CHIEF': 'EOC-MGR',
+    'PLAN-CHIEF': 'EOC-MGR', 'LOG-CHIEF': 'EOC-MGR', 'FIN-CHIEF': 'EOC-MGR', 'PLAN-SIT': 'PLAN-CHIEF',
+    'PLAN-PDRA': 'PLAN-CHIEF', 'PLAN-GIS': 'PLAN-CHIEF', 'PLAN-DOC': 'PLAN-CHIEF',
+    'LOG-SUP': 'LOG-CHIEF', 'LOG-TRN': 'LOG-CHIEF', 'LOG-FAC': 'LOG-CHIEF', 'LOG-COM': 'LOG-CHIEF',
+    'FIN-FUND': 'FIN-CHIEF', 'FIN-REC': 'FIN-CHIEF', 'FIN-TIME': 'FIN-CHIEF',
+    'BRGY-D1': 'PLAN-SIT', 'BRGY-D2': 'PLAN-SIT',
+    'BRGY-D3': 'PLAN-SIT', 'BRGY-D4': 'PLAN-SIT', 'BRGY-D5': 'PLAN-SIT', 'BRGY-D6': 'PLAN-SIT',
+}
+
+# Barangay clusters from the internal proposal (Manual Ch.2 sec. 10.2). They follow the six CSWD districts, so Lao and San Juan
+# stay in D2: the District Camp Coordinators and the flash-flood lead clusters (SRR, CCCM) work by those districts. Pilot: D1 and D3, June-November 2027.
 BRGY_CLUSTERS = [
     ('D1', 'East: uplands and city fringe', True), ('D2', 'Western plain', False), ('D3', 'West coast by the poblacion', True),
     ('D4', 'Southeast coast and hills', False), ('D5', 'Northwest', False), ('D6', 'City center', False),
 ]
+BACKUP_COMMS = {'D1': 'Radio or satellite: this cluster can be cut off.'}
 # Hazard tags recorded in the proposal (only the tagged barangays are named there). Source noted on each row;
-# condition 2 of Table 2.4 replaces them with tags from the updated CDRA.
+# condition 2 of Table 2.7 replaces them with tags from the updated CDRA.
 BRGY_TAGS = {
     'D1': {'landslide': ['Cabaon-an', 'Cabintan', 'Danao', 'Gaas', 'Liberty', 'Milagro', 'Nueva Vista', 'Tongonan']},
     'D2': {'storm_surge': ['San Juan'], 'landslide': ['Domonar', 'Manlilinao', 'San Vicente']},
@@ -113,7 +164,7 @@ BRGY_TAGS = {
     'D5': {'landslide': ['Alta Vista']},
     'D6': {'flood': ['North', 'San Isidro'], 'storm_surge': ['East', 'South'], 'landslide': ['Mahayag']},
 }
-TAG_SOURCE = 'Cluster proposal (CDRRMO internal paper, 2026); replace with the updated CDRA (MOO Ch.2 Table 2.4, condition 2)'
+TAG_SOURCE = 'Cluster proposal (CDRRMO internal paper, 2026); replace with the updated CDRA (Manual Ch.2 Table 2.7, condition 2)'
 
 EOC_POINT = dict(code='EOC', name='Ormoc City EOC', kind='eoc', lat=11.01389600057808, lng=124.6042871572453,
                  altitude_m=7.471268260529933,
