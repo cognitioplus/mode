@@ -35,83 +35,19 @@ For this chapter, the most consequential findings are:
 
 *Most Consequential Assessment Findings for Governance (IAT v1.7)*
 
-<table>
-<colgroup>
-<col style="width: 15%" />
-<col style="width: 52%" />
-<col style="width: 32%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><strong>Assessment Reference</strong></th>
-<th><strong>Finding (IAT v1.7)</strong></th>
-<th><strong>Governance Implication</strong></th>
-</tr>
-<tr class="odd">
-<th><p>A1.1 – Score 2</p>
-<p>(High)</p></th>
-<th>Ordinance No. 008, s. 2014, as amended by No. 011, s. 2015, establishes the CDRRMO under the Office of the City Mayor with a Head and three LDRRMO I posts for the JMC 2014-1 functions. It does not make the office a regular department. The ordinance was not among the documents reviewed in October 2026.</th>
-<th>Amend Ordinance No. 008 to give the office department status and a fuller plantilla; update the A1.1 evidence at validation.</th>
-</tr>
-<tr class="header">
-<th>A1.2 – Score 3</th>
-<th>EO 2024-032A names all RA 10121 Sec. 11 seats, including five CSO and two private-sector seats. Gaps: the academe seat was dropped; the City College of Ormoc, recommended by CDRRMC Res. No. 10 s.2024, has no amending EO; SP accreditation of the CSOs is not shown; the third private-sector seat is vacant.</th>
-<th>Issue an amending EO and keep a yearly membership register.</th>
-</tr>
-<tr class="odd">
-<th>A1.3 – Score 3</th>
-<th>Meetings and resolutions are on file for 2024–2025, but not for four consecutive quarters. The presiding officer changes from meeting to meeting without a written designation by the Chair.</th>
-<th>Keep quarterly meetings; file minutes and attendance each quarter; designate the presiding officer in writing.</th>
-</tr>
-<tr class="header">
-<th>A1.4 – Score 3</th>
-<th>The CDRRMO acts as Secretariat, but no written secretariat procedure exists. Records lapses: an undated resolution, a reused control number, missing certifications, and two 2022 resolutions filed under each other's numbers.</th>
-<th>Formalise the Secretariat SOP and a resolution register (GOV-02).</th>
-</tr>
-<tr class="odd">
-<th>A1.5 – Score 3</th>
-<th>Evacuation and class-suspension rules are applied event by event (CDRRMC Res. Nos. 08 and 09 s.2021 for Typhoon Odette; Res. No. 06 s.2022 for TD Agaton). The evacuation ordinance lacks procedural steps, and the Zoning Ordinance has no hazard overlay zones.</th>
-<th>Link ordinances to warning levels and risk information.</th>
-</tr>
-<tr class="header">
-<th><p>A1.6 – Score 3</p>
-<p>(Medium)</p></th>
-<th>The State of Calamity process has been used (SP Res. No. 2021-366, Odette; CDRRMC Res. No. 06 s.2024, dengue), but there is no stand-alone written protocol, and Quick Response Fund resolutions do not cite the declaration relied on.</th>
-<th>Standardise declaration, QRF use and lifting (GOV-04).</th>
-</tr>
-<tr class="odd">
-<th>A1.7 – Score 3</th>
-<th>DRRM takes part in the LFC review and the CDP. No CDC or LFC minutes show CDRRMO input changing a decision.</th>
-<th>Use the CDC and LFC seats to secure anticipatory-action and EOC funding.</th>
-</tr>
-<tr class="header">
-<th><p>A1.8 – Score 1</p>
-<p>(High)</p></th>
-<th>No State of Imminent Disaster procedure, RDRRMC request template or Mayor's Executive Order template exists.</th>
-<th>Establish the RA 12287 anticipatory governance process (GOV-05).</th>
-</tr>
-<tr class="odd">
-<th><p>A2.1 – Score 2</p>
-<p>(High)</p></th>
-<th>CDRRMO sections exist but not as an approved JMC 2014-1 structure; normal-operations and response tasks are mixed.</th>
-<th>Approve the permanent structure (Chapter 2).</th>
-</tr>
-<tr class="header">
-<th><p>B1.1 – Score 2</p>
-<p>(High)</p></th>
-<th>No EO creates the EOC. Site visit (October 2026): a developing EOC, co-located with the OpCen in the CDRRM Office, runs 24-hour duty for City Traffic Monitoring, Public Safety and Emergency Monitoring.</th>
-<th>Issue an EO establishing the EOC and its relationship with the CDRRMC, the OpCen and ICS.</th>
-</tr>
-<tr class="odd">
-<th><p>B6.1 – Score 1</p>
-<p>(High)</p></th>
-<th>The ICS–EOC interface and chain of command are not defined.</th>
-<th>Separate incident command from EOC coordination.</th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
+| Assessment Reference | Finding (IAT v1.7) | Governance Implication |
+|---|---|---|
+| A1.1 – Score 2 (High) | Ordinance No. 008, s. 2014, as amended by No. 011, s. 2015, establishes the CDRRMO under the Office of the City Mayor with a Head and three LDRRMO I posts for the JMC 2014-1 functions. It does not make the office a regular department. The ordinance was not among the documents reviewed in October 2026. | Amend Ordinance No. 008 to give the office department status and a fuller plantilla; update the A1.1 evidence at validation. |
+| A1.2 – Score 3 | EO 2024-032A names all RA 10121 Sec. 11 seats, including five CSO and two private-sector seats. Gaps: the academe seat was dropped; the City College of Ormoc, recommended by CDRRMC Res. No. 10 s.2024, has no amending EO; SP accreditation of the CSOs is not shown; the third private-sector seat is vacant. | Issue an amending EO and keep a yearly membership register. |
+| A1.3 – Score 3 | Meetings and resolutions are on file for 2024–2025, but not for four consecutive quarters. The presiding officer changes from meeting to meeting without a written designation by the Chair. | Keep quarterly meetings; file minutes and attendance each quarter; designate the presiding officer in writing. |
+| A1.4 – Score 3 | The CDRRMO acts as Secretariat, but no written secretariat procedure exists. Records lapses: an undated resolution, a reused control number, missing certifications, and two 2022 resolutions filed under each other's numbers. | Formalise the Secretariat SOP and a resolution register (GOV-02). |
+| A1.5 – Score 3 | Evacuation and class-suspension rules are applied event by event (CDRRMC Res. Nos. 08 and 09 s.2021 for Typhoon Odette; Res. No. 06 s.2022 for TD Agaton). The evacuation ordinance lacks procedural steps, and the Zoning Ordinance has no hazard overlay zones. | Link ordinances to warning levels and risk information. |
+| A1.6 – Score 3 (Medium) | The State of Calamity process has been used (SP Res. No. 2021-366, Odette; CDRRMC Res. No. 06 s.2024, dengue), but there is no stand-alone written protocol, and Quick Response Fund resolutions do not cite the declaration relied on. | Standardise declaration, QRF use and lifting (GOV-04). |
+| A1.7 – Score 3 | DRRM takes part in the LFC review and the CDP. No CDC or LFC minutes show CDRRMO input changing a decision. | Use the CDC and LFC seats to secure anticipatory-action and EOC funding. |
+| A1.8 – Score 1 (High) | No State of Imminent Disaster procedure, RDRRMC request template or Mayor's Executive Order template exists. | Establish the RA 12287 anticipatory governance process (GOV-05). |
+| A2.1 – Score 2 (High) | CDRRMO sections exist but not as an approved JMC 2014-1 structure; normal-operations and response tasks are mixed. | Approve the permanent structure (Chapter 2). |
+| B1.1 – Score 2 (High) | No EO creates the EOC. Site visit (October 2026): a developing EOC, co-located with the OpCen in the CDRRM Office, runs 24-hour duty for City Traffic Monitoring, Public Safety and Emergency Monitoring. | Issue an EO establishing the EOC and its relationship with the CDRRMC, the OpCen and ICS. |
+| B6.1 – Score 1 (High) | The ICS–EOC interface and chain of command are not defined. | Separate incident command from EOC coordination. |
 
 *Note. Scores use the 0–4 IAT scale; priority is shown where it is High or Medium.*
 
@@ -1396,136 +1332,20 @@ Priority is the workbook’s gap-priority band: (4 − score) × weight, × 1.5 
 
 *Institutional Improvement Priorities and Action Plan Targets*
 
-<table>
-<colgroup>
-<col style="width: 6%" />
-<col style="width: 10%" />
-<col style="width: 39%" />
-<col style="width: 13%" />
-<col style="width: 15%" />
-<col style="width: 14%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><strong>Priority</strong></th>
-<th><strong>IAT Ref (Score)</strong></th>
-<th><strong>Required Action</strong></th>
-<th><strong>Accountable Owner</strong></th>
-<th><strong>Supporting Actors</strong></th>
-<th><strong>Target / Status</strong></th>
-</tr>
-<tr class="odd">
-<th>High</th>
-<th>A1.1 (2)</th>
-<th>Amend Ordinance No. 008, s. 2014 (as amended by No. 011, s. 2015) to establish the CDRRMO as a regular department with the JMC 2014-1 divisions; attach the Chapter 2 organogram and staffing pattern.</th>
-<th>Mayor / SP (legislative process)</th>
-<th>CDRRMO Head; CLO; HRMO; SP Committee on DRRM</th>
-<th><p>Q1 2027 (SP filing)</p>
-<p>Not started</p></th>
-</tr>
-<tr class="header">
-<th>High</th>
-<th>A1.8 (1)</th>
-<th>Establish the State of Imminent Disaster procedure: PDRA trigger, CDRRMC resolution, request to RDRRMC VIII, Mayor's EO template, adoption rule, lifting and the 45-day report. Test it in a tabletop exercise.</th>
-<th>Mayor (declaration); CDRRMO Head (process)</th>
-<th>CDRRMC; OCD VIII; CLO; Budget Office</th>
-<th><p>Jan 2027 (with MOP)</p>
-<p>Ongoing</p></th>
-</tr>
-<tr class="odd">
-<th>High</th>
-<th>B1.1 (2)</th>
-<th>Issue an EO establishing the City EOC under NDRRMC Memo 131 s.2018: the 24/7 OpCen becomes the EOC on activation; the EOC links clusters and the IMT.</th>
-<th>Mayor</th>
-<th>CDRRMO; CLO; CDRRMC</th>
-<th><p>Jan 2027 (with MOP)</p>
-<p>Ongoing</p></th>
-</tr>
-<tr class="header">
-<th>High</th>
-<th>B6.1 (1)</th>
-<th>Define the ICS–EOC interface in the ICS EO: the EOC supports the Incident Commander and does not command.</th>
-<th>CDRRMO Head</th>
-<th>Mayor's Office; CLO; response clusters</th>
-<th><p>Jan 2027 (with MOP)</p>
-<p>Ongoing</p></th>
-</tr>
-<tr class="odd">
-<th>High</th>
-<th>A2.1 (2)</th>
-<th>Adopt the JMC 2014-1 organogram (Head + 3 divisions) with separate normal-operations and EOC roles, through the A1.1 ordinance and Chapter 2.</th>
-<th>CDRRMO Head</th>
-<th>HRMO</th>
-<th><p>Jan 2027 (with MOP)</p>
-<p>Ongoing</p></th>
-</tr>
-<tr class="header">
-<th>High</th>
-<th>B1.4 / B4.1 / B6.1 (1–2)</th>
-<th>Adopt the scenario-based EOC structure, activation levels and scenario modules (section 6.3) in the EOC EO and each contingency plan; test them in an exercise.</th>
-<th>CDRRMO Head</th>
-<th>CDRRMC; partner offices; OCD VIII</th>
-<th><p>Jan 2027 (with MOP)</p>
-<p>Not started</p></th>
-</tr>
-<tr class="odd">
-<th>Medium</th>
-<th>A4.4 / A10.4 (2)</th>
-<th>Table the 2024–2026 LDRRMF split by thematic area; adopt the budget-cycle RACI (Chapter 2, 16.2); start a quarterly results-and-finance report.</th>
-<th>CDRRMO Head</th>
-<th>All divisions; Budget Office; CDRRMC</th>
-<th><p>Next CDRRMC meeting</p>
-<p>Not started</p></th>
-</tr>
-<tr class="header">
-<th>Medium</th>
-<th>A1.6 (3)</th>
-<th>Write the State of Calamity protocol and templates; require each QRF resolution to cite the declaration relied on; validate the QRF trigger with the CLO and COA.</th>
-<th>CDRRMO Research and Planning</th>
-<th>CDRRMC; CLO; RDANA team</th>
-<th><p>Jan 2027 (with MOP)</p>
-<p>Ongoing</p></th>
-</tr>
-<tr class="odd">
-<th>Low</th>
-<th>A1.2 (3)</th>
-<th>Issue an amending EO to EO 2024-032A: add the City College of Ormoc, restore an academe seat, fill the third private-sector seat and cite SP accreditation of each CSO. Review the roster yearly.</th>
-<th>Mayor</th>
-<th>CDRRMO (Secretariat); CLO</th>
-<th><p>Dec 2026</p>
-<p>Ongoing</p></th>
-</tr>
-<tr class="header">
-<th>Low</th>
-<th>A1.3 / A1.4 (3)</th>
-<th>Adopt the Secretariat SOP and resolution register; have the Mayor designate the presiding officer in writing; correct and certify the 2025 resolutions; clean the 2021–2025 resolution and EO files.</th>
-<th>CDRRMO Head (Secretariat)</th>
-<th>CDRRMC members</th>
-<th><p>Dec 2026; quarterly</p>
-<p>Ongoing</p></th>
-</tr>
-<tr class="odd">
-<th>Low</th>
-<th>A1.5 (3)</th>
-<th>Amend the evacuation ordinance (triggers linked to the warning–action matrix, authority to order, assistance to PWD and older persons, livestock and pets, enforcement); add barangay-level class and work suspension; add hazard overlay zones in the CLUP/ZO update.</th>
-<th>Mayor / SP</th>
-<th>CDRRMO; CLO; CPDO; barangays</th>
-<th><p>Q2 2027</p>
-<p>Not started</p></th>
-</tr>
-<tr class="header">
-<th>Low</th>
-<th>A1.7 / A4.6 (3)</th>
-<th>Use the CDC and LFC seats to secure the anticipatory-action line and the EOC budget in the FY2028 budget call; file minutes that record CDRRMO input.</th>
-<th>CDRRMO Head</th>
-<th>Budget Office; Accounting; BAC</th>
-<th><p>2027 budget call</p>
-<p>Ongoing</p></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
+| Priority | IAT Ref (Score) | Required Action | Accountable Owner | Supporting Actors | Target / Status |
+|---|---|---|---|---|---|
+| High | A1.1 (2) | Amend Ordinance No. 008, s. 2014 (as amended by No. 011, s. 2015) to establish the CDRRMO as a regular department with the JMC 2014-1 divisions; attach the Chapter 2 organogram and staffing pattern. | Mayor / SP (legislative process) | CDRRMO Head; CLO; HRMO; SP Committee on DRRM | Q1 2027 (SP filing) Not started |
+| High | A1.8 (1) | Establish the State of Imminent Disaster procedure: PDRA trigger, CDRRMC resolution, request to RDRRMC VIII, Mayor's EO template, adoption rule, lifting and the 45-day report. Test it in a tabletop exercise. | Mayor (declaration); CDRRMO Head (process) | CDRRMC; OCD VIII; CLO; Budget Office | Jan 2027 (with MOP) Ongoing |
+| High | B1.1 (2) | Issue an EO establishing the City EOC under NDRRMC Memo 131 s.2018: the 24/7 OpCen becomes the EOC on activation; the EOC links clusters and the IMT. | Mayor | CDRRMO; CLO; CDRRMC | Jan 2027 (with MOP) Ongoing |
+| High | B6.1 (1) | Define the ICS–EOC interface in the ICS EO: the EOC supports the Incident Commander and does not command. | CDRRMO Head | Mayor's Office; CLO; response clusters | Jan 2027 (with MOP) Ongoing |
+| High | A2.1 (2) | Adopt the JMC 2014-1 organogram (Head + 3 divisions) with separate normal-operations and EOC roles, through the A1.1 ordinance and Chapter 2. | CDRRMO Head | HRMO | Jan 2027 (with MOP) Ongoing |
+| High | B1.4 / B4.1 / B6.1 (1–2) | Adopt the scenario-based EOC structure, activation levels and scenario modules (section 6.3) in the EOC EO and each contingency plan; test them in an exercise. | CDRRMO Head | CDRRMC; partner offices; OCD VIII | Jan 2027 (with MOP) Not started |
+| Medium | A4.4 / A10.4 (2) | Table the 2024–2026 LDRRMF split by thematic area; adopt the budget-cycle RACI (Chapter 2, 16.2); start a quarterly results-and-finance report. | CDRRMO Head | All divisions; Budget Office; CDRRMC | Next CDRRMC meeting Not started |
+| Medium | A1.6 (3) | Write the State of Calamity protocol and templates; require each QRF resolution to cite the declaration relied on; validate the QRF trigger with the CLO and COA. | CDRRMO Research and Planning | CDRRMC; CLO; RDANA team | Jan 2027 (with MOP) Ongoing |
+| Low | A1.2 (3) | Issue an amending EO to EO 2024-032A: add the City College of Ormoc, restore an academe seat, fill the third private-sector seat and cite SP accreditation of each CSO. Review the roster yearly. | Mayor | CDRRMO (Secretariat); CLO | Dec 2026 Ongoing |
+| Low | A1.3 / A1.4 (3) | Adopt the Secretariat SOP and resolution register; have the Mayor designate the presiding officer in writing; correct and certify the 2025 resolutions; clean the 2021–2025 resolution and EO files. | CDRRMO Head (Secretariat) | CDRRMC members | Dec 2026; quarterly Ongoing |
+| Low | A1.5 (3) | Amend the evacuation ordinance (triggers linked to the warning–action matrix, authority to order, assistance to PWD and older persons, livestock and pets, enforcement); add barangay-level class and work suspension; add hazard overlay zones in the CLUP/ZO update. | Mayor / SP | CDRRMO; CLO; CPDO; barangays | Q2 2027 Not started |
+| Low | A1.7 / A4.6 (3) | Use the CDC and LFC seats to secure the anticipatory-action line and the EOC budget in the FY2028 budget call; file minutes that record CDRRMO input. | CDRRMO Head | Budget Office; Accounting; BAC | 2027 budget call Ongoing |
 
 *Note. Owners, targets and status follow the IAT v1.7 Action Plan; confirm them at the December 2026 validation workshop.*
 
