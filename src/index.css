@@ -1,0 +1,162 @@
+/* Fonts are self-hosted (CSP font-src 'self'; works offline). Latin subsets only. */
+@import '@fontsource-variable/montserrat/wght.css';
+@import '@fontsource/poppins/latin-400.css';
+@import '@fontsource/poppins/latin-500.css';
+@import '@fontsource/poppins/latin-600.css';
+@import '@fontsource-variable/roboto-condensed/wght.css';
+@import './tokens.css';
+@import './public-accessibility.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-paper text-ink font-sans antialiased; }
+  /* 1.36.1 mobile-first guard: one wide element must never widen the installed PWA sideways. On a phone that grows the
+     layout viewport, so fixed bars (status band, tab bar) stretch past the screen and get cut off. `clip` (not `hidden`)
+     keeps position: sticky working because it does not create a scroll container. Components must still fit on their
+     own; this is the safety net, not the fix. */
+  html, body { overflow-x: clip; max-width: 100%; }
+  img, svg, video, canvas { max-width: 100%; }
+  :focus-visible { outline: 3px solid rgb(var(--focus)); outline-offset: 2px; }
+  h1, h2, h3 { @apply font-display; text-wrap: balance; letter-spacing: -0.01em; }
+  /* Figures line up in tables, timers and counts. */
+  .font-data, time, td { font-variant-numeric: tabular-nums; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+@layer components {
+  .page { @apply mx-auto w-full max-w-page px-4 pb-28 pt-4 lg:px-8 lg:pb-12; }
+  /* 1.29.0 (ADR-046): with the rail folded to icons the page takes the width it frees (15rem − 4rem). */
+  @media (min-width: 1024px) { [data-rail='collapsed'] .page { max-width: 83rem; } }
+  /* Long URLs, emails and citations wrap instead of widening a phone screen. */
+  .prose-doc { overflow-wrap: anywhere; }
+  .prose-doc h1 { @apply mb-3 text-2xl font-bold; }
+  .prose-doc h2 { @apply mb-2 mt-6 text-xl font-bold; }
+  .prose-doc h3 { @apply mb-2 mt-4 text-lg font-bold; }
+  .prose-doc p, .prose-doc li { @apply max-w-prose leading-7; }
+  .prose-doc ul { @apply mb-3 list-disc pl-5; }
+  .prose-doc ol { @apply mb-3 list-decimal pl-5; }
+  .prose-doc blockquote { @apply my-3 border-l-4 border-accent pl-3 text-muted; }
+  .prose-doc table { @apply my-3 w-full border-collapse text-sm; }
+  .prose-doc th, .prose-doc td { @apply border border-line px-2 py-1 text-left align-top; }
+  .prose-doc img { @apply my-4 h-auto max-w-full rounded-control border border-line bg-white; }
+  .ics-learn .lgrid { @apply my-3 grid gap-3 sm:grid-cols-2; }
+  .ics-learn .pillar { @apply rounded-control border border-line bg-surface p-3; }
+
+  /* The City banner behind every signed-in screen. Content surfaces stay opaque, and the
+     veil keeps the page wash dominant, so text contrast is the same as on plain paper. */
+  .app-backdrop { @apply pointer-events-none fixed inset-0 -z-10 bg-paper; }
+  .app-backdrop::before {
+    content: ''; position: absolute; inset: 0;
+    background: image-set(url('/brand/app-banner-1600.webp') type('image/webp'), url('/brand/app-banner-1600.jpg') type('image/jpeg')) center top / cover no-repeat;
+    opacity: var(--backdrop-opacity); filter: saturate(0.8);
+  }
+  .app-backdrop::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(to bottom, rgb(var(--paper) / 0.55), rgb(var(--paper) / 0.9) 40%, rgb(var(--paper)) 80%);
+  }
+  @media (max-width: 640px) {
+    .app-backdrop::before { background-image: image-set(url('/brand/app-banner-800.webp') type('image/webp'), url('/brand/app-banner-800.jpg') type('image/jpeg')); }
+  }
+
+  /* Floating tooltip (see components/Tooltip.tsx). */
+  .tip-bubble {
+    @apply pointer-events-none fixed z-[60] max-w-[18rem] rounded-control bg-ink px-3 py-2 text-sm leading-5 text-paper shadow-raised;
+  }
+  .tip-bubble[data-kind='ref'] { @apply pointer-events-auto max-w-[22rem] border-l-4 border-accent-bright; }
+  }
+/* 1.12: workflow flow diagram. The connector prints as a rule even when background
+   graphics are off, so the flow still reads on paper. */
+.spine-line { background: rgb(var(--line)); }
+@media print {
+  .spine-line { background: none; border-left: 2px solid #666; }
+  }
+/* Primary Bolt Badge Selectors */
+#bolt-badge, 
+.bolt-badge,
+[data-bolt-badge],
+[id*="bolt"][id*="badge"],
+[class*="bolt"][class*="badge"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  position: absolute !important;
+  left: -9999px !important;
+  top: -9999px !important;
+  height: 0 !important;
+  width: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+}
+
+/* Iframe-based badges */
+iframe[src*="bolt"],
+iframe[src*="badge"],
+iframe[title*="bolt"],
+iframe[title*="badge"],
+iframe[data-bolt],
+iframe.badge {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  width: 0 !important;
+}
+
+/* Builder badge links. (1.13.0: the broad rules that hid any element with an inline fixed position near the
+   bottom, any div with inline z-index 999/9999, and the last fixed element in <body> were removed: they can hide
+   the app's own toasts, drawers and popovers. Audit 9 Nov 2026, C6.) */
+a[href*="bolt.new"],
+a[href*="bolt.diy"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
+
+/* Additional common badge patterns */
+[data-badge="bolt"],
+[data-platform="bolt"],
+[data-branding="bolt"],
+.platform-badge,
+.builder-badge,
+.powered-by-badge,
+[class*="made-in"],
+[class*="powered-by"],
+[class*="built-with"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* SVG-based badges */
+svg[data-badge],
+svg[class*="badge"],
+svg[id*="badge"] {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Watermark and attribution elements */
+[data-watermark],
+[data-attribution],
+.watermark,
+.attribution {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
+@layer components {
+  .mode-intel-shell { animation: mode-intel-in 180ms ease-out both; }
+  @keyframes mode-intel-in {
+    from { opacity: 0; transform: translateY(12px) scale(.985); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+}
