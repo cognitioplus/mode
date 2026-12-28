@@ -1,0 +1,3431 @@
+{
+ "order": [
+  "fm-control",
+  "fm-revisions",
+  "fm-approval",
+  "fm-abbr",
+  "fm-glossary",
+  "fr-es-baseline",
+  "fr-es-phases",
+  "fr-hazards",
+  "fr-legal",
+  "manual-map",
+  "fr-chapters",
+  "fr-iat",
+  "fr-scores",
+  "iat-baseline",
+  "fr-boundaries",
+  "fr-roles",
+  "fr-status",
+  "ch1-glance",
+  "ch1-conditions",
+  "ch1-hierarchy",
+  "ch1-law",
+  "ch1-local",
+  "ch1-iat",
+  "ch1-who",
+  "ch1-mayor",
+  "ch1-office-eoc",
+  "ch1-decisions",
+  "ch1-lines",
+  "ch1-dependencies",
+  "ch1-interfaces",
+  "ch1-escalation",
+  "ch1-vertical",
+  "ch1-paths",
+  "ch1-declarations",
+  "ch1-sops",
+  "ch1-policy",
+  "ch1-handover",
+  "ch1-capa",
+  "ch1-data",
+  "ch1-mcr",
+  "ch1-raci",
+  "ch1-review",
+  "ch1-priorities",
+  "ch1-validation",
+  "ch2-glance",
+  "ch2-hr-sops",
+  "ch2-legal",
+  "ch2-structure",
+  "ch2-designations",
+  "ch2-aw",
+  "ch2-ops",
+  "ch2-rp",
+  "ch2-crosswalk",
+  "ch2-handover",
+  "ch2-handover-rules",
+  "ch2-ordinance",
+  "ch2-staff",
+  "ch2-gap",
+  "ch2-establishment",
+  "ch2-pd",
+  "ch2-eoc-source",
+  "ch2-red",
+  "ch2-clusters",
+  "ch2-tags",
+  "ch2-conditions",
+  "ch2-roster",
+  "ch2-competency",
+  "ch2-competency-loop",
+  "ch2-welfare",
+  "ch2-budget-raci",
+  "ch2-raci",
+  "ch2-records",
+  "ch2-measures",
+  "ch2-priorities",
+  "ch2-validation",
+  "ch3-glance",
+  "ch3-risk-system",
+  "ch3-basis",
+  "ch3-ownership",
+  "ch3-sources",
+  "ch3-provenance",
+  "ch3-map-use",
+  "ch3-cdra",
+  "ch3-cdra-gaps",
+  "ch3-evidence",
+  "ch3-exposure",
+  "ch3-cascade",
+  "ch3-plans",
+  "ch3-funnel",
+  "ch3-screening",
+  "ch3-mitigation",
+  "ch3-cp-portfolio",
+  "ch3-cp-content",
+  "ch3-interface",
+  "ch3-pscp",
+  "ch3-inclusion",
+  "ch3-raci",
+  "ch3-measures",
+  "ch3-priorities",
+  "ch3-validation",
+  "ch4-glance",
+  "ch4-find",
+  "ch4-legal",
+  "ch4-warning",
+  "ch4-chain",
+  "ch4-sources",
+  "ch4-does",
+  "ch4-m131",
+  "ch4-structure",
+  "ch4-positions",
+  "ch4-brgy",
+  "ch4-levels",
+  "ch4-triggers",
+  "ch4-activation",
+  "ch4-modules-fig",
+  "ch4-modules",
+  "ch4-functions",
+  "ch4-facility",
+  "ch4-clusters",
+  "ch4-boundary",
+  "ch4-comms",
+  "ch4-deadlines",
+  "ch4-deadlines-fig",
+  "ch4-rhythm",
+  "ch4-sitrep",
+  "ch4-resource",
+  "ch4-external",
+  "ch4-decisions",
+  "ch4-camp",
+  "ch4-continuity",
+  "ch4-records",
+  "ch4-transition",
+  "ch4-raci",
+  "ch4-measures",
+  "ch4-priorities",
+  "ch4-validation",
+  "ch5-glance",
+  "ch5-lead-council",
+  "ch5-institutions",
+  "ch5-legal",
+  "ch5-disasters",
+  "ch5-a9-scores",
+  "ch5-continuum",
+  "ch5-subcommittees",
+  "ch5-assessments",
+  "ch5-pdna-route",
+  "ch5-programme-contents",
+  "ch5-framework",
+  "ch5-financing",
+  "ch5-bbb-criteria",
+  "ch5-services",
+  "ch5-referral",
+  "ch5-communication",
+  "ch5-raci",
+  "ch5-measures",
+  "ch5-priorities",
+  "ch5-validation",
+  "ch6-glance",
+  "ch6-holders",
+  "ch6-scores",
+  "ch6-records",
+  "ch6-legal",
+  "ch6-windows",
+  "ch6-components",
+  "ch6-thematic",
+  "ch6-calendar",
+  "ch6-chain",
+  "ch6-util",
+  "ch6-aasources",
+  "ch6-tranche",
+  "ch6-stockparams",
+  "ch6-stockcycle",
+  "ch6-layers",
+  "ch6-raci",
+  "ch6-measures",
+  "ch6-priorities",
+  "ch6-validation",
+  "ch7-glance",
+  "ch7-legal",
+  "ch7-scores",
+  "ch7-base",
+  "ch7-levels",
+  "ch7-products",
+  "ch7-gov-kpi",
+  "ch7-iat-parts",
+  "ch7-rubric",
+  "ch7-formulas",
+  "ch7-aar-triggers",
+  "ch7-aar-path",
+  "ch7-capa-sources",
+  "ch7-capa-fields",
+  "ch7-capa-status",
+  "ch7-reports",
+  "ch7-calendar",
+  "ch7-dp-controls",
+  "ch7-reviews",
+  "ch7-raci",
+  "ch7-measures",
+  "ch7-priorities",
+  "ch7-validation",
+  "ch8-glance",
+  "ch8-ecosystem",
+  "ch8-authority",
+  "ch8-law",
+  "ch8-partc",
+  "ch8-interfaces",
+  "ch8-vertical",
+  "ch8-coordination",
+  "ch8-mutual-aid",
+  "ch8-instruments",
+  "ch8-private",
+  "ch8-register",
+  "ch8-raci",
+  "ch8-forms",
+  "ch8-measures",
+  "ch8-priorities",
+  "ch8-validation",
+  "ch9-glance",
+  "ch9-law",
+  "ch9-scores",
+  "ch9-stock",
+  "ch9-channels",
+  "ch9-split",
+  "ch9-refresher",
+  "ch9-exercises",
+  "ch9-exercise-min",
+  "ch9-tiers",
+  "ch9-raci",
+  "ch9-forms",
+  "ch9-measures",
+  "ch9-priorities",
+  "ch9-validation",
+  "ch10-glance",
+  "ch10-scores",
+  "ch10-instruments",
+  "ch10-foundations",
+  "ch10-continuity",
+  "ch10-digital",
+  "ch10-controls",
+  "ch10-gk-minimum",
+  "ch10-gk-weights",
+  "ch10-horizons",
+  "ch10-raci",
+  "ch10-forms",
+  "ch10-measures",
+  "ch10-priorities",
+  "ch10-validation",
+  "annA-register",
+  "annA-retired",
+  "annB-positions",
+  "annB-brgy",
+  "annB-sources",
+  "annC-seats",
+  "annC-scenarios",
+  "annC-regional",
+  "annC-entry",
+  "annD-clusters",
+  "annE-index",
+  "annE-common",
+  "annE-mgr",
+  "annE-pio",
+  "annE-liaison",
+  "annE-safety",
+  "annE-ops",
+  "annE-plan",
+  "annE-sit",
+  "annE-pdra",
+  "annE-gis",
+  "annE-doc",
+  "annE-log",
+  "annE-logseats",
+  "annE-fin",
+  "annE-finseats",
+  "annE-cluster",
+  "annE-brgy",
+  "annE-opcen",
+  "annE-valid",
+  "annF-register",
+  "annF-ewrf01",
+  "annF-govf17",
+  "annF-govf18",
+  "annF-govf19",
+  "annF-eocf01",
+  "annF-roster",
+  "annF-orgf07",
+  "annF-logbook",
+  "annF-sitrep",
+  "annF-eocf05",
+  "annF-eocf06",
+  "annF-evac",
+  "annF-centres",
+  "annF-pdra",
+  "annF-pdraimpact",
+  "annF-pdraact",
+  "annF-orgf08",
+  "annF-cluster",
+  "annF-brgy",
+  "annF-erf05",
+  "annF-ewrf03",
+  "annF-eocf03",
+  "annF-erf02",
+  "anx5-matrix-fields",
+  "anx5-forms",
+  "anx6-tranche",
+  "anx6-stock",
+  "anx6-forms",
+  "anx7-forms",
+  "anx7-matrix",
+  "anx7-aar",
+  "anx7-report45",
+  "anx7-lossdb",
+  "anx9-competency-matrix",
+  "anx9-exercise-plan",
+  "annG-open",
+  "annG-shift",
+  "annG-white",
+  "annG-facility",
+  "annG-comms",
+  "annG-ecopen",
+  "annG-family",
+  "annG-ecclose",
+  "annG-close",
+  "annG-exercise",
+  "annG-soc",
+  "annG-socl",
+  "annG-soid",
+  "annG-soidl",
+  "annG-decide",
+  "annG-gk",
+  "anx5-framework-outline",
+  "anx5-baseline-data",
+  "anx5-planned-ppas",
+  "anx6-preaudit",
+  "anx9-evacuation-audit",
+  "anx10-transition",
+  "anx10-handover",
+  "annH-channels",
+  "annH-format",
+  "annH-deadlines",
+  "annH-other",
+  "annH-notify",
+  "annH-clear",
+  "annH-valid",
+  "annI-index",
+  "annI-lift",
+  "annI-report",
+  "annI-valid",
+  "anx8-mutual-aid-outline",
+  "anx8-interface-outline",
+  "anx8-forum-agenda",
+  "annJ-a",
+  "annJ-b",
+  "annJ-c",
+  "anx10-gk-crosswalk",
+  "annK-count",
+  "annK-register",
+  "annK-gaps",
+  "annK-errors",
+  "annL-instruments",
+  "annL-decisions",
+  "annL-items",
+  "annL-new",
+  "annM-1",
+  "annM-2",
+  "annM-3",
+  "annM-4",
+  "annM-5",
+  "annM-6",
+  "annN-summary",
+  "annO-used"
+ ],
+ "items": {
+  "fm-control": {
+   "kind": "T",
+   "no": "FM.1",
+   "part": "FM",
+   "title": "Manual Document Control",
+   "widths": "24,76",
+   "land": false
+  },
+  "fm-revisions": {
+   "kind": "T",
+   "no": "FM.2",
+   "part": "FM",
+   "title": "Revision History",
+   "widths": "14,18,68",
+   "land": false
+  },
+  "fm-approval": {
+   "kind": "T",
+   "no": "FM.3",
+   "part": "FM",
+   "title": "Review and Approval Record",
+   "widths": "24,40,20,16",
+   "land": false
+  },
+  "fm-abbr": {
+   "kind": "T",
+   "no": "FM.4",
+   "part": "FM",
+   "title": "Abbreviations",
+   "widths": "20,80",
+   "land": false
+  },
+  "fm-glossary": {
+   "kind": "T",
+   "no": "FM.5",
+   "part": "FM",
+   "title": "Glossary of Terms",
+   "widths": "27,73",
+   "land": false
+  },
+  "fr-es-baseline": {
+   "kind": "T",
+   "no": "0.1",
+   "part": "0",
+   "title": "Institutional Baseline, IAT v1.7 (11 November 2026)",
+   "widths": "50,24,26",
+   "land": false
+  },
+  "fr-es-phases": {
+   "kind": "T",
+   "no": "0.2",
+   "part": "0",
+   "title": "Proposed Priorities by Phase",
+   "widths": "20,80",
+   "land": false
+  },
+  "fr-hazards": {
+   "kind": "T",
+   "no": "0.3",
+   "part": "0",
+   "title": "Hazards and Disaster Experience of Ormoc City",
+   "widths": "28,72",
+   "land": false
+  },
+  "fr-legal": {
+   "kind": "T",
+   "no": "0.4",
+   "part": "0",
+   "title": "Main Legal and Policy Anchors",
+   "widths": "36,64",
+   "land": false
+  },
+  "manual-map": {
+   "kind": "F",
+   "no": "0.1",
+   "part": "0",
+   "title": "Map of the Manual",
+   "alt": "Diagram of the ten chapters in four groups. Institutional Framework holds Chapters 1 and 2. Operations holds Chapters 3 to 6. Learning and Reach holds Chapters 7 to 9. Sustainability holds Chapter 10. All four groups feed the SOP Compendium and the Annexes.",
+   "src": "/library/moo-consolidated-v20/manual-map.webp"
+  },
+  "fr-chapters": {
+   "kind": "T",
+   "no": "0.5",
+   "part": "0",
+   "title": "The Ten Chapters",
+   "widths": "8,40,52",
+   "land": false
+  },
+  "fr-iat": {
+   "kind": "T",
+   "no": "0.6",
+   "part": "0",
+   "title": "Structure of IAT v1.7",
+   "widths": "10,30,16,14,30",
+   "land": false
+  },
+  "fr-scores": {
+   "kind": "T",
+   "no": "0.7",
+   "part": "0",
+   "title": "IAT Maturity Scores",
+   "widths": "12,18,24,46",
+   "land": false
+  },
+  "iat-baseline": {
+   "kind": "F",
+   "no": "0.2",
+   "part": "0",
+   "title": "Institutional Maturity and Interface Baseline",
+   "alt": "Horizontal bar chart of index scores from 0 to 4. Interface Index 1.41; EOC 1.85; CDRRMO 2.06; overall IMI 1.98. Dashed lines mark the Developing threshold at 1.50 and the Compliant threshold at 2.50. Only the Interface Index is below 1.50, and none reaches 2.50.",
+   "src": "/library/moo-consolidated/fig-03.webp"
+  },
+  "fr-boundaries": {
+   "kind": "T",
+   "no": "0.8",
+   "part": "0",
+   "title": "Authority Boundaries",
+   "widths": "24,76",
+   "land": false
+  },
+  "fr-roles": {
+   "kind": "T",
+   "no": "0.9",
+   "part": "0",
+   "title": "Where to Go First, by Role",
+   "widths": "19,45,36",
+   "land": false
+  },
+  "fr-status": {
+   "kind": "T",
+   "no": "0.10",
+   "part": "0",
+   "title": "Status Labels",
+   "widths": "10,30,60",
+   "land": false
+  },
+  "ch1-glance": {
+   "kind": "T",
+   "no": "1.1",
+   "part": "1",
+   "title": "Chapter 1 at a Glance",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch1-conditions": {
+   "kind": "T",
+   "no": "1.2",
+   "part": "1",
+   "title": "Operating Conditions and Governance Mechanisms",
+   "widths": "24,42,34",
+   "land": false
+  },
+  "ch1-hierarchy": {
+   "kind": "T",
+   "no": "1.3",
+   "part": "1",
+   "title": "Order of Authority",
+   "widths": "8,37,55",
+   "land": false
+  },
+  "ch1-law": {
+   "kind": "T",
+   "no": "1.4",
+   "part": "1",
+   "title": "Legal and Policy Basis of DRRM Governance",
+   "widths": "25,43,14,18",
+   "land": false
+  },
+  "ch1-local": {
+   "kind": "T",
+   "no": "1.5",
+   "part": "1",
+   "title": "Local Instruments That Establish or Govern the DRRM System",
+   "widths": "28,46,26",
+   "land": false
+  },
+  "ch1-iat": {
+   "kind": "T",
+   "no": "1.6",
+   "part": "1",
+   "title": "Governance Findings, IAT v1.7",
+   "widths": "15,50,35",
+   "land": false
+  },
+  "ch1-who": {
+   "kind": "F",
+   "no": "1.1",
+   "part": "1",
+   "title": "Who Does What in Ormoc City DRRM",
+   "alt": "Diagram showing that the CDRRMC decides policy, the CDRRMO does the work, the OpCen watches, the EOC coordinates, the Incident Management Team commands at the scene, the clusters provide resources and the barangays act first. Solid lines show authority and reporting; dashed lines show coordination.",
+   "src": "/library/moo-consolidated-v20/who-does-what.webp"
+  },
+  "ch1-mayor": {
+   "kind": "T",
+   "no": "1.7",
+   "part": "1",
+   "title": "Capacities of the City Mayor in DRRM",
+   "widths": "28,50,22",
+   "land": false
+  },
+  "ch1-office-eoc": {
+   "kind": "T",
+   "no": "1.8",
+   "part": "1",
+   "title": "The CDRRMO and the EOC Compared",
+   "widths": "22,39,39",
+   "land": false
+  },
+  "ch1-decisions": {
+   "kind": "T",
+   "no": "1.9",
+   "part": "1",
+   "title": "Decision Rights in DRRM Governance",
+   "widths": "21,19,21,19,20",
+   "land": false
+  },
+  "ch1-lines": {
+   "kind": "T",
+   "no": "1.10",
+   "part": "1",
+   "title": "Four Lines That Connect the System",
+   "widths": "20,45,35",
+   "land": false
+  },
+  "ch1-dependencies": {
+   "kind": "F",
+   "no": "1.2",
+   "part": "1",
+   "title": "System Dependencies: The CDRRMO Coordinates, Sector Offices Keep Their Mandates",
+   "alt": "The CDRRMO appears as an information and coordination hub linked to five owners: CPDO for the CDRA, CLUP and hazard-sensitive zoning; City Engineer for structural assessment of critical facilities; City Health Office for health anticipatory action; DepEd for education continuity; and CENRO for watershed and ecosystem protection.",
+   "src": "/library/moo-consolidated/fig-09.webp"
+  },
+  "ch1-interfaces": {
+   "kind": "T",
+   "no": "1.11",
+   "part": "1",
+   "title": "Institutional Interfaces and Their Owners",
+   "widths": "32,30,38",
+   "land": false
+  },
+  "ch1-escalation": {
+   "kind": "F",
+   "no": "1.3",
+   "part": "1",
+   "title": "Escalation From Barangay to City to Regional and National Coordination",
+   "alt": "Three rings. In the first, the affected BDRRMC takes initial action. In the second, the CDRRMO validates and the City coordinates when two or more barangays are affected or special resources are required. In the third, regional or national help is sought when critical infrastructure is disrupted or the scale exceeds local capacity.",
+   "src": "/library/moo-consolidated/fig-16.webp"
+  },
+  "ch1-vertical": {
+   "kind": "T",
+   "no": "1.12",
+   "part": "1",
+   "title": "Vertical Reporting and Coordination",
+   "widths": "24,48,28",
+   "land": false
+  },
+  "ch1-paths": {
+   "kind": "F",
+   "no": "1.4",
+   "part": "1",
+   "title": "Two Separate Declaration Paths",
+   "alt": "Two parallel paths. Before impact: PDRA, CDRRMC, reply of RDRRMC VIII within 24 hours, City Mayor’s Executive Order, lifting and 45-day report. After impact: rapid damage assessment and needs analysis, CDRRMC recommendation, Sangguniang Panlungsod resolution, QRF and remedial measures, and lifting.",
+   "src": "/library/moo-consolidated-v20/declaration-paths.webp"
+  },
+  "ch1-declarations": {
+   "kind": "T",
+   "no": "1.13",
+   "part": "1",
+   "title": "State of Imminent Disaster and State of Calamity Compared",
+   "widths": "20,40,40",
+   "land": false
+  },
+  "ch1-sops": {
+   "kind": "T",
+   "no": "1.14",
+   "part": "1",
+   "title": "Governance Procedures",
+   "widths": "11,29,24,36",
+   "land": false
+  },
+  "ch1-policy": {
+   "kind": "F",
+   "no": "1.5",
+   "part": "1",
+   "title": "Technical and Legal Validation of Local DRRM Policies and Ordinances",
+   "alt": "Five stages in sequence: gap identification; technical proposal; legal and resource review by the City Legal Office, HRMO and Budget Office; approval by the City Mayor or Sangguniang Panlungsod; and publication to responsible offices. A rule states that an ordinance shall not be replaced by an Executive Order where legislation is required.",
+   "src": "/library/moo-consolidated/fig-14.webp"
+  },
+  "ch1-handover": {
+   "kind": "T",
+   "no": "1.15",
+   "part": "1",
+   "title": "Handover Values to Be Set",
+   "widths": "16,50,34",
+   "land": false
+  },
+  "ch1-capa": {
+   "kind": "F",
+   "no": "1.6",
+   "part": "1",
+   "title": "From Findings to Verified Corrective Action",
+   "alt": "Assessment findings, exercise evaluations and incident reports enter a corrective and preventive action pipeline. It identifies the root cause, assigns one accountable owner, sets resource needs and sets a deadline. The output is a verified improvement such as an updated policy.",
+   "src": "/library/moo-consolidated/fig-17.webp"
+  },
+  "ch1-data": {
+   "kind": "T",
+   "no": "1.16",
+   "part": "1",
+   "title": "Information Classes and Handling",
+   "widths": "27,41,32",
+   "land": false
+  },
+  "ch1-mcr": {
+   "kind": "T",
+   "no": "1.17",
+   "part": "1",
+   "title": "Chapter 1 and the MCR2030 Ten Essentials",
+   "widths": "40,15,45",
+   "land": false
+  },
+  "ch1-raci": {
+   "kind": "T",
+   "no": "1.18",
+   "part": "1",
+   "title": "Governance RACI",
+   "widths": "23,7,7,9,9,9,7,9,8,12",
+   "land": true
+  },
+  "ch1-review": {
+   "kind": "T",
+   "no": "1.19",
+   "part": "1",
+   "title": "Review Schedule",
+   "widths": "36,40,24",
+   "land": false
+  },
+  "ch1-priorities": {
+   "kind": "T",
+   "no": "1.20",
+   "part": "1",
+   "title": "Governance Improvement Priorities",
+   "widths": "14,38,17,17,14",
+   "land": false
+  },
+  "ch1-validation": {
+   "kind": "T",
+   "no": "1.21",
+   "part": "1",
+   "title": "Chapter 1 Points for Validation",
+   "widths": "14,60,26",
+   "land": false
+  },
+  "ch2-glance": {
+   "kind": "T",
+   "no": "2.1",
+   "part": "2",
+   "title": "Chapter 2 at a Glance",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch2-hr-sops": {
+   "kind": "T",
+   "no": "2.2",
+   "part": "2",
+   "title": "Human Resource SOPs and Merged Codes",
+   "widths": "13,43,27,17",
+   "land": false
+  },
+  "ch2-legal": {
+   "kind": "T",
+   "no": "2.3",
+   "part": "2",
+   "title": "Legal and Administrative Basis for Structure and Staffing",
+   "widths": "34,56,10",
+   "land": false
+  },
+  "ch2-structure": {
+   "kind": "F",
+   "no": "2.1",
+   "part": "2",
+   "title": "CDRRMO Working Structure",
+   "alt": "Organisation chart. The City Mayor, as Acting Department Head, is linked to the CDRRMC. An Executive Secretary coordinates with the City DRRM Officer (Assistant Department Head I), who leads three units: Administration and Warning; Operations, Training and Field Monitoring; and Research and Planning. The EOC is drawn apart as a structure activated when needed, not as a fourth unit.",
+   "src": "/library/moo-consolidated-v20/cdrrmo-structure.webp"
+  },
+  "ch2-designations": {
+   "kind": "T",
+   "no": "2.4",
+   "part": "2",
+   "title": "Current Designations",
+   "widths": "30,25,45",
+   "land": false
+  },
+  "ch2-aw": {
+   "kind": "T",
+   "no": "2.5",
+   "part": "2",
+   "title": "Mandate of the Administration and Warning Unit",
+   "widths": "20,80",
+   "land": false
+  },
+  "ch2-ops": {
+   "kind": "T",
+   "no": "2.6",
+   "part": "2",
+   "title": "Mandate of the Operations, Training and Field Monitoring Unit",
+   "widths": "20,80",
+   "land": false
+  },
+  "ch2-rp": {
+   "kind": "T",
+   "no": "2.7",
+   "part": "2",
+   "title": "Mandate of the Research and Planning Unit",
+   "widths": "20,80",
+   "land": false
+  },
+  "ch2-crosswalk": {
+   "kind": "T",
+   "no": "2.8",
+   "part": "2",
+   "title": "National Functions and Their Owning Units",
+   "widths": "20,25,25,30",
+   "land": false
+  },
+  "ch2-handover": {
+   "kind": "F",
+   "no": "2.2",
+   "part": "2",
+   "title": "OpCen and WASAR Site Handover",
+   "alt": "Flow diagram. The OpCen receives and verifies an alert, then relays it to the Operations, Training and Field Monitoring Unit at the WASAR site, which acknowledges it. Field reports return from the WASAR site to the OpCen. A separate backup channel links the two sites if the main link fails.",
+   "src": "/library/moo-consolidated-v20/opcen-wasar.webp"
+  },
+  "ch2-handover-rules": {
+   "kind": "T",
+   "no": "2.9",
+   "part": "2",
+   "title": "OpCen and Field Handover Rules",
+   "widths": "17,11,40,32",
+   "land": false
+  },
+  "ch2-ordinance": {
+   "kind": "T",
+   "no": "2.10",
+   "part": "2",
+   "title": "Proposed Contents of the CDRRMO Department Ordinance",
+   "widths": "28,72",
+   "land": false
+  },
+  "ch2-staff": {
+   "kind": "T",
+   "no": "2.11",
+   "part": "2",
+   "title": "Staff in Post by Employment Status, October 2026",
+   "widths": "40,15,15,15,15",
+   "land": false
+  },
+  "ch2-gap": {
+   "kind": "T",
+   "no": "2.12",
+   "part": "2",
+   "title": "Known Staffing Gaps and Proposed Response",
+   "widths": "25,40,35",
+   "land": false
+  },
+  "ch2-establishment": {
+   "kind": "F",
+   "no": "2.3",
+   "part": "2",
+   "title": "From Functional Need to Appointment",
+   "alt": "Six steps in sequence: functional need, HRMO review, budget viability, legal review, DBM and CSC approval, and appointment. A panel lists the contents of a position description.",
+   "src": "/library/moo-consolidated/fig-30.webp"
+  },
+  "ch2-pd": {
+   "kind": "T",
+   "no": "2.13",
+   "part": "2",
+   "title": "Minimum Contents of a Position Description",
+   "widths": "30,70",
+   "land": false
+  },
+  "ch2-eoc-source": {
+   "kind": "T",
+   "no": "2.14",
+   "part": "2",
+   "title": "EOC Seats at Red and Their Staffing Sources",
+   "widths": "26,9,34,31",
+   "land": false
+  },
+  "ch2-red": {
+   "kind": "F",
+   "no": "2.4",
+   "part": "2",
+   "title": "People Needed at Red Compared With Available Sources",
+   "alt": "Two horizontal bars. The need is about 50 people for two shifts of about 25 seats. The sources add up to about 56 to 61 people: 35 CDRRMO non-field staff, 6 proposed cluster coordinators and 15 to 20 pre-designated augmentees.",
+   "src": "/library/moo-consolidated/fig-32.webp"
+  },
+  "ch2-clusters": {
+   "kind": "T",
+   "no": "2.15",
+   "part": "2",
+   "title": "Barangay Clusters and Hazard Tags in the Proposal",
+   "widths": "12,28,20,20,20",
+   "land": false
+  },
+  "ch2-tags": {
+   "kind": "F",
+   "no": "2.5",
+   "part": "2",
+   "title": "Hazard Tags by Barangay Cluster",
+   "alt": "Stacked bars for six clusters. Landslide tags dominate the eastern uplands, flood tags the western plain, and storm surge tags the two coastal clusters. Only the west coast has no untagged barangay.",
+   "src": "/library/moo-consolidated/fig-33.webp"
+  },
+  "ch2-conditions": {
+   "kind": "T",
+   "no": "2.16",
+   "part": "2",
+   "title": "Eight Conditions for Adopting the Coordinator Model",
+   "widths": "6,20,74",
+   "land": false
+  },
+  "ch2-roster": {
+   "kind": "F",
+   "no": "2.6",
+   "part": "2",
+   "title": "Duty Rosters and Structured Handover",
+   "alt": "A 24-hour dial with three eight-hour shifts. Beside it, a primary role passes to a trained alternate with a checklist of hazard bulletins, active incidents, pending decisions and equipment status.",
+   "src": "/library/moo-consolidated/fig-34.webp"
+  },
+  "ch2-competency": {
+   "kind": "T",
+   "no": "2.17",
+   "part": "2",
+   "title": "Competency Groups",
+   "widths": "28,72",
+   "land": false
+  },
+  "ch2-competency-loop": {
+   "kind": "F",
+   "no": "2.7",
+   "part": "2",
+   "title": "Competency Framework and Training Feedback Loop",
+   "alt": "A six-sided chart compares current and target capability. A loop of four steps maps role requirements, assesses proficiency, trains on gaps and evaluates application in exercises.",
+   "src": "/library/moo-consolidated/fig-35.webp"
+  },
+  "ch2-welfare": {
+   "kind": "T",
+   "no": "2.18",
+   "part": "2",
+   "title": "Minimum Safety and Welfare Controls",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch2-budget-raci": {
+   "kind": "T",
+   "no": "2.19",
+   "part": "2",
+   "title": "Budget-Cycle RACI for the LDRRMF Investment Plan",
+   "widths": "28,21,16,21,14",
+   "land": false
+  },
+  "ch2-raci": {
+   "kind": "T",
+   "no": "2.20",
+   "part": "2",
+   "title": "Chapter 2 RACI",
+   "widths": "26,10,13,9,11,9,22",
+   "land": false
+  },
+  "ch2-records": {
+   "kind": "T",
+   "no": "2.21",
+   "part": "2",
+   "title": "Controlled Workforce Records",
+   "widths": "14,39,24,23",
+   "land": false
+  },
+  "ch2-measures": {
+   "kind": "T",
+   "no": "2.22",
+   "part": "2",
+   "title": "Workforce Measures",
+   "widths": "25,53,22",
+   "land": false
+  },
+  "ch2-priorities": {
+   "kind": "T",
+   "no": "2.23",
+   "part": "2",
+   "title": "Implementation Priorities for Organisation and Staffing",
+   "widths": "13,36,18,18,15",
+   "land": false
+  },
+  "ch2-validation": {
+   "kind": "T",
+   "no": "2.24",
+   "part": "2",
+   "title": "Points for Validation",
+   "widths": "9,63,28",
+   "land": false
+  },
+  "ch3-glance": {
+   "kind": "T",
+   "no": "3.1",
+   "part": "3",
+   "title": "Chapter 3 at a Glance",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch3-risk-system": {
+   "kind": "F",
+   "no": "3.1",
+   "part": "3",
+   "title": "The Risk-Intelligence System",
+   "alt": "Four linked panels. The risk information base (hazard data, metadata, geospatial repository) feeds an engine of CDRA and critical dependency mapping. The engine feeds outputs for development (CLUP, CDP, investment screening) and for continuity (contingency plans and PSCP). Both outputs lead to local execution through quality-assured barangay plans and continuous monitoring.",
+   "src": "/library/moo-consolidated/fig-47.webp"
+  },
+  "ch3-basis": {
+   "kind": "T",
+   "no": "3.2",
+   "part": "3",
+   "title": "Legal and Method Basis",
+   "widths": "34,40,26",
+   "land": false
+  },
+  "ch3-ownership": {
+   "kind": "T",
+   "no": "3.3",
+   "part": "3",
+   "title": "Process Ownership and Approval Route",
+   "widths": "26,34,40",
+   "land": false
+  },
+  "ch3-sources": {
+   "kind": "T",
+   "no": "3.4",
+   "part": "3",
+   "title": "Authoritative Sources and Required Metadata",
+   "widths": "26,30,44",
+   "land": false
+  },
+  "ch3-provenance": {
+   "kind": "F",
+   "no": "3.2",
+   "part": "3",
+   "title": "Authoritative Hazard Data and Provenance",
+   "alt": "A table pairs cyclone, rainfall and flood data with PAGASA and City Engineering, ground shaking and tsunami data with PHIVOLCS and GeoRiskPH, and landslide data with DENR-MGB. Beside it, a four-step chain reads acquire, check, overlay and validate, and classify use. The check step forbids drawing unverified hazard boundaries to fill gaps.",
+   "src": "/library/moo-consolidated/fig-49.webp"
+  },
+  "ch3-map-use": {
+   "kind": "T",
+   "no": "3.5",
+   "part": "3",
+   "title": "Map Use Categories",
+   "widths": "24,40,36",
+   "land": false
+  },
+  "ch3-cdra": {
+   "kind": "F",
+   "no": "3.3",
+   "part": "3",
+   "title": "The CDRA Process Applied in Ormoc",
+   "alt": "A cycle of five steps: organise hazard and climate information, scope impacts, develop the exposure database, conduct the risk assessment, and summarise findings into Major Decision Areas that feed CLUP mainstreaming. A side box lists three Ormoc tasks: correct the Naval and Biliran labels, scope the missing earthquake, liquefaction and tsunami assessments, and use DHSUD parameters.",
+   "src": "/library/moo-consolidated/fig-50.webp"
+  },
+  "ch3-cdra-gaps": {
+   "kind": "T",
+   "no": "3.6",
+   "part": "3",
+   "title": "Known Gaps in the CDRA and Required Action",
+   "widths": "30,42,28",
+   "land": false
+  },
+  "ch3-evidence": {
+   "kind": "T",
+   "no": "3.7",
+   "part": "3",
+   "title": "Local Risk Evidence and Limits on Its Use",
+   "widths": "48,24,28",
+   "land": false
+  },
+  "ch3-exposure": {
+   "kind": "T",
+   "no": "3.8",
+   "part": "3",
+   "title": "Minimum Exposure, Vulnerability and Capacity Content",
+   "widths": "22,48,30",
+   "land": false
+  },
+  "ch3-cascade": {
+   "kind": "F",
+   "no": "3.4",
+   "part": "3",
+   "title": "Illustrative Cascading-Failure Chain",
+   "alt": "A typhoon brings down the regional power grid. Water pumping stations then halt and telecommunications towers lose battery backup. As a result, hospital operations are compromised and the EOC is isolated from field units. A caption states that asset owners must map dependencies and validate assumptions with operators.",
+   "src": "/library/moo-consolidated/fig-52.webp"
+  },
+  "ch3-plans": {
+   "kind": "T",
+   "no": "3.9",
+   "part": "3",
+   "title": "City Plans and Their Use of Risk Evidence",
+   "widths": "24,40,36",
+   "land": false
+  },
+  "ch3-funnel": {
+   "kind": "F",
+   "no": "3.5",
+   "part": "3",
+   "title": "Mainstreaming Funnel and Project Screening",
+   "alt": "CDRA findings and Major Decision Areas enter a funnel. A CPDO-led planning integration review with the LDC and sector offices filters them into CLUP zoning overlays, engineering development controls, and AIP and LDIP budget prioritisation. A side checklist asks six questions on exposure, exposure elsewhere, standards, vulnerable groups, ecosystems, and funded and assigned treatment.",
+   "src": "/library/moo-consolidated/fig-53.webp"
+  },
+  "ch3-screening": {
+   "kind": "T",
+   "no": "3.10",
+   "part": "3",
+   "title": "DRR/CCA Project Screening Questions",
+   "widths": "34,40,26",
+   "land": false
+  },
+  "ch3-mitigation": {
+   "kind": "T",
+   "no": "3.11",
+   "part": "3",
+   "title": "Prevention and Mitigation Programmes on Record",
+   "widths": "24,46,30",
+   "land": false
+  },
+  "ch3-cp-portfolio": {
+   "kind": "T",
+   "no": "3.12",
+   "part": "3",
+   "title": "Contingency Plan Portfolio and Status",
+   "widths": "20,32,48",
+   "land": false
+  },
+  "ch3-cp-content": {
+   "kind": "T",
+   "no": "3.13",
+   "part": "3",
+   "title": "Minimum Content of a Contingency Plan",
+   "widths": "28,72",
+   "land": false
+  },
+  "ch3-interface": {
+   "kind": "T",
+   "no": "3.14",
+   "part": "3",
+   "title": "Interface With Response, Resource and Training Chapters",
+   "widths": "20,44,36",
+   "land": false
+  },
+  "ch3-pscp": {
+   "kind": "F",
+   "no": "3.6",
+   "part": "3",
+   "title": "Public Service Continuity Planning Steps",
+   "alt": "Six rising steps: governance, essential-function inventory, business impact analysis, dependency analysis, continuity strategies, and testing. A note warns against setting universal recovery time objectives without a business impact analysis.",
+   "src": "/library/moo-consolidated/fig-55.webp"
+  },
+  "ch3-inclusion": {
+   "kind": "T",
+   "no": "3.15",
+   "part": "3",
+   "title": "Minimum Inclusion Requirements",
+   "widths": "22,48,30",
+   "land": false
+  },
+  "ch3-raci": {
+   "kind": "T",
+   "no": "3.16",
+   "part": "3",
+   "title": "Responsibility Assignment for Risk Information and Planning",
+   "widths": "27,14,14,16,17,12",
+   "land": false
+  },
+  "ch3-measures": {
+   "kind": "T",
+   "no": "3.17",
+   "part": "3",
+   "title": "Performance Measures and Review",
+   "widths": "22,50,28",
+   "land": false
+  },
+  "ch3-priorities": {
+   "kind": "T",
+   "no": "3.18",
+   "part": "3",
+   "title": "Implementation Priorities",
+   "widths": "9,37,20,18,16",
+   "land": false
+  },
+  "ch3-validation": {
+   "kind": "T",
+   "no": "3.19",
+   "part": "3",
+   "title": "Points for Validation",
+   "widths": "10,62,28",
+   "land": false
+  },
+  "ch4-glance": {
+   "kind": "T",
+   "no": "4.1",
+   "part": "4",
+   "title": "Chapter 4 at a Glance",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch4-find": {
+   "kind": "T",
+   "no": "4.2",
+   "part": "4",
+   "title": "Find It Fast",
+   "widths": "46,27,27",
+   "land": false
+  },
+  "ch4-legal": {
+   "kind": "T",
+   "no": "4.3",
+   "part": "4",
+   "title": "Instruments That Govern Warning, EOC and Response",
+   "widths": "34,8,58",
+   "land": false
+  },
+  "ch4-warning": {
+   "kind": "F",
+   "no": "4.1",
+   "part": "4",
+   "title": "The Warning-to-Action Chain",
+   "alt": "Eight linked stages with the responsible office and the record for each: Monitor, Verify, Interpret, Decide, Disseminate, Act, Coordinate and Learn. An arrow returns from Learn to Monitor to show that lessons revise plans, the matrix and training.",
+   "src": "/library/moo-consolidated-v20/warning-chain.webp"
+  },
+  "ch4-chain": {
+   "kind": "T",
+   "no": "4.4",
+   "part": "4",
+   "title": "Stages, Responsible Offices and Records",
+   "widths": "16,42,42",
+   "land": false
+  },
+  "ch4-sources": {
+   "kind": "T",
+   "no": "4.5",
+   "part": "4",
+   "title": "Warning Sources and Controls",
+   "widths": "25,24,26,25",
+   "land": false
+  },
+  "ch4-does": {
+   "kind": "T",
+   "no": "4.6",
+   "part": "4",
+   "title": "What the EOC Does and Does Not Do",
+   "widths": "50,50",
+   "land": false
+  },
+  "ch4-m131": {
+   "kind": "T",
+   "no": "4.7",
+   "part": "4",
+   "title": "Rules of Memorandum No. 131 and Their Use in Ormoc",
+   "widths": "12,48,40",
+   "land": false
+  },
+  "ch4-structure": {
+   "kind": "F",
+   "no": "4.2",
+   "part": "4",
+   "title": "Proposed City EOC Structure",
+   "alt": "The City Mayor and CDRRMC sit above the EOC Manager. The Public Information, Liaison and Safety Officers form the command staff. Operations, Planning, Logistics, and Finance and Administration report to the EOC Manager with their positions. Six Barangay Liaison Desks sit under Planning. Eleven cluster desks are shown as coordination desks. The Incident Commander and IMT stand apart, joined to the EOC by a dashed coordination line.",
+   "src": "/library/moo-consolidated-v20/eoc-structure.webp"
+  },
+  "ch4-positions": {
+   "kind": "T",
+   "no": "4.8",
+   "part": "4",
+   "title": "EOC Positions, Reporting Lines and Opening Level",
+   "widths": "21,47,20,12",
+   "land": false
+  },
+  "ch4-brgy": {
+   "kind": "T",
+   "no": "4.9",
+   "part": "4",
+   "title": "Barangay Liaison Desks",
+   "widths": "10,38,17,35",
+   "land": false
+  },
+  "ch4-levels": {
+   "kind": "T",
+   "no": "4.10",
+   "part": "4",
+   "title": "White, Blue and Red",
+   "widths": "12,29,30,29",
+   "land": false
+  },
+  "ch4-triggers": {
+   "kind": "T",
+   "no": "4.11",
+   "part": "4",
+   "title": "Triggers Under Memorandum No. 131",
+   "widths": "50,50",
+   "land": false
+  },
+  "ch4-activation": {
+   "kind": "F",
+   "no": "4.3",
+   "part": "4",
+   "title": "EOC Activation and Deactivation Flow",
+   "alt": "A trigger leads to a recommendation, a decision on the level, notification, staffing, operation and review of the level. The review leads back to operation, up to a higher level, or to downgrade and deactivation, then handover and after-action review. White, Blue and Red bands show the level at each point.",
+   "src": "/library/moo-consolidated-v20/eoc-activation-flow.webp"
+  },
+  "ch4-modules-fig": {
+   "kind": "F",
+   "no": "4.4",
+   "part": "4",
+   "title": "EOC Modules by Contingency Scenario",
+   "alt": "Matrix of seven scenarios against eight EOC modules and the lead clusters. Typhoon with flood opens all modules except building assessment and management of the dead and missing. Earthquake opens all except the PDRA desk. Flash flood, landslide, drought, disease outbreak and industrial incident open fewer modules and only their lead clusters.",
+   "src": "/library/moo-consolidated-v20/scenario-modules.webp"
+  },
+  "ch4-modules": {
+   "kind": "T",
+   "no": "4.12",
+   "part": "4",
+   "title": "Scenario Modules, Triggers and Clusters",
+   "widths": "17,31,24,28",
+   "land": false
+  },
+  "ch4-functions": {
+   "kind": "T",
+   "no": "4.13",
+   "part": "4",
+   "title": "What Each EOC Function Does and Produces",
+   "widths": "18,50,32",
+   "land": false
+  },
+  "ch4-facility": {
+   "kind": "T",
+   "no": "4.14",
+   "part": "4",
+   "title": "EOC Facility and Equipment Requirements",
+   "widths": "21,42,37",
+   "land": false
+  },
+  "ch4-clusters": {
+   "kind": "T",
+   "no": "4.15",
+   "part": "4",
+   "title": "The Eleven City Response Clusters",
+   "widths": "29,17,16,38",
+   "land": false
+  },
+  "ch4-boundary": {
+   "kind": "T",
+   "no": "4.16",
+   "part": "4",
+   "title": "Command and Coordination Boundary",
+   "widths": "18,41,41",
+   "land": false
+  },
+  "ch4-comms": {
+   "kind": "T",
+   "no": "4.17",
+   "part": "4",
+   "title": "Communication Links and Fallbacks",
+   "widths": "27,33,40",
+   "land": false
+  },
+  "ch4-deadlines": {
+   "kind": "T",
+   "no": "4.18",
+   "part": "4",
+   "title": "Reporting Deadlines by Alert Status",
+   "widths": "34,33,33",
+   "land": false
+  },
+  "ch4-deadlines-fig": {
+   "kind": "F",
+   "no": "4.5",
+   "part": "4",
+   "title": "Reporting Deadlines by Alert Status",
+   "alt": "Six timelines over 24 hours. At White the LGU reports to the Province by 06:00 and 18:00, the Province to the Region by 07:00 and 19:00, and the Region to the NDRRMC by 08:00 and 20:00. At Blue and Red the times are 09:00 and 19:00, 10:00 and 22:00, and 12:00 and 24:00.",
+   "src": "/library/moo-consolidated/fig-71.webp"
+  },
+  "ch4-rhythm": {
+   "kind": "T",
+   "no": "4.19",
+   "part": "4",
+   "title": "EOC Rhythm for Each Reporting Period",
+   "widths": "27,30,43",
+   "land": false
+  },
+  "ch4-sitrep": {
+   "kind": "F",
+   "no": "4.6",
+   "part": "4",
+   "title": "From Field Reports to an Approved SitRep",
+   "alt": "Reports from barangay liaisons, ICS updates, utilities, sector offices and field notes enter a funnel. The harmonised DILG VIII template filters them, discrepancies go back to the source and unverified reports are flagged. The approved SitRep is locked. A side note says estimates carry their method and corrections are linked entries, not overwrites.",
+   "src": "/library/moo-consolidated/fig-72.webp"
+  },
+  "ch4-resource": {
+   "kind": "F",
+   "no": "4.7",
+   "part": "4",
+   "title": "Resource Request Flow",
+   "alt": "The IMT sends a request to the EOC, which logs it and passes it to the cluster or asset owner. The cluster delivers to the IMT, which confirms receipt. If local resources are not enough, the EOC Manager escalates to the Province and Region. A tracking line follows the request from receipt to closeout.",
+   "src": "/library/moo-consolidated-v20/resource-request-flow.webp"
+  },
+  "ch4-external": {
+   "kind": "T",
+   "no": "4.20",
+   "part": "4",
+   "title": "Routes for Outside Support",
+   "widths": "26,40,34",
+   "land": false
+  },
+  "ch4-decisions": {
+   "kind": "T",
+   "no": "4.21",
+   "part": "4",
+   "title": "Decisions, Authority and Records",
+   "widths": "25,25,30,20",
+   "land": false
+  },
+  "ch4-camp": {
+   "kind": "T",
+   "no": "4.22",
+   "part": "4",
+   "title": "Minimum Requirements for Evacuation Centres",
+   "widths": "25,75",
+   "land": false
+  },
+  "ch4-continuity": {
+   "kind": "T",
+   "no": "4.23",
+   "part": "4",
+   "title": "Action on Loss of an EOC Capability",
+   "widths": "20,48,32",
+   "land": false
+  },
+  "ch4-records": {
+   "kind": "T",
+   "no": "4.24",
+   "part": "4",
+   "title": "Minimum Operational Records",
+   "widths": "26,18,56",
+   "land": false
+  },
+  "ch4-transition": {
+   "kind": "T",
+   "no": "4.25",
+   "part": "4",
+   "title": "Handover Domains and Receiving Owners",
+   "widths": "24,45,31",
+   "land": false
+  },
+  "ch4-raci": {
+   "kind": "T",
+   "no": "4.26",
+   "part": "4",
+   "title": "Responsibility Assignment for Warning, EOC and Response",
+   "widths": "17,17,8,9,9,8,9,7,8,8",
+   "land": true
+  },
+  "ch4-measures": {
+   "kind": "T",
+   "no": "4.27",
+   "part": "4",
+   "title": "Performance Measures",
+   "widths": "24,50,26",
+   "land": false
+  },
+  "ch4-priorities": {
+   "kind": "T",
+   "no": "4.28",
+   "part": "4",
+   "title": "Implementation Priorities",
+   "widths": "9,37,20,20,14",
+   "land": false
+  },
+  "ch4-validation": {
+   "kind": "T",
+   "no": "4.29",
+   "part": "4",
+   "title": "Points for Validation",
+   "widths": "14,58,28",
+   "land": false
+  },
+  "ch5-glance": {
+   "kind": "T",
+   "no": "5.1",
+   "part": "5",
+   "title": "Chapter 5 at a Glance",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch5-lead-council": {
+   "kind": "T",
+   "no": "5.2",
+   "part": "5",
+   "title": "Council That Leads Recovery by Area Affected",
+   "widths": "40,25,35",
+   "land": false
+  },
+  "ch5-institutions": {
+   "kind": "T",
+   "no": "5.3",
+   "part": "5",
+   "title": "Authority Retained and Role in Recovery",
+   "widths": "24,34,42",
+   "land": false
+  },
+  "ch5-legal": {
+   "kind": "T",
+   "no": "5.4",
+   "part": "5",
+   "title": "Principal Instruments for Recovery",
+   "widths": "34,16,50",
+   "land": false
+  },
+  "ch5-disasters": {
+   "kind": "T",
+   "no": "5.5",
+   "part": "5",
+   "title": "Most Significant Disasters in the DRRM 10-Year Plan",
+   "widths": "25,9,13,10,18,25",
+   "land": false
+  },
+  "ch5-a9-scores": {
+   "kind": "F",
+   "no": "5.1",
+   "part": "5",
+   "title": "IAT v1.7 Scores for Domain A9, Rehabilitation and Recovery",
+   "alt": "Bar chart on a scale of 0 to 4. A9.1 PDNA capacity, A9.3 tracking to completion and A9.5 pre-disaster framework score 1. A9.2 recovery plan with Build Back Better, the only Mandatory indicator, and A9.4 psychosocial and livelihood recovery score 2. The domain index is 1.38. No indicator reaches the compliant score of 3.",
+   "src": "/library/moo-consolidated/fig-74.webp"
+  },
+  "ch5-continuum": {
+   "kind": "F",
+   "no": "5.2",
+   "part": "5",
+   "title": "The Recovery Continuum From Response Handover to Closeout",
+   "alt": "Flow diagram. SOP 5-01 preparation sits above the line, before any event. Five boxes run left to right: Chapter 4 handover (SOP 4-09, ER-F05); early recovery in the weeks after impact (SOPs 5-02, 5-03); rehabilitation within a year (SOPs 5-04, 5-05); reconstruction and Build Back Better over three to four years (SOP 5-05); close and learn (SOP 5-07). A dashed arrow returns lessons to the plans.",
+   "src": "/library/moo-consolidated/fig-75.webp"
+  },
+  "ch5-subcommittees": {
+   "kind": "T",
+   "no": "5.6",
+   "part": "5",
+   "title": "Proposed Recovery Sub-Committees",
+   "widths": "22,32,46",
+   "land": false
+  },
+  "ch5-assessments": {
+   "kind": "T",
+   "no": "5.7",
+   "part": "5",
+   "title": "RDANA, RaDE and PDNA Compared",
+   "widths": "14,29,27,30",
+   "land": false
+  },
+  "ch5-pdna-route": {
+   "kind": "F",
+   "no": "5.3",
+   "part": "5",
+   "title": "PDNA Decision, Approval and Programme Route",
+   "alt": "Flow diagram with decision bodies shaded. RDANA results go to the CDRRMC, which decides on a PDNA. The CDRRMO leads it, with OCD VIII help on request. The CDRRMC approves the PDNA and prepares the programme. The Sangguniang Panlungsod approves the programme, which is implemented and monitored under SOP 5-07. A dashed line shows submission through RDRRMC VIII to the NDRRMC when the LDRRMF is insufficient.",
+   "src": "/library/moo-consolidated/fig-76.webp"
+  },
+  "ch5-programme-contents": {
+   "kind": "T",
+   "no": "5.8",
+   "part": "5",
+   "title": "Minimum Contents of the Programme",
+   "widths": "27,73",
+   "land": false
+  },
+  "ch5-framework": {
+   "kind": "F",
+   "no": "5.4",
+   "part": "5",
+   "title": "Recovery Framework for an Ormoc Programme",
+   "alt": "Results diagram. The goal is safe, adaptive and disaster-resilient communities. The outcome is restored economic and social conditions with higher resilience and reduced poverty. Five sector outcomes support it: livelihood and business, agriculture and fisheries, housing and settlement, social services, and physical infrastructure. Cross-cutting concerns include vulnerable groups, gender, culture and indigenous peoples, environment, and data privacy.",
+   "src": "/library/moo-consolidated/fig-77.webp"
+  },
+  "ch5-financing": {
+   "kind": "T",
+   "no": "5.9",
+   "part": "5",
+   "title": "Recovery Financing Options",
+   "widths": "26,37,37",
+   "land": false
+  },
+  "ch5-bbb-criteria": {
+   "kind": "T",
+   "no": "5.10",
+   "part": "5",
+   "title": "Build Back Better Criteria by Sector",
+   "widths": "20,48,32",
+   "land": false
+  },
+  "ch5-services": {
+   "kind": "T",
+   "no": "5.11",
+   "part": "5",
+   "title": "Minimum Recovery Services by Sector",
+   "widths": "20,22,58",
+   "land": false
+  },
+  "ch5-referral": {
+   "kind": "F",
+   "no": "5.5",
+   "part": "5",
+   "title": "Recovery Referral Pathway Across City Offices",
+   "alt": "Flow diagram. Four entry points (camp management desk, barangay, health facilities, and hotline or feedback desk) lead to one screening and referral step on REC-F05, with consent and minimum data. Referrals go to the CSWDO, CHO, PESO or BPLO, City Agriculture, or the housing office. The pathway ends with feedback and closure.",
+   "src": "/library/moo-consolidated/fig-78.webp"
+  },
+  "ch5-communication": {
+   "kind": "T",
+   "no": "5.12",
+   "part": "5",
+   "title": "Components of the Recovery Communication Strategy",
+   "widths": "18,82",
+   "land": false
+  },
+  "ch5-raci": {
+   "kind": "T",
+   "no": "5.13",
+   "part": "5",
+   "title": "Recovery Responsibilities and Legal Decision Authority",
+   "widths": "18,22,8,8,9,9,9,9,8",
+   "land": true
+  },
+  "ch5-measures": {
+   "kind": "T",
+   "no": "5.14",
+   "part": "5",
+   "title": "Recovery Measures and Review Owners",
+   "widths": "16,60,24",
+   "land": false
+  },
+  "ch5-priorities": {
+   "kind": "T",
+   "no": "5.15",
+   "part": "5",
+   "title": "Recovery Implementation Priorities",
+   "widths": "12,34,20,20,14",
+   "land": false
+  },
+  "ch5-validation": {
+   "kind": "T",
+   "no": "5.16",
+   "part": "5",
+   "title": "Points for Validation, Chapter 5",
+   "widths": "14,60,26",
+   "land": false
+  },
+  "ch6-glance": {
+   "kind": "T",
+   "no": "6.1",
+   "part": "6",
+   "title": "Chapter 6 at a Glance",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch6-holders": {
+   "kind": "T",
+   "no": "6.2",
+   "part": "6",
+   "title": "Legal Holders of Financial and Property Functions",
+   "widths": "32,32,36",
+   "land": false
+  },
+  "ch6-scores": {
+   "kind": "F",
+   "no": "6.1",
+   "part": "6",
+   "title": "IAT v1.7 Scores for Financing and Resource Indicators",
+   "alt": "Bar chart of twelve indicators scored from 0 to 4. Scores of 3, the compliant level: A4.1 base 5%, A4.2 70/30, A4.3 Special Trust Fund, A4.7 risk transfer and A7.5 stocks. Scores of 2: A4.4 utilisation, A4.5 emergency procurement, A4.8 COA and B6.3 inventory. Scores of 1: A4.9 adequacy and B6.6 pre-arranged supply. A4.6 anticipatory action line scores 0. A dotted line marks the A4 domain index of 2.16, Developing.",
+   "src": "/library/moo-consolidated/fig-80.webp"
+  },
+  "ch6-records": {
+   "kind": "T",
+   "no": "6.3",
+   "part": "6",
+   "title": "Fund Approvals and Plan Entries on File",
+   "widths": "30,70",
+   "land": false
+  },
+  "ch6-legal": {
+   "kind": "T",
+   "no": "6.4",
+   "part": "6",
+   "title": "Instruments Governing DRRM Financing and Resources",
+   "widths": "27,50,23",
+   "land": false
+  },
+  "ch6-windows": {
+   "kind": "F",
+   "no": "6.2",
+   "part": "6",
+   "title": "Three Funding Windows and Their Legal Triggers",
+   "alt": "Timeline from normal times through forecast impact and impact to relief and early recovery, with three boxes. Rest of the year: the 70% component and Special Trust Fund, on an approved LDRRMFIP. Before impact: the anticipatory action line of up to 10% of the 70%, trust fund, donations and partners, on a State of Imminent Disaster declared by the Mayor. During and after impact: the Quick Response Fund, 30% of the LDRRMF, on a State of Calamity declared by the Sangguniang Panlungsod. Pre-arranged supply, stocks and emergency procurement serve all three.",
+   "src": "/library/moo-consolidated/fig-82.webp"
+  },
+  "ch6-components": {
+   "kind": "T",
+   "no": "6.5",
+   "part": "6",
+   "title": "Components of the LDRRMF",
+   "widths": "31,19,27,23",
+   "land": false
+  },
+  "ch6-thematic": {
+   "kind": "F",
+   "no": "6.3",
+   "part": "6",
+   "title": "Allocation of the 70% Component of the 2022 Trust Fund LDRRMF by Thematic Area",
+   "alt": "Single stacked bar of the 70% component: prevention and mitigation 20%, preparedness 55% and response 25%. No share is shown for rehabilitation and recovery.",
+   "src": "/library/moo-consolidated/fig-07.webp"
+  },
+  "ch6-calendar": {
+   "kind": "T",
+   "no": "6.6",
+   "part": "6",
+   "title": "Chapter 6 Actions in the City Budget Calendar",
+   "widths": "17,33,50",
+   "land": false
+  },
+  "ch6-chain": {
+   "kind": "F",
+   "no": "6.4",
+   "part": "6",
+   "title": "The Chain From Plan to Proof for Every DRRM Peso",
+   "alt": "Ten linked boxes: LDRRMP target, LDRRMFIP line, AIP and budget appropriation, PPMP and APP procurement plan, certified obligation, procurement award, inspected delivery, use as distributed or installed, quarterly disclosed report, and COA audit. A dashed arrow returns from audit to the LDRRMP: utilisation, trust fund ageing and COA observations shape the next LDRRMFIP.",
+   "src": "/library/moo-consolidated/fig-81.webp"
+  },
+  "ch6-util": {
+   "kind": "T",
+   "no": "6.7",
+   "part": "6",
+   "title": "Utilisation Measures Computed Each Quarter",
+   "widths": "26,42,32",
+   "land": false
+  },
+  "ch6-aasources": {
+   "kind": "T",
+   "no": "6.8",
+   "part": "6",
+   "title": "Sources of Anticipatory Action Funds",
+   "widths": "27,20,22,31",
+   "land": false
+  },
+  "ch6-tranche": {
+   "kind": "F",
+   "no": "6.5",
+   "part": "6",
+   "title": "Anticipatory Action Allocation and the Tranche Rule, CY 2026 Illustration",
+   "alt": "Bar of an anticipatory action allocation of PHP 9,796,901.90, which is 10% of PHP 97,969,018.98. The first part, up to 30% or PHP 2,939,070.57, is for interventions more than three days before impact. The second, up to 70% or PHP 6,857,831.33, is for interventions within three days. A timeline marks three days before forecast impact, then impact. A note limits the rule to hydrometeorological and geological hazards.",
+   "src": "/library/moo-consolidated/fig-83.webp"
+  },
+  "ch6-stockparams": {
+   "kind": "T",
+   "no": "6.9",
+   "part": "6",
+   "title": "Parameters That Set Prepositioned Stock Levels",
+   "widths": "21,45,34",
+   "land": false
+  },
+  "ch6-stockcycle": {
+   "kind": "F",
+   "no": "6.6",
+   "part": "6",
+   "title": "Prepositioned Stock Cycle",
+   "alt": "Circular flow of eight steps around one stock card and MODE resource record: set stock levels from contingency plan scenarios; procure or call off; receive and inspect; store in a low-risk warehouse; rotate first expiry, first out; issue against request; replenish at the reorder point; count and reconcile. The level and reorder point boxes are shaded as the two decisions that keep stocks adequate.",
+   "src": "/library/moo-consolidated/fig-84.webp"
+  },
+  "ch6-layers": {
+   "kind": "F",
+   "no": "6.7",
+   "part": "6",
+   "title": "Risk Layering of DRRM Finance",
+   "alt": "Four layers of finance from frequent, smaller events to rare, catastrophic ones. First: Quick Response Fund and 70% component. Second: anticipatory action line, Special Trust Fund and pre-arranged supply. Third: insurance of public assets and People's Survival Fund proposals. Fourth: national funds, contingent credit, partners and Official Development Assistance.",
+   "src": "/library/moo-consolidated-v20/risk-layering.webp"
+  },
+  "ch6-raci": {
+   "kind": "T",
+   "no": "6.10",
+   "part": "6",
+   "title": "RACI for DRRM Financing and Resource Management",
+   "widths": "17,24,5,6,6,6,6,6,6,6,6,6",
+   "land": true
+  },
+  "ch6-measures": {
+   "kind": "T",
+   "no": "6.11",
+   "part": "6",
+   "title": "Performance Measures for Chapter 6",
+   "widths": "40,34,26",
+   "land": false
+  },
+  "ch6-priorities": {
+   "kind": "T",
+   "no": "6.12",
+   "part": "6",
+   "title": "Implementation Priorities for Chapter 6",
+   "widths": "8,36,19,18,19",
+   "land": false
+  },
+  "ch6-validation": {
+   "kind": "T",
+   "no": "6.13",
+   "part": "6",
+   "title": "Points for Validation in Chapter 6",
+   "widths": "8,64,28",
+   "land": false
+  },
+  "ch7-glance": {
+   "kind": "T",
+   "no": "7.1",
+   "part": "7",
+   "title": "Chapter 7 at a Glance",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch7-legal": {
+   "kind": "T",
+   "no": "7.2",
+   "part": "7",
+   "title": "Instruments Governing Monitoring, Reporting and DRRM Data",
+   "widths": "36,52,12",
+   "land": false
+  },
+  "ch7-scores": {
+   "kind": "F",
+   "no": "7.1",
+   "part": "7",
+   "title": "IAT v1.7 Scores for Monitoring, Evaluation and Knowledge Indicators",
+   "alt": "Bar chart of nine IAT v1.7 indicators scored 0 to 4. Reporting to OCD and DILG (A10.3) scores 3, the compliant level. LDRRMP M&E (A10.4), after-action reviews into plans (A10.6), peer learning (A10.9), data privacy (A5.5), exercise programme (B7.3) and EOC after-action tracking (B7.4) each score 2. The 45-day report (A10.8) and the event and loss database (A5.4) score 0. Orange bars are Mandatory items, blue bars are Good Practice, and a dotted line marks the A10 domain index of 1.86.",
+   "src": "/library/moo-consolidated/fig-86.webp"
+  },
+  "ch7-base": {
+   "kind": "F",
+   "no": "7.2",
+   "part": "7",
+   "title": "Base and Overlays of the LDRRMP Results-Based M&E",
+   "alt": "Diagram of the integrated monitoring design in Table 33 of the Ormoc City DRRM 10-Year Plan. A wide base block shows the UNDRR Ten Essentials for Making Cities Resilient, which measure the City's resilience. Four overlay boxes point up to it: NDRRMP 2020–2030 outcomes 1 to 23 in three key result areas; DILG capacity development pillars 1 to 6; Sendai Framework targets A to G; and the Regional Development Plan VIII, whose indicators are still to be set. A line below adds the IAT Institutional Maturity Index as the measure of the CDRRMO and EOC.",
+   "src": "/library/moo-consolidated-v20/fig-88.webp"
+  },
+  "ch7-levels": {
+   "kind": "T",
+   "no": "7.3",
+   "part": "7",
+   "title": "Result Levels in the LDRRMP M&E Matrix",
+   "widths": "14,32,54",
+   "land": false
+  },
+  "ch7-products": {
+   "kind": "T",
+   "no": "7.4",
+   "part": "7",
+   "title": "LDRRMP M&E Products",
+   "widths": "24,20,35,14,7",
+   "land": false
+  },
+  "ch7-gov-kpi": {
+   "kind": "T",
+   "no": "7.5",
+   "part": "7",
+   "title": "Governance Performance Measures",
+   "widths": "46,24,14,16",
+   "land": false
+  },
+  "ch7-iat-parts": {
+   "kind": "T",
+   "no": "7.6",
+   "part": "7",
+   "title": "IAT v1.7 Parts and Baseline Results",
+   "widths": "44,14,14,28",
+   "land": false
+  },
+  "ch7-rubric": {
+   "kind": "T",
+   "no": "7.7",
+   "part": "7",
+   "title": "IAT Scoring Rubric and Evidence Rule",
+   "widths": "10,18,72",
+   "land": false
+  },
+  "ch7-formulas": {
+   "kind": "T",
+   "no": "7.8",
+   "part": "7",
+   "title": "IAT Indices and Gap Priority",
+   "widths": "26,74",
+   "land": false
+  },
+  "ch7-aar-triggers": {
+   "kind": "T",
+   "no": "7.9",
+   "part": "7",
+   "title": "Events That Require an After-Action Review",
+   "widths": "34,38,28",
+   "land": false
+  },
+  "ch7-aar-path": {
+   "kind": "F",
+   "no": "7.3",
+   "part": "7",
+   "title": "From After-Action Review to Verified Closure",
+   "alt": "Flow of eight steps from left to right: trigger (activation, declaration, exercise or near miss); hot wash on the same day or at the end of the shift; after-action review of facts, what worked, what did not and why; findings with root or contributing cause on form ER-F06; CAPA entry with owner, due date and resources on form ME-F05; implementation in a plan, the Manual, training or a system; verification by evidence of completion; and closure when effectiveness is shown in the next test. A dashed arrow returns from closure to the start: a finding that was not effectively corrected is reopened with a new cause analysis.",
+   "src": "/library/moo-consolidated-v20/fig-90.webp"
+  },
+  "ch7-capa-sources": {
+   "kind": "T",
+   "no": "7.10",
+   "part": "7",
+   "title": "Sources of Corrective and Preventive Actions",
+   "widths": "46,54",
+   "land": false
+  },
+  "ch7-capa-fields": {
+   "kind": "T",
+   "no": "7.11",
+   "part": "7",
+   "title": "Required Fields of a CAPA Entry",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch7-capa-status": {
+   "kind": "T",
+   "no": "7.12",
+   "part": "7",
+   "title": "CAPA Status Rules",
+   "widths": "18,48,34",
+   "land": false
+  },
+  "ch7-reports": {
+   "kind": "T",
+   "no": "7.13",
+   "part": "7",
+   "title": "Compliance Reporting Calendar",
+   "widths": "28,20,20,25,7",
+   "land": false
+  },
+  "ch7-calendar": {
+   "kind": "F",
+   "no": "7.4",
+   "part": "7",
+   "title": "Proposed Annual Reporting and Review Calendar",
+   "alt": "Month-by-month calendar. January: annual LDRRMP results report, LDRRMF utilisation report, and event and loss database update. February: annual knowledge and lessons review. March, June, September and December: CDRRMC quarterly management review and CAPA status report. April, July and October: LDRRMF utilisation report. July also has a database update. September to December: IAT cycle from fieldwork to final, in orange. December: physical and financial report of the LDRRMP. Event-driven reports run on their own clocks.",
+   "src": "/library/moo-consolidated/fig-91.webp"
+  },
+  "ch7-dp-controls": {
+   "kind": "T",
+   "no": "7.14",
+   "part": "7",
+   "title": "Data Protection Controls for DRRM Information",
+   "widths": "20,56,24",
+   "land": false
+  },
+  "ch7-reviews": {
+   "kind": "T",
+   "no": "7.15",
+   "part": "7",
+   "title": "Management Reviews",
+   "widths": "20,20,34,26",
+   "land": false
+  },
+  "ch7-raci": {
+   "kind": "T",
+   "no": "7.16",
+   "part": "7",
+   "title": "RACI for Monitoring, Evaluation and Learning",
+   "widths": "20,18,6,6,6,6,6,7,6,6,6,7",
+   "land": true
+  },
+  "ch7-measures": {
+   "kind": "T",
+   "no": "7.17",
+   "part": "7",
+   "title": "Performance Measures for Chapter 7",
+   "widths": "46,30,24",
+   "land": false
+  },
+  "ch7-priorities": {
+   "kind": "T",
+   "no": "7.18",
+   "part": "7",
+   "title": "Implementation Priorities for Chapter 7",
+   "widths": "8,40,20,16,16",
+   "land": false
+  },
+  "ch7-validation": {
+   "kind": "T",
+   "no": "7.19",
+   "part": "7",
+   "title": "Points for Validation in Chapter 7",
+   "widths": "12,60,28",
+   "land": false
+  },
+  "ch8-glance": {
+   "kind": "T",
+   "no": "8.1",
+   "part": "8",
+   "title": "Chapter 8 at a Glance",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch8-ecosystem": {
+   "kind": "F",
+   "no": "8.1",
+   "part": "8",
+   "title": "The City's DRRM Stakeholder Ecosystem",
+   "alt": "Nested boxes. The centre holds the CDRRMC with the CDRRMO and EOC. Around it are the City's Part C lead offices and the 85 barangays and BDRRMCs. The middle ring holds the Province of Leyte, RDRRMC VIII and OCD VIII, DILG VIII, DSWD Field Office VIII, DOH-CHD, DepEd SDO, PAGASA, PHIVOLCS, PNP, BFP, PCG, AFP, DPWH, PPA, the Philippine Red Cross, and the neighbouring LGUs of Kananga, Albuera, Merida and Isabel. The outer ring holds academe and science, utilities, private sector, CSOs and volunteer groups, communities and media, faith-based groups with no instrument yet, development partners, and networks.",
+   "src": "/library/moo-consolidated/fig-92.webp"
+  },
+  "ch8-authority": {
+   "kind": "T",
+   "no": "8.2",
+   "part": "8",
+   "title": "Legal Holders of Partnership Functions and the CDRRMO Role",
+   "widths": "32,34,34",
+   "land": false
+  },
+  "ch8-law": {
+   "kind": "T",
+   "no": "8.3",
+   "part": "8",
+   "title": "National Instruments Governing Partnerships",
+   "widths": "34,46,20",
+   "land": false
+  },
+  "ch8-partc": {
+   "kind": "F",
+   "no": "8.2",
+   "part": "8",
+   "title": "IAT v1.7 Part C Interface Scores by Lead Office",
+   "alt": "Bar chart of the 15 Part C indicators on a scale of 0 to 4. C1.1, C1.3, C1.4, C2.2, C3.1 and C4.3 score 2. C1.2, C2.1, C2.3, C3.2, C3.3, C4.1, C4.2, C4.4 and C5.1 score 1. C2.1 (Building Official) and C4.1 (CHO and hospitals) are marked in orange as High gaps. A dotted line marks the Interface Index of 1.41, Initial, and a dashed line marks the compliant score of 3. No indicator reaches 3.",
+   "src": "/library/moo-consolidated/fig-93.webp"
+  },
+  "ch8-interfaces": {
+   "kind": "T",
+   "no": "8.4",
+   "part": "8",
+   "title": "Part C Interfaces, Lead Offices and CDRRMO Role",
+   "widths": "7,32,20,13,28",
+   "land": false
+  },
+  "ch8-vertical": {
+   "kind": "T",
+   "no": "8.5",
+   "part": "8",
+   "title": "Vertical Partners and Relationships",
+   "widths": "34,46,20",
+   "land": false
+  },
+  "ch8-coordination": {
+   "kind": "F",
+   "no": "8.3",
+   "part": "8",
+   "title": "Vertical and Horizontal Coordination",
+   "alt": "Diagram with Ormoc City (CDRRMC, CDRRMO, EOC) at the bottom centre. Requests go up in turn to the Province of Leyte (PDRRMC), to RDRRMC VIII and OCD VIII, and to the NDRRMC and OCD; support comes down the same route. To the left, a two-way arrow marked mutual aid, SOP 8-02, links the City with Kananga, Albuera, Merida and Isabel. To the right, a two-way arrow marked agreements, SOPs 8-01 and 8-05, links it with CSOs, private sector, utilities and academe. Notes state that the Province is bypassed only where a national rule allows, as under RA 12287, and that mutual aid resources work under the host LGU's command.",
+   "src": "/library/moo-consolidated/fig-94.webp"
+  },
+  "ch8-mutual-aid": {
+   "kind": "T",
+   "no": "8.6",
+   "part": "8",
+   "title": "Elements of a Technical Mutual Aid Agreement",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch8-instruments": {
+   "kind": "T",
+   "no": "8.7",
+   "part": "8",
+   "title": "Local Partnership Instruments on Record",
+   "widths": "31,41,28",
+   "land": false
+  },
+  "ch8-private": {
+   "kind": "T",
+   "no": "8.8",
+   "part": "8",
+   "title": "Private-Sector and Utility Partners",
+   "widths": "24,40,36",
+   "land": false
+  },
+  "ch8-register": {
+   "kind": "T",
+   "no": "8.9",
+   "part": "8",
+   "title": "Partner Register Fields (PTN-F01)",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch8-raci": {
+   "kind": "T",
+   "no": "8.10",
+   "part": "8",
+   "title": "RACI for Stakeholder Engagement and Partnerships",
+   "widths": "17,20,7,8,9,8,7,8,8,8",
+   "land": true
+  },
+  "ch8-forms": {
+   "kind": "T",
+   "no": "8.11",
+   "part": "8",
+   "title": "Chapter 8 Forms and Registers",
+   "widths": "14,56,30",
+   "land": false
+  },
+  "ch8-measures": {
+   "kind": "T",
+   "no": "8.12",
+   "part": "8",
+   "title": "Performance Measures for Chapter 8",
+   "widths": "50,30,20",
+   "land": false
+  },
+  "ch8-priorities": {
+   "kind": "T",
+   "no": "8.13",
+   "part": "8",
+   "title": "Implementation Priorities for Chapter 8",
+   "widths": "8,36,22,17,17",
+   "land": false
+  },
+  "ch8-validation": {
+   "kind": "T",
+   "no": "8.14",
+   "part": "8",
+   "title": "Points for Validation in Chapter 8",
+   "widths": "10,62,28",
+   "land": false
+  },
+  "ch9-glance": {
+   "kind": "T",
+   "no": "9.1",
+   "part": "9",
+   "title": "Chapter 9 at a Glance",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch9-law": {
+   "kind": "T",
+   "no": "9.2",
+   "part": "9",
+   "title": "Instruments Governing Awareness, Capacity and Community Resilience",
+   "widths": "40,43,17",
+   "land": false
+  },
+  "ch9-scores": {
+   "kind": "F",
+   "no": "9.1",
+   "part": "9",
+   "title": "IAT v1.7 Scores for Awareness, Community Resilience and Capacity Indicators",
+   "alt": "Bar chart of 14 indicators on a scale of 0 to 4. Score 2: A6.4 local language and accessible formats, A6.5 public information officer and risk communication plan, A6.6 public awareness with targets, A7.1 training programme, A7.2 NSED and drills, A7.3 BDRRMC functionality, A7.4 evacuation centres, B7.3 EOC exercises. Score 3: A7.6 inclusive DRRM, A7.7 schools and hospitals, A2.8 volunteers. Score 1: A7.8 refresher cycle, A7.9 12-hour welfare check, A2.10 skills inventory. Orange bars are Mandatory items and blue bars Good Practice. A dotted line marks the A7 index of 2.12 and a dashed line the compliant score of 3.",
+   "src": "/library/moo-consolidated/fig-96.webp"
+  },
+  "ch9-stock": {
+   "kind": "F",
+   "no": "9.2",
+   "part": "9",
+   "title": "Capacity as a Stock With Inflows and Outflows",
+   "alt": "Diagram with a central box of trained and practised people in offices, the EOC, BDRRMCs, schools and among volunteers. An arrow from the left shows the inflow of needs-based courses (SOPs 9-01 and 9-02) and volunteer accreditation (SOP 9-07). An arrow to the right shows the outflow through staff turnover, barangay elections and skills fading without practice. An arrow from below shows the refresher cycle and exercises slowing the decay (SOPs 9-02 and 9-03). A dashed arrow shows the skills inventory measuring the stock each year (SOP 9-01).",
+   "src": "/library/moo-consolidated/fig-97.webp"
+  },
+  "ch9-channels": {
+   "kind": "T",
+   "no": "9.3",
+   "part": "9",
+   "title": "Public Awareness Channels and Reach Measures",
+   "widths": "34,34,32",
+   "land": false
+  },
+  "ch9-split": {
+   "kind": "T",
+   "no": "9.4",
+   "part": "9",
+   "title": "Split of Training Work Between the Two Units",
+   "widths": "40,60",
+   "land": false
+  },
+  "ch9-refresher": {
+   "kind": "T",
+   "no": "9.5",
+   "part": "9",
+   "title": "Proposed Refresher Intervals",
+   "widths": "38,38,24",
+   "land": false
+  },
+  "ch9-exercises": {
+   "kind": "F",
+   "no": "9.3",
+   "part": "9",
+   "title": "Progressive Exercise Programme",
+   "alt": "Four steps rising from left to right. Orientation and drill: one task, one team, NSED quarterly, siren and evacuation drill. Tabletop exercise: discussion of a scenario, plans and decisions. Functional exercise: the EOC is activated against a simulated event with no field deployment. Full-scale exercise: EOC and field teams together with partners. Text above states that complexity, cost and realism increase from left to right, that each exercise is evaluated under SOP 7-04 and that findings enter the CAPA register.",
+   "src": "/library/moo-consolidated/fig-98.webp"
+  },
+  "ch9-exercise-min": {
+   "kind": "T",
+   "no": "9.6",
+   "part": "9",
+   "title": "Minimum Annual Exercise Programme",
+   "widths": "32,24,44",
+   "land": false
+  },
+  "ch9-tiers": {
+   "kind": "F",
+   "no": "9.4",
+   "part": "9",
+   "title": "Tiered Support for Barangay DRRM Committees",
+   "alt": "Flow diagram. BDRRMC functionality is assessed across all 85 barangays using Listo si KAP and CAP-F06. Barangays then fall into three tiers. Higher functioning: peer mentors for neighbouring barangays with light-touch support. Moderately functioning: targeted training, plan and drill support and a follow-up visit. Low functioning: a priority package of BDRRMP review, training, drill and equipment check with quarterly visits. All tiers lead to re-assessment the next year, where welfare-check time and drill results show change. Low-functioning barangays and those with the highest exposure are served first.",
+   "src": "/library/moo-consolidated/fig-99.webp"
+  },
+  "ch9-raci": {
+   "kind": "T",
+   "no": "9.7",
+   "part": "9",
+   "title": "RACI for Awareness, Community Resilience and Capacity Development",
+   "widths": "16,18,7,8,10,8,6,7,7,6,7",
+   "land": true
+  },
+  "ch9-forms": {
+   "kind": "T",
+   "no": "9.8",
+   "part": "9",
+   "title": "Chapter 9 Forms and Registers",
+   "widths": "14,60,26",
+   "land": false
+  },
+  "ch9-measures": {
+   "kind": "T",
+   "no": "9.9",
+   "part": "9",
+   "title": "Performance Measures for Chapter 9",
+   "widths": "52,28,20",
+   "land": false
+  },
+  "ch9-priorities": {
+   "kind": "T",
+   "no": "9.10",
+   "part": "9",
+   "title": "Implementation Priorities for Chapter 9",
+   "widths": "8,37,23,16,16",
+   "land": false
+  },
+  "ch9-validation": {
+   "kind": "T",
+   "no": "9.11",
+   "part": "9",
+   "title": "Points for Validation in Chapter 9",
+   "widths": "10,62,28",
+   "land": false
+  },
+  "ch10-glance": {
+   "kind": "T",
+   "no": "10.1",
+   "part": "10",
+   "title": "Chapter 10 at a Glance",
+   "widths": "24,76",
+   "land": false
+  },
+  "ch10-scores": {
+   "kind": "F",
+   "no": "10.1",
+   "part": "10",
+   "title": "IAT v1.7 Scores for Sustainability and Recognition Indicators",
+   "alt": "Bar chart of ten indicators scored 0 to 4, with a dashed line marking Compliant at 3. Permanent Head (A2.2), EOC budget (B7.5) and recognition systems (A10.7) score 3. Legal basis (A1.1), plantilla (A2.3), PSCP (A3.4) and backup internet (B3.3) score 2. Cybersecurity (B3.5) and readiness self-check (B7.6) score 1. Alternate EOC (B2.7) scores 0. Red outlines mark A1.1, A2.3 and B2.7 as High gaps.",
+   "src": "/library/moo-consolidated/fig-100.webp"
+  },
+  "ch10-instruments": {
+   "kind": "T",
+   "no": "10.2",
+   "part": "10",
+   "title": "Instruments Governing Sustainability and Recognition",
+   "widths": "36,44,20",
+   "land": false
+  },
+  "ch10-foundations": {
+   "kind": "F",
+   "no": "10.2",
+   "part": "10",
+   "title": "Foundations of Sustainable DRRM in Ormoc",
+   "alt": "Diagram of a building. The base is the approved Manual, the IAT cycle and the CAPA register. Five pillars stand on it: legal and institutional; people; finance; digital and information; knowledge and partnerships. Above them lies a beam reading recognition as evidence, not the goal. The roof is deep resilience: safer people, lower losses and faster recovery.",
+   "src": "/library/moo-consolidated-v20/fig-101.webp"
+  },
+  "ch10-continuity": {
+   "kind": "T",
+   "no": "10.3",
+   "part": "10",
+   "title": "The Annual Continuity Check",
+   "widths": "25,43,32",
+   "land": false
+  },
+  "ch10-digital": {
+   "kind": "F",
+   "no": "10.3",
+   "part": "10",
+   "title": "Digital Continuity Cycle for MODE",
+   "alt": "Flow of six boxes. Daily: database backup. Weekly: database dump, copy of the evidence and Vault files, and check of the backup. Quarterly: restore into the training project and run the checklist. Quarterly: access review of accounts, roles and administrator multi-factor sign-in. Annually: continuity test with the internet down. Turnover: developer access removed and the City holds all keys. A caution states that hosting backups cover the database only.",
+   "src": "/library/moo-consolidated/fig-102.webp"
+  },
+  "ch10-controls": {
+   "kind": "T",
+   "no": "10.4",
+   "part": "10",
+   "title": "Digital Continuity and Security Controls",
+   "widths": "19,57,24",
+   "land": false
+  },
+  "ch10-gk-minimum": {
+   "kind": "T",
+   "no": "10.5",
+   "part": "10",
+   "title": "Gawad KALASAG CY 2026 Minimum Requirements and the City's Records",
+   "widths": "6,34,40,20",
+   "land": false
+  },
+  "ch10-gk-weights": {
+   "kind": "F",
+   "no": "10.4",
+   "part": "10",
+   "title": "Gawad KALASAG CY 2026 Criteria, Number of Indicators and Weights",
+   "alt": "Horizontal bar chart of six criteria with the number of indicators in brackets. Structure (9) 25 percent; Competency (12) 35 percent; Management System (13) 15 percent; Enabling Policies (1) 5 percent; Knowledge Management and Advocacy (2) 10 percent; Partnership and Participation (2) 10 percent. Text gives the tiers: Gold 2.50 and above, Silver 2.00 to 2.49, Bronze 1.50 to 1.99.",
+   "src": "/library/moo-consolidated/fig-103.webp"
+  },
+  "ch10-horizons": {
+   "kind": "T",
+   "no": "10.6",
+   "part": "10",
+   "title": "Proposed Resilience Roadmap, 2026–2032",
+   "widths": "22,46,32",
+   "land": false
+  },
+  "ch10-raci": {
+   "kind": "T",
+   "no": "10.7",
+   "part": "10",
+   "title": "RACI for Sustainability, Recognition and Deep Resilience",
+   "widths": "18,18,15,20,18,11",
+   "land": false
+  },
+  "ch10-forms": {
+   "kind": "T",
+   "no": "10.8",
+   "part": "10",
+   "title": "Chapter 10 Forms and Registers",
+   "widths": "13,47,16,24",
+   "land": false
+  },
+  "ch10-measures": {
+   "kind": "T",
+   "no": "10.9",
+   "part": "10",
+   "title": "Performance Measures for Chapter 10",
+   "widths": "52,22,26",
+   "land": false
+  },
+  "ch10-priorities": {
+   "kind": "T",
+   "no": "10.10",
+   "part": "10",
+   "title": "Implementation Priorities for Chapter 10",
+   "widths": "8,39,21,15,17",
+   "land": false
+  },
+  "ch10-validation": {
+   "kind": "T",
+   "no": "10.11",
+   "part": "10",
+   "title": "Points for Validation in Chapter 10",
+   "widths": "10,63,27",
+   "land": false
+  },
+  "annA-register": {
+   "kind": "T",
+   "no": "A.1",
+   "part": "A",
+   "title": "Master Procedure Register",
+   "widths": "10,28,5,24,14,19",
+   "land": false
+  },
+  "annA-retired": {
+   "kind": "T",
+   "no": "A.2",
+   "part": "A",
+   "title": "Retired and Merged Procedure Codes",
+   "widths": "22,28,50",
+   "land": false
+  },
+  "annB-positions": {
+   "kind": "T",
+   "no": "B.1",
+   "part": "B",
+   "title": "EOC Position Register",
+   "widths": "5,14,27,18,8,18,10",
+   "land": false
+  },
+  "annB-brgy": {
+   "kind": "T",
+   "no": "B.2",
+   "part": "B",
+   "title": "Barangays Served by Each Liaison Desk",
+   "widths": "9,11,80",
+   "land": false
+  },
+  "annB-sources": {
+   "kind": "T",
+   "no": "B.3",
+   "part": "B",
+   "title": "Staffing Sources and Designation Controls",
+   "widths": "22,40,38",
+   "land": false
+  },
+  "annC-seats": {
+   "kind": "T",
+   "no": "C.1",
+   "part": "C",
+   "title": "EOC Seats Filled by Level",
+   "widths": "20,20,27,33",
+   "land": false
+  },
+  "annC-scenarios": {
+   "kind": "T",
+   "no": "C.2",
+   "part": "C",
+   "title": "Proposed Activation Sets by Scenario",
+   "widths": "21,27,24,28",
+   "land": false
+  },
+  "annC-regional": {
+   "kind": "T",
+   "no": "C.3",
+   "part": "C",
+   "title": "Regional Conditions and Triggers for Raising the Alert Status",
+   "widths": "19,24,27,30",
+   "land": false
+  },
+  "annC-entry": {
+   "kind": "T",
+   "no": "C.4",
+   "part": "C",
+   "title": "Matrix Register Entry",
+   "widths": "28,72",
+   "land": false
+  },
+  "annD-clusters": {
+   "kind": "T",
+   "no": "D.1",
+   "part": "D",
+   "title": "The Eleven City Response Clusters",
+   "widths": "4,16,17,10,29,24",
+   "land": false
+  },
+  "annE-index": {
+   "kind": "T",
+   "no": "E.1",
+   "part": "E",
+   "title": "Index of Job Action Sheets",
+   "widths": "36,34,30",
+   "land": false
+  },
+  "annE-common": {
+   "kind": "T",
+   "no": "E.2",
+   "part": "E",
+   "title": "Actions Common to Every Position",
+   "widths": "22,78",
+   "land": false
+  },
+  "annE-mgr": {
+   "kind": "T",
+   "no": "E.3",
+   "part": "E",
+   "title": "Job Action Sheet: EOC Manager",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-pio": {
+   "kind": "T",
+   "no": "E.4",
+   "part": "E",
+   "title": "Job Action Sheet: Public Information Officer",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-liaison": {
+   "kind": "T",
+   "no": "E.5",
+   "part": "E",
+   "title": "Job Action Sheet: Liaison Officer",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-safety": {
+   "kind": "T",
+   "no": "E.6",
+   "part": "E",
+   "title": "Job Action Sheet: Safety Officer",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-ops": {
+   "kind": "T",
+   "no": "E.7",
+   "part": "E",
+   "title": "Job Action Sheet: Operations Section Chief",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-plan": {
+   "kind": "T",
+   "no": "E.8",
+   "part": "E",
+   "title": "Job Action Sheet: Planning Section Chief",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-sit": {
+   "kind": "T",
+   "no": "E.9",
+   "part": "E",
+   "title": "Job Action Sheet: Situation Unit",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-pdra": {
+   "kind": "T",
+   "no": "E.10",
+   "part": "E",
+   "title": "Job Action Sheet: PDRA and Anticipatory Action Desk",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-gis": {
+   "kind": "T",
+   "no": "E.11",
+   "part": "E",
+   "title": "Job Action Sheet: GIS and Information Management",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-doc": {
+   "kind": "T",
+   "no": "E.12",
+   "part": "E",
+   "title": "Job Action Sheet: Documentation Unit",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-log": {
+   "kind": "T",
+   "no": "E.13",
+   "part": "E",
+   "title": "Job Action Sheet: Logistics Section Chief",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-logseats": {
+   "kind": "T",
+   "no": "E.14",
+   "part": "E",
+   "title": "Logistics Support Seats",
+   "widths": "26,44,30",
+   "land": false
+  },
+  "annE-fin": {
+   "kind": "T",
+   "no": "E.15",
+   "part": "E",
+   "title": "Job Action Sheet: Finance and Administration Section Chief",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-finseats": {
+   "kind": "T",
+   "no": "E.16",
+   "part": "E",
+   "title": "Finance and Administration Support Seats",
+   "widths": "26,44,30",
+   "land": false
+  },
+  "annE-cluster": {
+   "kind": "T",
+   "no": "E.17",
+   "part": "E",
+   "title": "Job Action Sheet: Cluster Desk Officer",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-brgy": {
+   "kind": "T",
+   "no": "E.18",
+   "part": "E",
+   "title": "Job Action Sheet: Barangay Liaison Desk",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-opcen": {
+   "kind": "T",
+   "no": "E.19",
+   "part": "E",
+   "title": "Job Action Sheet: OpCen Duty Officer (White)",
+   "widths": "20,80",
+   "land": false
+  },
+  "annE-valid": {
+   "kind": "T",
+   "no": "E.20",
+   "part": "E",
+   "title": "Points for Validation on the Job Action Sheets",
+   "widths": "10,60,30",
+   "land": false
+  },
+  "annF-register": {
+   "kind": "T",
+   "no": "F.1",
+   "part": "F",
+   "title": "Register of Forms and Records",
+   "widths": "14,42,18,26",
+   "land": false
+  },
+  "annF-ewrf01": {
+   "kind": "T",
+   "no": "F.2",
+   "part": "F",
+   "title": "Warning Receipt and Verification Log",
+   "widths": "38,62",
+   "land": false
+  },
+  "annF-govf17": {
+   "kind": "T",
+   "no": "F.3",
+   "part": "F",
+   "title": "Alert Relay and Acknowledgement Log",
+   "widths": "11,13,20,12,12,12,10,10",
+   "land": true
+  },
+  "annF-govf18": {
+   "kind": "T",
+   "no": "F.4",
+   "part": "F",
+   "title": "Field Report",
+   "widths": "38,62",
+   "land": false
+  },
+  "annF-govf19": {
+   "kind": "T",
+   "no": "F.5",
+   "part": "F",
+   "title": "Authority and Decision Record",
+   "widths": "38,62",
+   "land": false
+  },
+  "annF-eocf01": {
+   "kind": "T",
+   "no": "F.6",
+   "part": "F",
+   "title": "EOC Activation, Level Change and Deactivation Record",
+   "widths": "38,62",
+   "land": false
+  },
+  "annF-roster": {
+   "kind": "T",
+   "no": "F.7",
+   "part": "F",
+   "title": "EOC Roster and Check-In",
+   "widths": "17,17,15,13,10,10,9,9",
+   "land": true
+  },
+  "annF-orgf07": {
+   "kind": "T",
+   "no": "F.8",
+   "part": "F",
+   "title": "Duty Handover",
+   "widths": "38,62",
+   "land": false
+  },
+  "annF-logbook": {
+   "kind": "T",
+   "no": "F.9",
+   "part": "F",
+   "title": "EOC Logbook",
+   "widths": "10,13,13,38,14,12",
+   "land": false
+  },
+  "annF-sitrep": {
+   "kind": "T",
+   "no": "F.10",
+   "part": "F",
+   "title": "Situation Report Outline",
+   "widths": "28,52,20",
+   "land": false
+  },
+  "annF-eocf05": {
+   "kind": "T",
+   "no": "F.11",
+   "part": "F",
+   "title": "Situation Report Quality and Submission Register (EOC-F05)",
+   "widths": "10,14,14,14,16,16,16",
+   "land": true
+  },
+  "annF-eocf06": {
+   "kind": "T",
+   "no": "F.12",
+   "part": "F",
+   "title": "Resource Request Referral and Status Sheet",
+   "widths": "38,62",
+   "land": false
+  },
+  "annF-evac": {
+   "kind": "T",
+   "no": "F.13",
+   "part": "F",
+   "title": "Evacuation Coordination and Monitoring Sheet (ER-F01)",
+   "widths": "42,58",
+   "land": false
+  },
+  "annF-centres": {
+   "kind": "T",
+   "no": "F.14",
+   "part": "F",
+   "title": "Shelter and CCCM Service Coordination Summary (ER-F03)",
+   "widths": "16,11,9,9,9,18,18,10",
+   "land": true
+  },
+  "annF-pdra": {
+   "kind": "T",
+   "no": "F.15",
+   "part": "F",
+   "title": "PDRA Summary: Control Fields and Decision",
+   "widths": "42,58",
+   "land": false
+  },
+  "annF-pdraimpact": {
+   "kind": "T",
+   "no": "F.16",
+   "part": "F",
+   "title": "PDRA Summary: Potential Impacts by Sector",
+   "widths": "24,25,27,24",
+   "land": false
+  },
+  "annF-pdraact": {
+   "kind": "T",
+   "no": "F.17",
+   "part": "F",
+   "title": "PDRA Summary: Actions and Resources",
+   "widths": "22,16,16,14,16,16",
+   "land": false
+  },
+  "annF-orgf08": {
+   "kind": "T",
+   "no": "F.18",
+   "part": "F",
+   "title": "EOC Personnel Designation Register",
+   "widths": "19,15,14,14,14,12,12",
+   "land": true
+  },
+  "annF-cluster": {
+   "kind": "T",
+   "no": "F.19",
+   "part": "F",
+   "title": "Cluster Profile",
+   "widths": "38,62",
+   "land": false
+  },
+  "annF-brgy": {
+   "kind": "T",
+   "no": "F.20",
+   "part": "F",
+   "title": "Barangay Report",
+   "widths": "38,62",
+   "land": false
+  },
+  "annF-erf05": {
+   "kind": "T",
+   "no": "F.21",
+   "part": "F",
+   "title": "Demobilisation and Transition Handover Register",
+   "widths": "8,16,24,16,12,12,12",
+   "land": true
+  },
+  "annF-ewrf03": {
+   "kind": "T",
+   "no": "F.22",
+   "part": "F",
+   "title": "Warning Message Approval and Dissemination Log",
+   "widths": "38,62",
+   "land": false
+  },
+  "annF-eocf03": {
+   "kind": "T",
+   "no": "F.23",
+   "part": "F",
+   "title": "Initial Incident Coordination and ICS Interface Record",
+   "widths": "38,62",
+   "land": false
+  },
+  "annF-erf02": {
+   "kind": "T",
+   "no": "F.24",
+   "part": "F",
+   "title": "Response Deployment and Safety Coordination Record",
+   "widths": "38,62",
+   "land": false
+  },
+  "anx5-matrix-fields": {
+   "kind": "T",
+   "no": "F.25",
+   "part": "F",
+   "title": "Minimum Fields of the Recovery Monitoring Matrix",
+   "widths": "18,57,25",
+   "land": false
+  },
+  "anx5-forms": {
+   "kind": "T",
+   "no": "F.26",
+   "part": "F",
+   "title": "Recovery Forms and Key Fields",
+   "widths": "14,28,36,22",
+   "land": false
+  },
+  "anx6-tranche": {
+   "kind": "T",
+   "no": "F.27",
+   "part": "F",
+   "title": "Tranche Worksheet for Hydrometeorological and Geological Hazards",
+   "widths": "7,41,26,26",
+   "land": false
+  },
+  "anx6-stock": {
+   "kind": "T",
+   "no": "F.28",
+   "part": "F",
+   "title": "Prepositioned Stock Planning Worksheet",
+   "widths": "7,40,35,18",
+   "land": false
+  },
+  "anx6-forms": {
+   "kind": "T",
+   "no": "F.29",
+   "part": "F",
+   "title": "Chapter 6 Forms",
+   "widths": "12,48,20,20",
+   "land": false
+  },
+  "anx7-forms": {
+   "kind": "T",
+   "no": "F.30",
+   "part": "F",
+   "title": "Chapter 7 Forms and Registers",
+   "widths": "12,60,28",
+   "land": false
+  },
+  "anx7-matrix": {
+   "kind": "T",
+   "no": "F.31",
+   "part": "F",
+   "title": "M&E Matrix Columns (ME-F01)",
+   "widths": "30,70",
+   "land": false
+  },
+  "anx7-aar": {
+   "kind": "T",
+   "no": "F.32",
+   "part": "F",
+   "title": "Contents of an After-Action Review Report (ME-F03)",
+   "widths": "8,30,62",
+   "land": false
+  },
+  "anx7-report45": {
+   "kind": "T",
+   "no": "F.33",
+   "part": "F",
+   "title": "Contents of the 45-Day Report",
+   "widths": "7,25,46,22",
+   "land": false
+  },
+  "anx7-lossdb": {
+   "kind": "T",
+   "no": "F.34",
+   "part": "F",
+   "title": "Minimum Fields of the Event and Loss Record (ME-F07)",
+   "widths": "24,62,14",
+   "land": false
+  },
+  "anx9-competency-matrix": {
+   "kind": "T",
+   "no": "F.35",
+   "part": "F",
+   "title": "Minimum DRRM Competencies by Target Group",
+   "widths": "27,50,23",
+   "land": false
+  },
+  "anx9-exercise-plan": {
+   "kind": "T",
+   "no": "F.36",
+   "part": "F",
+   "title": "Contents of an Exercise Plan (CAP-F04)",
+   "widths": "8,28,64",
+   "land": false
+  },
+  "annG-open": {
+   "kind": "T",
+   "no": "G.1",
+   "part": "G",
+   "title": "EOC Opening and Operational Readiness Checklist (EOC-F02)",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-shift": {
+   "kind": "T",
+   "no": "G.2",
+   "part": "G",
+   "title": "Shift Change Checklist",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-white": {
+   "kind": "T",
+   "no": "G.3",
+   "part": "G",
+   "title": "Daily OpCen Check at White",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-facility": {
+   "kind": "T",
+   "no": "G.4",
+   "part": "G",
+   "title": "Facility and Equipment Readiness Checklist",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-comms": {
+   "kind": "T",
+   "no": "G.5",
+   "part": "G",
+   "title": "Communications Check",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-ecopen": {
+   "kind": "T",
+   "no": "G.6",
+   "part": "G",
+   "title": "Evacuation Centre Opening Checklist",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-family": {
+   "kind": "T",
+   "no": "G.7",
+   "part": "G",
+   "title": "Family-Unity Check",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-ecclose": {
+   "kind": "T",
+   "no": "G.8",
+   "part": "G",
+   "title": "Evacuation Centre Closing and Return Checklist",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-close": {
+   "kind": "T",
+   "no": "G.9",
+   "part": "G",
+   "title": "EOC Closing and Handover Checklist",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-exercise": {
+   "kind": "T",
+   "no": "G.10",
+   "part": "G",
+   "title": "Exercise Checklist",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-soc": {
+   "kind": "T",
+   "no": "G.11",
+   "part": "G",
+   "title": "State of Calamity Package (SOP GOV-04)",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-socl": {
+   "kind": "T",
+   "no": "G.12",
+   "part": "G",
+   "title": "State of Calamity Lifting Package",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-soid": {
+   "kind": "T",
+   "no": "G.13",
+   "part": "G",
+   "title": "State of Imminent Disaster Package (SOP GOV-05)",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-soidl": {
+   "kind": "T",
+   "no": "G.14",
+   "part": "G",
+   "title": "State of Imminent Disaster Lifting and Report",
+   "widths": "7,53,24,16",
+   "land": false
+  },
+  "annG-decide": {
+   "kind": "T",
+   "no": "G.15",
+   "part": "G",
+   "title": "Legal Decision Authority and Operational Accountability",
+   "widths": "21,31,22,26",
+   "land": false
+  },
+  "annG-gk": {
+   "kind": "T",
+   "no": "G.16",
+   "part": "G",
+   "title": "Operating Records Used as Gawad KALASAG Evidence",
+   "widths": "22,34,26,18",
+   "land": false
+  },
+  "anx5-framework-outline": {
+   "kind": "T",
+   "no": "G.17",
+   "part": "G",
+   "title": "Contents of the Pre-Disaster Recovery Framework",
+   "widths": "8,34,58",
+   "land": false
+  },
+  "anx5-baseline-data": {
+   "kind": "T",
+   "no": "G.18",
+   "part": "G",
+   "title": "Minimum Recovery Baseline Data, Disaggregation and Source",
+   "widths": "22,50,28",
+   "land": false
+  },
+  "anx5-planned-ppas": {
+   "kind": "T",
+   "no": "G.19",
+   "part": "G",
+   "title": "Recovery PPAs in the DRRM 10-Year Plan",
+   "widths": "24,38,18,20",
+   "land": false
+  },
+  "anx6-preaudit": {
+   "kind": "T",
+   "no": "G.20",
+   "part": "G",
+   "title": "Pre-Audit Checklist for DRRM Transactions",
+   "widths": "6,50,29,15",
+   "land": false
+  },
+  "anx9-evacuation-audit": {
+   "kind": "T",
+   "no": "G.21",
+   "part": "G",
+   "title": "Evacuation Centre Audit Items (CAP-F09)",
+   "widths": "7,49,28,16",
+   "land": false
+  },
+  "anx10-transition": {
+   "kind": "T",
+   "no": "G.22",
+   "part": "G",
+   "title": "Contents of the Transition Pack (SOP 10-02)",
+   "widths": "8,27,65",
+   "land": false
+  },
+  "anx10-handover": {
+   "kind": "T",
+   "no": "G.23",
+   "part": "G",
+   "title": "Items the City Must Hold at Handover (SOP 10-07)",
+   "widths": "8,52,28,12",
+   "land": false
+  },
+  "annH-channels": {
+   "kind": "T",
+   "no": "H.1",
+   "part": "H",
+   "title": "Channel Types and Proposed Order of Use",
+   "widths": "20,32,30,18",
+   "land": false
+  },
+  "annH-format": {
+   "kind": "T",
+   "no": "H.2",
+   "part": "H",
+   "title": "Minimum Content of an Operational Message",
+   "widths": "25,45,30",
+   "land": false
+  },
+  "annH-deadlines": {
+   "kind": "T",
+   "no": "H.3",
+   "part": "H",
+   "title": "Reporting Deadlines by Alert Level",
+   "widths": "16,34,18,18,14",
+   "land": false
+  },
+  "annH-other": {
+   "kind": "T",
+   "no": "H.4",
+   "part": "H",
+   "title": "Reports That Follow an Event",
+   "widths": "32,24,44",
+   "land": false
+  },
+  "annH-notify": {
+   "kind": "T",
+   "no": "H.5",
+   "part": "H",
+   "title": "Notification Order When the Level Is Raised",
+   "widths": "8,46,46",
+   "land": false
+  },
+  "annH-clear": {
+   "kind": "T",
+   "no": "H.6",
+   "part": "H",
+   "title": "Clearance of Public Information",
+   "widths": "30,30,40",
+   "land": false
+  },
+  "annH-valid": {
+   "kind": "T",
+   "no": "H.7",
+   "part": "H",
+   "title": "Points for Validation on Communications and Reporting",
+   "widths": "10,58,32",
+   "land": false
+  },
+  "annI-index": {
+   "kind": "T",
+   "no": "I.1",
+   "part": "I",
+   "title": "Index of Templates",
+   "widths": "9,33,24,34",
+   "land": false
+  },
+  "annI-lift": {
+   "kind": "T",
+   "no": "I.2",
+   "part": "I",
+   "title": "Record of Automatic Lifting",
+   "widths": "42,58",
+   "land": false
+  },
+  "annI-report": {
+   "kind": "T",
+   "no": "I.3",
+   "part": "I",
+   "title": "Contents of the 45-Day Report",
+   "widths": "7,25,48,20",
+   "land": false
+  },
+  "annI-valid": {
+   "kind": "T",
+   "no": "I.4",
+   "part": "I",
+   "title": "Points for Validation on the Templates",
+   "widths": "10,60,30",
+   "land": false
+  },
+  "anx8-mutual-aid-outline": {
+   "kind": "T",
+   "no": "I.5",
+   "part": "I",
+   "title": "Outline of a Technical Mutual Aid Agreement",
+   "widths": "8,30,62",
+   "land": false
+  },
+  "anx8-interface-outline": {
+   "kind": "T",
+   "no": "I.6",
+   "part": "I",
+   "title": "Outline of an Interface Agreement Between the CDRRMO and a Lead Office",
+   "widths": "8,25,67",
+   "land": false
+  },
+  "anx8-forum-agenda": {
+   "kind": "T",
+   "no": "I.7",
+   "part": "I",
+   "title": "Annual Partner Forum Agenda",
+   "widths": "8,32,60",
+   "land": false
+  },
+  "annJ-a": {
+   "kind": "T",
+   "no": "J.1",
+   "part": "J",
+   "title": "Part A Indicators, Scores and Where the Manual Answers Them",
+   "widths": "7,41,6,5,6,9,9,17",
+   "land": false
+  },
+  "annJ-b": {
+   "kind": "T",
+   "no": "J.2",
+   "part": "J",
+   "title": "Part B Indicators, Scores and Where the Manual Answers Them",
+   "widths": "7,41,6,5,6,9,9,17",
+   "land": false
+  },
+  "annJ-c": {
+   "kind": "T",
+   "no": "J.3",
+   "part": "J",
+   "title": "Part C Indicators, Lead Offices and Where the Manual Answers Them",
+   "widths": "7,36,17,5,6,9,7,13",
+   "land": false
+  },
+  "anx10-gk-crosswalk": {
+   "kind": "T",
+   "no": "J.4",
+   "part": "J",
+   "title": "Gawad KALASAG CY 2026 Criteria Mapped to IAT Domains",
+   "widths": "28,12,10,50",
+   "land": false
+  },
+  "annK-count": {
+   "kind": "T",
+   "no": "K.1",
+   "part": "K",
+   "title": "Local DRRM Issuances Obtained, by Type",
+   "widths": "30,12,33,25",
+   "land": false
+  },
+  "annK-register": {
+   "kind": "T",
+   "no": "K.2",
+   "part": "K",
+   "title": "Register of Local DRRM Issuances, 1993–2025",
+   "widths": "6,24,11,44,15",
+   "land": false
+  },
+  "annK-gaps": {
+   "kind": "T",
+   "no": "K.3",
+   "part": "K",
+   "title": "Issuance Years With Records Not Obtained",
+   "widths": "34,66",
+   "land": false
+  },
+  "annK-errors": {
+   "kind": "T",
+   "no": "K.4",
+   "part": "K",
+   "title": "Filing Errors and Points to Reconcile",
+   "widths": "34,66",
+   "land": false
+  },
+  "annL-instruments": {
+   "kind": "T",
+   "no": "L.1",
+   "part": "L",
+   "title": "Instruments Needed Before Adoption",
+   "widths": "5,33,22,40",
+   "land": false
+  },
+  "annL-decisions": {
+   "kind": "T",
+   "no": "L.2",
+   "part": "L",
+   "title": "Outstanding Decisions",
+   "widths": "8,42,17,22,11",
+   "land": false
+  },
+  "annL-items": {
+   "kind": "T",
+   "no": "L.3",
+   "part": "L",
+   "title": "Validation Items Carried From the Review Tracker",
+   "widths": "9,7,48,22,14",
+   "land": false
+  },
+  "annL-new": {
+   "kind": "T",
+   "no": "L.4",
+   "part": "L",
+   "title": "New Points for Validation",
+   "widths": "10,6,60,24",
+   "land": false
+  },
+  "annM-1": {
+   "kind": "T",
+   "no": "M.1",
+   "part": "M",
+   "title": "National Laws and Rules",
+   "widths": "82,18",
+   "land": false
+  },
+  "annM-2": {
+   "kind": "T",
+   "no": "M.2",
+   "part": "M",
+   "title": "National and Regional Issuances and Guidance",
+   "widths": "82,18",
+   "land": false
+  },
+  "annM-3": {
+   "kind": "T",
+   "no": "M.3",
+   "part": "M",
+   "title": "Local Instruments and Plans",
+   "widths": "82,18",
+   "land": false
+  },
+  "annM-4": {
+   "kind": "T",
+   "no": "M.4",
+   "part": "M",
+   "title": "International Frameworks",
+   "widths": "82,18",
+   "land": false
+  },
+  "annM-5": {
+   "kind": "T",
+   "no": "M.5",
+   "part": "M",
+   "title": "Project and Assessment Records",
+   "widths": "82,18",
+   "land": false
+  },
+  "annM-6": {
+   "kind": "T",
+   "no": "M.6",
+   "part": "M",
+   "title": "Technical and Academic Works",
+   "widths": "82,18",
+   "land": false
+  },
+  "annN-summary": {
+   "kind": "T",
+   "no": "N.1",
+   "part": "N",
+   "title": "What Happened to the Sections of Draft 1.0",
+   "widths": "16,9,27,48",
+   "land": false
+  },
+  "annO-used": {
+   "kind": "T",
+   "no": "O.1",
+   "part": "O",
+   "title": "Figures Used in This Edition",
+   "widths": "12,34,24,9,21",
+   "land": false
+  }
+ },
+ "sops": [
+  "GOV-01",
+  "GOV-02",
+  "GOV-03",
+  "GOV-04",
+  "GOV-05",
+  "GOV-06",
+  "GOV-07",
+  "GOV-08",
+  "GOV-11",
+  "GOV-12",
+  "GOV-13",
+  "GOV-14",
+  "GOV-15",
+  "HR-01",
+  "HR-02",
+  "HR-03",
+  "HR-04",
+  "HR-05",
+  "HR-06",
+  "HR-07",
+  "HR-08",
+  "3-01",
+  "3-02",
+  "3-03",
+  "3-04",
+  "3-05",
+  "3-06",
+  "3-07",
+  "3-08",
+  "3-09",
+  "4-01",
+  "4-02",
+  "4-03",
+  "4-04",
+  "4-05",
+  "4-06",
+  "4-07",
+  "4-08",
+  "4-09",
+  "4-10",
+  "5-01",
+  "5-02",
+  "5-03",
+  "5-04",
+  "5-05",
+  "5-06",
+  "5-07",
+  "5-08",
+  "6-01",
+  "6-02",
+  "6-03",
+  "6-04",
+  "6-05",
+  "6-06",
+  "6-07",
+  "6-08",
+  "6-09",
+  "6-10",
+  "6-11",
+  "6-12",
+  "7-01",
+  "7-02",
+  "7-03",
+  "7-04",
+  "7-05",
+  "7-06",
+  "7-07",
+  "7-08",
+  "7-09",
+  "8-01",
+  "8-02",
+  "8-03",
+  "8-04",
+  "8-05",
+  "8-06",
+  "8-07",
+  "8-08",
+  "9-01",
+  "9-02",
+  "9-03",
+  "9-04",
+  "9-05",
+  "9-06",
+  "9-07",
+  "9-08",
+  "9-09",
+  "10-01",
+  "10-02",
+  "10-03",
+  "10-04",
+  "10-05",
+  "10-06",
+  "10-07"
+ ]
+}
