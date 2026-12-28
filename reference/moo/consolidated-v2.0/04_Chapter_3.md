@@ -218,7 +218,7 @@ Table 3.7 gives the main figures and their limits. Reconcile any figure with its
 | Finding | Source | Limit on Use |
 |---|---|---|
 | Modelled potential damage: flood ₱222.4 billion; rain-induced landslide ₱205.5 billion; liquefaction ₱189.3 billion. Built-up areas hold most of the value exposed. | DRRM 10-Year Plan 2023–2032 (GeoRiskPH) | Value of exposed assets under model assumptions. Not an observed or annual expected loss. |
-| 105 barangays exposed to flood; 90 with high or very high exposure; 46 with critical flood risk (at least 50% of the population in exposed areas), with a total population of 59,545. In 19 of the 46, potential damage exceeds ₱1 billion. | DRRM 10-Year Plan 2023–2032 | Uses the pre-merger barangay count. Restate through the crosswalk. |
+| Barangays exposed to flood, on the pre-merger count: 105; 90 with high or very high exposure; 46 with critical flood risk (at least 50% of the population in exposed areas), with a total population of 59,545. In 19 of the 46, potential damage exceeds ₱1 billion. | DRRM 10-Year Plan 2023–2032 | Uses the pre-merger barangay count. Restate through the crosswalk. |
 | Recognised hazards: flood and flash flood, rain-induced landslide, typhoon and storm surge, ground rupture, ground shaking, liquefaction and tsunami | CLUP 2017–2027, Volume 1 | Hazard maps come from the READY Project (2010). |
 | A Risk Overlay Zone is listed with no area delineated | CLUP 2017–2027, Volume 1, Table 2-5 | Priority input to zoning (Section 3.9.3) |
 

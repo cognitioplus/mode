@@ -4191,7 +4191,7 @@
   "outputs": "REC-F02 entries at deactivation; owner and due date for each item within the first week after deactivation; activation notice; closure plan before each evacuation centre closes; transition status report to every CDRRMC meeting.",
   "monitoring": "Measure: share of ER-F05 items with a named owner within the period set by the CDRRMC, and items closed with evidence. The CDRRMO Head reviews at every CDRRMC meeting until all items are closed.",
   "indicators": "A9.4 (score 2, Low); A10.6 (score 2, Medium)",
-  "mode": "PR-RECOVERY-TRANSITION",
+  "mode": "None yet (proposed: PR-RECOVERY-TRANSITION)",
   "forms": "ER-F05 (Chapter 4); REC-F02",
   "standing": "",
   "steps": [
@@ -4279,7 +4279,7 @@
   "outputs": "Planning schedule; PPA list (REC-F04) and screens (REC-F07); investment requirement by source and sector; consultation record before endorsement; resolution, ordinance and transmittal; updated programme at least once a year.",
   "monitoring": "Measure: programme approved, PPAs traced to PDNA needs, and screens complete for all physical PPAs. The CPDO and CDRRMC review at least once a year.",
   "indicators": "A9.2 (score 2, Medium, Mandatory)",
-  "mode": "WF-REC-PROGRAM",
+  "mode": "None yet (proposed: WF-REC-PROGRAM)",
   "forms": "REC-F04; Annex G (framework outline); {{T:ch5-programme-contents}}",
   "standing": "",
   "steps": [
@@ -4378,7 +4378,7 @@
   "outputs": "REC-F07 with siting, design, inclusion and environment findings; decision (pass, pass with conditions, or redesign) before funding; verification entry in REC-F06 at completion.",
   "monitoring": "Measure: screens complete for all physical PPAs and conditions verified at completion. The CPDO and CDRRMC review with the programme.",
   "indicators": "A9.2 (score 2, Medium); C1.4 (score 2, Medium); C2.1 (score 1, High); C2.2 (score 2, Medium)",
-  "mode": "PR-BBB-SCREEN",
+  "mode": "None yet (proposed: PR-BBB-SCREEN)",
   "forms": "REC-F07",
   "standing": "",
   "steps": [
@@ -4466,7 +4466,7 @@
   "outputs": "REC-F05 (restricted), sent on the same day where possible; status update to the person on each change; aggregate referral report from the CSWDO to the monitoring unit every month during the programme.",
   "monitoring": "Measure: referrals by type and status, with no names, and reasons recorded for refusals. The CSWDO reviews monthly during the programme.",
   "indicators": "A9.4 (score 2, Low)",
-  "mode": "PR-RECOVERY-REFERRAL",
+  "mode": "None yet (proposed: PR-RECOVERY-REFERRAL)",
   "forms": "REC-F05 (restricted)",
   "standing": "",
   "steps": [
@@ -4554,7 +4554,7 @@
   "outputs": "REC-F06 baseline within a month of approval; office progress reports monthly in the first year, then quarterly [P]; issue log; field validation notes; status report and public snapshot at each CDRRMC meeting and at least once a year; REC-F09 at programme end.",
   "monitoring": "Measure: physical and financial progress against targets, problems resolved and PPAs closed with evidence. The monitoring unit reviews monthly and the CDRRMC at each meeting.",
   "indicators": "A9.3 (score 1, Low); A10.6 (score 2, Medium)",
-  "mode": "WF-REC-MONITOR",
+  "mode": "None yet (proposed: WF-REC-MONITOR)",
   "forms": "REC-F06; REC-F09; Annex F (REC-F06 fields)",
   "standing": "",
   "steps": [
@@ -4653,7 +4653,7 @@
   "outputs": "Adopted communication strategy at programme start; public updates on the agreed schedule; REC-F08 entries and replies within the period set by the CDRRMC; feedback summary to the CDRRMC and monitoring unit with each status report.",
   "monitoring": "Measure: grievances answered within the period set by the CDRRMC, and published figures that match REC-F06. The communication focal person reviews with each status report.",
   "indicators": "A9.4 (score 2, Low); A9.2 (score 2, Medium)",
-  "mode": "PR-REC-FEEDBACK",
+  "mode": "None yet (proposed: PR-REC-FEEDBACK)",
   "forms": "REC-F08",
   "standing": "",
   "steps": [
@@ -4961,7 +4961,7 @@
   "outputs": "STF entry at closing; FIN-F04 and flag list each January; Trust Fund plan with the LDRRMFIP; CDRRMC and SP resolutions; quarterly entries in FIN-F03.",
   "monitoring": "Measure: balances near deadline flagged and zero reversions. Reviewed every January and each quarter by the City Accountant and the CDRRMO Head.",
   "indicators": "A4.3 (3, Low); A4.6 (0, High)",
-  "mode": "WF-SOP6-03, WF-SOP5-03",
+  "mode": "WF-SOP6-03",
   "forms": "FIN-F04",
   "standing": "",
   "steps": [
@@ -5258,7 +5258,7 @@
   "outputs": "Item list by March; specifications and procurement strategy by April; framework agreements before June; FIN-F08 and LOG-F03 entries on award; test record each season to the CDRRMO Head.",
   "monitoring": "Measure: supplier list refreshed and agreements tested before each typhoon season. Reviewed once a year and after any event that exposed a supply gap; CDRRMO Head and BAC Secretariat.",
   "indicators": "A4.5 (2, Medium); B6.6 (1, Medium); B6.3 (2, Medium)",
-  "mode": "WF-SOP6-06, WF-SOP5-06",
+  "mode": "WF-SOP6-06",
   "forms": "FIN-F08; LOG-F03 (commitment entry)",
   "standing": "",
   "steps": [
@@ -5445,7 +5445,7 @@
   "outputs": "FIN-F09; signed acceptance; official receipt or stock card entry; accounting entry within the month; distribution summaries; report to donors and in FIN-F03 each quarter and at event close.",
   "monitoring": "Measure: every donation recorded and disclosed. Reviewed each quarter and at event close by the Administration and Warning Unit.",
   "indicators": "B6.4 (2, Low)",
-  "mode": "WF-SOP6-08, WF-SOP5-08",
+  "mode": "WF-SOP6-08",
   "forms": "FIN-F09; LOG-F01",
   "standing": "",
   "steps": [
@@ -5533,7 +5533,7 @@
   "outputs": "Scenario sheet with the budget call; cost estimate within two weeks; FIN-F10 shortfall; insurance schedule before renewal; recommendations into the LDRRMFIP draft, noted by the CDRRMC.",
   "monitoring": "Measure: test completed each year with every cost and fund figure sourced. Reviewed once a year before the LDRRMFIP, and after a major event or CDRA update, by the CDRRMO Head and the CDRRMC.",
   "indicators": "A4.9 (1, Medium); A4.7 (3, Low); A9.5 (1, Medium)",
-  "mode": "WF-SOP6-09, WF-SOP5-09",
+  "mode": "WF-SOP6-09",
   "forms": "FIN-F10",
   "standing": "",
   "steps": [
@@ -5610,7 +5610,7 @@
   "outputs": "Signed Pre-Audit Checklist by November; count report per COA schedule; FIN-F11 on receipt of each observation; reply within the period COA sets; open findings to the CDRRMC each quarter.",
   "monitoring": "Measure: COA findings on DRRM funds, stocks and property closed on COA status. Reviewed quarterly by the City Accountant and the CDRRMO Head.",
   "indicators": "A4.8 (2, Medium)",
-  "mode": "WF-SOP6-10, WF-SOP5-10",
+  "mode": "WF-SOP6-10",
   "forms": "FIN-F11",
   "standing": "",
   "steps": [
@@ -5698,7 +5698,7 @@
   "outputs": "Stock plan by March; LOG-F02 inspections before the typhoon season and quarterly; LOG-F01 entries on receipt and issue; count reports monthly and annually; stock levels against targets in FIN-F03 to the CDRRMC.",
   "monitoring": "Measures: stocks at or above target; no expired stock. Reviewed monthly by the custodian and quarterly by the CSWDO Head and the CDRRMO Head.",
   "indicators": "A7.5 (3, Low); A4.9 (1, Medium)",
-  "mode": "WF-SOP6-11",
+  "mode": "None yet (proposed: WF-SOP6-11)",
   "forms": "LOG-F01; LOG-F02; Stock Planning Worksheet (Annex F)",
   "standing": "",
   "steps": [

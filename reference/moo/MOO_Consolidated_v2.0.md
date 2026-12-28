@@ -245,7 +245,7 @@ Three rules apply throughout:
 
 ## 0.2 Ormoc and Its Risk Context
 
-Ormoc is an independent component city in the Province of Leyte, Eastern Visayas (Region VIII). It has 85 barangays in the Philippine Standard Geographic Code (PSGC) of the Philippine Statistics Authority. Older plans and records count 110 barangays. Where an older source is used, state the count and convert it, so that trends and coverage are not compared on different units.
+Ormoc is an independent component city in the Province of Leyte, Eastern Visayas (Region VIII). It has 85 barangays in the Philippine Standard Geographic Code (PSGC) of the Philippine Statistics Authority. Older plans and records use the count from before the 2022 merger. Where an older source is used, state the count and convert it, so that trends and coverage are not compared on different units.
 
 Table 0.3 lists the hazards that this Manual covers and the events that shaped the City's experience.
 
@@ -816,7 +816,7 @@ A cluster is not automatically part of the EOC. When activated, a needed cluster
 
 ### 1.6.9 Barangays
 
-The barangay acts first. Each BDRRMC takes initial action, reports to the City, relays warnings, identifies households at risk and confirms conditions on the ground [M: RA 10121 Secs. 12 and 15; L: Ordinance No. 008, s. 2014]. The punong barangay leads. The City uses the count of 85 barangays. Older plans that cite 110 predate the merger of barangays and need a crosswalk before use (OD-08). Six barangay clusters (D1 to D6) are proposed as a coordination aid and do not add a level of government [P].
+The barangay acts first. Each BDRRMC takes initial action, reports to the City, relays warnings, identifies households at risk and confirms conditions on the ground [M: RA 10121 Secs. 12 and 15; L: Ordinance No. 008, s. 2014]. The punong barangay leads. The City uses the count of 85 barangays. Older plans that cite 110 predate the merger of barangays and need a crosswalk before use (OD-08). The City groups them in six clusters, D1 to D6, which follow the CSWD districts [E]. The clusters are a coordination aid and do not add a level of government.
 
 ### 1.6.10 Sector Offices and Partners
 
@@ -1788,15 +1788,17 @@ A parent office releases its designated staff on activation or sends a qualified
 
 ## 2.10 Cluster-Based Barangay Coordinators
 
-### 2.10.1 The Proposal
+### 2.10.1 The Clusters and the Proposal
 
-A CDRRMO paper proposes six coordinators for the 85 barangays, about 14 barangays each [P]. This Manual creates no coordinator post. The proposal responds to three findings:
+The City already groups its 85 barangays in six clusters, D1 to D6, based on the CSWD districts [E]. The clusters work like a service delivery network: each district is one catchment area for services. Annex B lists the barangays of each cluster.
+
+A CDRRMO paper proposes one coordinator for each cluster, about 14 barangays each [P]. This Manual creates no coordinator post. The proposal responds to three findings:
 
 - no working flow of reports from barangays to the EOC was shown (B5.2, score 1);
 - no drill has yet shown purok welfare checks within 12 hours (A7.9, score 1); and
 - BDRRMC functionality has not been validated in all barangays (A7.3).
 
-It builds on Operation L!sto, the harmonised SitRep (RDRRMC VIII Resolution No. 12-006, s. 2023) and RDANA. Table 2.15 shows the six clusters, which follow the CSWD districts. The hazard tags come from the paper, not from the updated CDRA.
+It builds on Operation L!sto, the harmonised SitRep (RDRRMC VIII Resolution No. 12-006, s. 2023) and RDANA. Table 2.15 shows the clusters. The hazard tags come from the paper, not from the updated CDRA.
 
 **Table 2.15**
 
@@ -1834,7 +1836,7 @@ The assessment supports the proposal in principle. All eight conditions in Table
 <!-- table ch2-conditions w=6,20,74 -->
 | No. | Area | Condition [P] |
 |---|---|---|
-| 1 | Cluster Balance | Clusters range from 6 to 18 barangays. Add a cluster map and balance by population, hazard and travel time, not by count. One option moves Lao and San Juan from D2 to D3, making one west-coast cluster of eight. |
+| 1 | Cluster Balance | Clusters range from 6 to 18 barangays. Add a cluster map and balance by population, hazard and travel time, not by count. One option in the paper moves Lao and San Juan from D2 to D3. This would depart from the CSWD districts, so the CSWDO shall agree first. |
 | 2 | Hazard Tagging | Tag every barangay from one register, the updated CDRA. Reconcile the tags with the 46 critical flood barangays of the DRRM 10-Year Plan and the 73 flood-prone barangays of the LCCAP. |
 | 3 | Reporting Line | During warning and response, coordinators report to the Situation Unit of the EOC Planning Section. This keeps one channel and the DILG VIII cut-offs. In normal operations they report to the Research and Planning Unit. |
 | 4 | Evacuation Decisions | Coordinators advise only. The decision stays with the authority named by law and City issuance. The City Mayor declares forced evacuation on CDRRMC recommendation (Ordinance No. 003, s. 2013); the role of the Punong Barangay is for validation (VR-017). |
@@ -2378,7 +2380,7 @@ Table 3.7 gives the main figures and their limits. Reconcile any figure with its
 | Finding | Source | Limit on Use |
 |---|---|---|
 | Modelled potential damage: flood ₱222.4 billion; rain-induced landslide ₱205.5 billion; liquefaction ₱189.3 billion. Built-up areas hold most of the value exposed. | DRRM 10-Year Plan 2023–2032 (GeoRiskPH) | Value of exposed assets under model assumptions. Not an observed or annual expected loss. |
-| 105 barangays exposed to flood; 90 with high or very high exposure; 46 with critical flood risk (at least 50% of the population in exposed areas), with a total population of 59,545. In 19 of the 46, potential damage exceeds ₱1 billion. | DRRM 10-Year Plan 2023–2032 | Uses the pre-merger barangay count. Restate through the crosswalk. |
+| Barangays exposed to flood, on the pre-merger count: 105; 90 with high or very high exposure; 46 with critical flood risk (at least 50% of the population in exposed areas), with a total population of 59,545. In 19 of the 46, potential damage exceeds ₱1 billion. | DRRM 10-Year Plan 2023–2032 | Uses the pre-merger barangay count. Restate through the crosswalk. |
 | Recognised hazards: flood and flash flood, rain-induced landslide, typhoon and storm surge, ground rupture, ground shaking, liquefaction and tsunami | CLUP 2017–2027, Volume 1 | Hazard maps come from the READY Project (2010). |
 | A Risk Overlay Zone is listed with no area delineated | CLUP 2017–2027, Volume 1, Table 2-5 | Priority input to zoning (Section 3.9.3) |
 
@@ -3074,7 +3076,7 @@ The structure has 36 positions: 25 seats and 11 cluster desks [P]. Table 4.8 is 
 
 ### 4.6.3 Barangay Liaison Desk
 
-The desk is the single channel between the EOC and the 85 barangays [P]. One coordinator serves each barangay cluster, and the clusters follow the six CSWD districts. Table 4.9 lists them.
+The desk is the single channel between the EOC and the 85 barangays [P]. One coordinator serves each barangay cluster [P]. The clusters are the six CSWD districts, which the City already uses as catchment areas for services [E]. Table 4.9 lists them.
 
 **Table 4.9**
 
@@ -3812,7 +3814,6 @@ Records of the December 2026 validation workshop were not obtained. The points i
 | New | Whether the request tracker sits with Logistics or Operations; EOC posture during a State of Imminent Disaster | CDRRMO Head; CDRRMC; OCD Region VIII |
 | New | Times for input cut-off, briefings and shift change; backup channel between the OpCen and the WASAR site | EOC Manager; CDRRMO Head |
 | New | Who is seated to lead Planning and to clear public information at Blue, before the full command staff opens at Red | City Mayor; CDRRMO Head |
-| New | List of barangays served by each liaison desk (Annex B) | CDRRMO Head; CSWDO |
 
 # Chapter 5. Recovery, Rehabilitation and Build Back Better
 
@@ -6367,7 +6368,7 @@ Barangays are grouped into three support tiers [P] (Figure 9.4). The CDRRMC sets
 
 ![Flow diagram. BDRRMC functionality is assessed across all 85 barangays using Listo si KAP and CAP-F06. Barangays then fall into three tiers. Higher functioning: peer mentors for neighbouring barangays with light-touch support. Moderately functioning: targeted training, plan and drill support and a follow-up visit. Low functioning: a priority package of BDRRMP review, training, drill and equipment check with quarterly visits. All tiers lead to re-assessment the next year, where welfare-check time and drill results show change. Low-functioning barangays and those with the highest exposure are served first.](/library/moo-consolidated/fig-99.webp)
 
-The six barangay clusters D1 to D6 of Chapter 4 [P] may be used to group visits, training and peer mentoring. They do not change the tiers.
+The six barangay clusters D1 to D6 of Chapter 4 [E] may be used to group visits, training and peer mentoring. They do not change the tiers.
 
 ### 9.5.2 Accounting for Residents Within 12 Hours
 
@@ -6986,7 +6987,7 @@ Policy, roles and criteria: Chapters 1 and 2.
 <!-- table sop-gov-01-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP GOV-01. MODE template PR-CDRRMC-MEETING |
+| 1. Identifier | SOP GOV-01. MODE template: PR-CDRRMC-MEETING |
 | 2. Purpose | Bring DRRM policies, plans and priorities to the Council with evidence, and turn each decision into an assigned and tracked action. |
 | 3. Scope | Covers matters put to the CDRRMC for approval, endorsement or recommendation, from proposal to follow-up. It does not cover meeting logistics and minutes (SOP GOV-02) or matters that the law gives to the City Mayor or the Sangguniang Panlungsod alone. |
 | 4. Authority and References | RA 10121 Sec. 11 and its IRR; EO No. 2024-032A (current Council composition)<br>Read with: SOP GOV-02; SOP GOV-03; SOP GOV-04; SOP GOV-05; SOP 7-05; SOP 8-06 |
@@ -7018,7 +7019,7 @@ Policy, roles and criteria: Chapters 1 and 2.
 <!-- table sop-gov-02-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP GOV-02. MODE template PR-CDRRMC-MEETING |
+| 1. Identifier | SOP GOV-02. MODE template: PR-CDRRMC-MEETING |
 | 2. Purpose | Keep Council proceedings, decisions and records complete, correctly numbered and traceable. |
 | 3. Scope | Covers the meeting calendar, notices, attendance, minutes, resolutions, distribution and filing. It does not cover the content of Council decisions (SOP GOV-01) or the City's other official records. |
 | 4. Authority and References | RA 10121 Secs. 11 and 12; RA 10173; RA 9470; EO No. 2024-032A<br>Read with: SOP GOV-01; SOP GOV-08; SOP 8-06 |
@@ -7085,7 +7086,7 @@ Policy, roles and criteria: Chapters 1 and 2.
 <!-- table sop-gov-04-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP GOV-04. MODE template PR-SOC-DECLARE |
+| 1. Identifier | SOP GOV-04. MODE template: PR-SOC-DECLARE |
 | 2. Purpose | Base the declaration, use and lifting of a State of Calamity on verified damage and needs, and keep a complete legal trail. |
 | 3. Scope | Covers a local State of Calamity in Ormoc City after a disaster or epidemic, from first reports to lifting and closure. It does not cover a State of Imminent Disaster (SOP GOV-05). A regional or national declaration is recorded as such and is not a local one. |
 | 4. Authority and References | RA 10121 Sec. 16 and its IRR; RA 7160; JMC No. 2013-1 (Quick Response Fund)<br>Read with: SOP 5-02; SOP 5-03; SOP 6-04; SOP 6-07; SOP 7-04; SOP GOV-01 |
@@ -7119,7 +7120,7 @@ Policy, roles and criteria: Chapters 1 and 2.
 <!-- table sop-gov-05-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP GOV-05. MODE template PR-SOID-REQUEST, PR-LIFT-REPORT, PR-PDRA |
+| 1. Identifier | SOP GOV-05. MODE template: PR-SOID-REQUEST, PR-LIFT-REPORT, PR-PDRA |
 | 2. Purpose | Move from an official forecast to lawful anticipatory action before impact, and lift, account and report correctly. |
 | 3. Scope | Covers hazards with an official forecast and enough lead time for a declaration. It does not cover short-lead hazards such as flash flood and landslide, which go to city-level early action under SOP 4-02. Action already authorised and needed to protect life does not wait for this process. |
 | 4. Authority and References | RA 12287, Secs. 6 and 7; its IRR signed on 14 September 2026, Rules II to VI; RA 10121; RA 10173<br>Read with: SOP 4-02; SOP 4-03; SOP 4-04; SOP 6-05; SOP 7-04; SOP 7-06 |
@@ -7153,7 +7154,7 @@ Policy, roles and criteria: Chapters 1 and 2.
 <!-- table sop-gov-06-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP GOV-06. MODE template PR-AUGMENT-REQUEST |
+| 1. Identifier | SOP GOV-06. MODE template: PR-AUGMENT-REQUEST |
 | 2. Purpose | Move a need that one level or office cannot meet to the level that can, without losing time or accountability. |
 | 3. Scope | Covers escalation from barangay to City and from City to Province, region and national agencies, in normal operations and emergencies. It does not transfer the City's primary responsibility or the mandate of any agency, and it does not cover field command. |
 | 4. Authority and References | RA 10121 Sec. 15; NDRRMC Memorandum No. 131, s. 2018; DILG VIII Memorandum R08-LGCDD-2025-02-26-008<br>Read with: SOP 4-04; SOP 4-07; SOP 4-08; SOP 8-02; SOP 8-03; SOP GOV-12 |
@@ -7249,7 +7250,7 @@ Policy, roles and criteria: Chapters 1 and 2.
 <!-- table sop-gov-11-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP GOV-11. MODE template PR-WARNING-RECEIPT |
+| 1. Identifier | SOP GOV-11. MODE template: PR-WARNING-RECEIPT |
 | 2. Purpose | Get a verified alert from the OpCen to the Operations, Training and Field Monitoring Unit at the WASAR site, with proof that it arrived. |
 | 3. Scope | Covers the internal relay from the OpCen to the WASAR site, day and night. It supplements SOP 4-01 and does not cover public warning (SOP 4-02) or the order to deploy (SOP GOV-13). |
 | 4. Authority and References | RA 10121 Sec. 12(c); NDRRMC Memorandum No. 131, s. 2018 (OpCen functions)<br>Read with: SOP 4-01; SOP 4-02; SOP GOV-13; SOP GOV-14; SOP HR-05 |
@@ -7376,7 +7377,7 @@ Policy, roles and criteria: Chapters 1 and 2.
 <!-- table sop-gov-15-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP GOV-15. MODE template WF-SOP9-01 |
+| 1. Identifier | SOP GOV-15. MODE template: WF-SOP9-01 |
 | 2. Purpose | Put all CDRRMO training in one plan with one record, while each unit leads the training it is competent to give. |
 | 3. Scope | Settles who leads what between the units and brings their needs into one plan. SOP HR-04 governs staff competence, and SOP 9-01 and SOP 9-02 govern the City-wide plan and delivery. |
 | 4. Authority and References | RA 10121 Secs. 12(c) and 14; NDRRMC Memorandum Circular No. 4, s. 2012 (ICS); CDRRMC Res. No. 09, s. 2024<br>Read with: SOP HR-04; SOP 6-01; SOP 9-01; SOP 9-02; SOP 9-03 |
@@ -7510,7 +7511,7 @@ Policy, roles and criteria: Chapter 2.
 <!-- table sop-hr-04-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP HR-04. MODE template WF-SOP9-01, WF-SOP9-02 |
+| 1. Identifier | SOP HR-04. MODE template: WF-SOP9-01, WF-SOP9-02 |
 | 2. Purpose | Build skills that staff can show in practice, and limit high-risk duty to those who have them. |
 | 3. Scope | Covers skills assessment, learning plans and duty eligibility of CDRRMO staff and designated EOC personnel. SOP GOV-15 brings the needs into one plan; SOP 9-01 covers barangays and partners. |
 | 4. Authority and References | RA 10121 Secs. 12 and 14; JMC No. 2014-1; NDRRMC Memorandum Circular No. 4, s. 2012 (ICS); Civil Service learning and development rules<br>Read with: SOP GOV-15; SOP HR-02; SOP HR-05; SOP HR-06; SOP 9-01; SOP 9-02; SOP 9-03 |
@@ -7543,7 +7544,7 @@ Policy, roles and criteria: Chapter 2.
 <!-- table sop-hr-05-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP HR-05. MODE template PR-DUTY-HANDOVER |
+| 1. Identifier | SOP HR-05. MODE template: PR-DUTY-HANDOVER |
 | 2. Purpose | Keep trained people on duty at all hours and pass responsibility safely from one shift to the next. |
 | 3. Scope | Covers OpCen duty and other CDRRMO duty in normal operations and heightened readiness. EOC seats follow SOP HR-06 and SOP 4-04. It does not set EOC levels or incident operational periods. |
 | 4. Authority and References | RA 10121 Sec. 12(c); NDRRMC Memorandum No. 131, s. 2018 (OpCen monitoring); Civil Service rules on hours of work and leave<br>Read with: SOP 4-01; SOP 4-04; SOP GOV-11; SOP GOV-14; SOP HR-04; SOP HR-06; SOP HR-07 |
@@ -7576,7 +7577,7 @@ Policy, roles and criteria: Chapter 2.
 <!-- table sop-hr-06-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP HR-06. MODE template WF-EOC-DESIGNATION |
+| 1. Identifier | SOP HR-06. MODE template: WF-EOC-DESIGNATION |
 | 2. Purpose | Have named, trained and released people ready for every EOC position before the EOC is activated. |
 | 3. Scope | Covers designation, readiness, release and return of EOC staff from the CDRRMO, City offices and partners. Activation follows SOP 4-04. Field rescue staff under the IMT are not counted for EOC seats. |
 | 4. Authority and References | NDRRMC Memorandum No. 131, s. 2018; RA 10121 Sec. 12; Civil Service rules on designation<br>Read with: SOP 4-04; SOP 4-07; SOP 7-04; SOP 9-03; SOP GOV-07; SOP HR-04; SOP HR-05; SOP HR-07 |
@@ -7679,7 +7680,7 @@ Policy, roles and criteria: Chapter 3.
 <!-- table sop-3-01-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 3-01. MODE template WF-SOP3-01 |
+| 1. Identifier | SOP 3-01. MODE template: WF-SOP3-01 |
 | 2. Purpose | Obtain authoritative, current and fit-for-purpose hazard information and control its use. |
 | 3. Scope | Covers every request for a hazard map or risk information and every new or revised hazard product. It does not produce new hazard models or site-specific engineering findings. |
 | 4. Authority and References | RA 10121 Sec. 12(c)(3); PHIVOLCS, MGB and PAGASA product terms of use; DHSUD MC 2025-004 |
@@ -7712,7 +7713,7 @@ Policy, roles and criteria: Chapter 3.
 <!-- table sop-3-02-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 3-02. MODE template WF-SOP3-02 |
+| 1. Identifier | SOP 3-02. MODE template: WF-SOP3-02 |
 | 2. Purpose | Maintain a controlled, auditable City risk information base. |
 | 3. Scope | Covers all risk datasets held by the CDRRMO, their classification, versions and archive. It does not transfer ownership of another office’s or agency’s data. |
 | 4. Authority and References | RA 10121 Sec. 12(c)(3) and (5); RA 10173 and NPC issuances |
@@ -7742,7 +7743,7 @@ Policy, roles and criteria: Chapter 3.
 <!-- table sop-3-03-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 3-03. MODE template WF-SOP3-03 |
+| 1. Identifier | SOP 3-03. MODE template: WF-SOP3-03 |
 | 2. Purpose | Produce a CDRA that follows the DHSUD method and supports CLUP and development decisions. |
 | 3. Scope | Covers the full CDRA cycle from protocol to communication, for all priority hazards and the 85 barangays. It does not replace the statutory approval of the CLUP, CDP or Zoning Ordinance. |
 | 4. Authority and References | DHSUD MC 2025-004 (Enhanced CDRA) and the 5-Step+ process; RA 9729 as amended by RA 10174; RA 10121 Sec. 12(c)(3) |
@@ -7777,7 +7778,7 @@ Policy, roles and criteria: Chapter 3.
 <!-- table sop-3-04-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 3-04. MODE template WF-SOP3-04 |
+| 1. Identifier | SOP 3-04. MODE template: WF-SOP3-04 |
 | 2. Purpose | Identify critical service dependencies and inform protection and restoration priorities. |
 | 3. Scope | Covers critical facilities and lifelines that serve the City, whoever owns them. It does not transfer the asset owner’s duty to operate, protect or restore the asset. |
 | 4. Authority and References | RA 12287 IRR (2026) Rule I Sec. 5(b),(d); UNDRR Scorecard 2.3.1 |
@@ -7809,7 +7810,7 @@ Policy, roles and criteria: Chapter 3.
 <!-- table sop-3-05-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 3-05. MODE template WF-SOP3-05 |
+| 1. Identifier | SOP 3-05. MODE template: WF-SOP3-05 |
 | 2. Purpose | Convert risk evidence into plans, programmes and budget decisions. |
 | 3. Scope | Covers the LDRRMP review, the yearly planning and budget cycle, and DRR/CCA screening of investment proposals. It does not give the CDRRMO a veto over statutory approvals. |
 | 4. Authority and References | RA 10121 Sec. 2 and 12(c)(6); RA 7160; RA 9729 as amended by RA 10174; JMC 2013-1 |
@@ -7840,7 +7841,7 @@ Policy, roles and criteria: Chapter 3.
 <!-- table sop-3-06-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 3-06. MODE template WF-SOP3-06 |
+| 1. Identifier | SOP 3-06. MODE template: WF-SOP3-06 |
 | 2. Purpose | Prepare and maintain tested contingency plans for priority hazards. |
 | 3. Scope | Covers City contingency plans from hazard selection to exercise and revision. It does not cover barangay plans (SOP 3-08) or activation of a plan during an event (Chapter 4). |
 | 4. Authority and References | RA 10121 Sec. 12(c); NDRRMC–OCD Contingency Planning Guidebook (2020) |
@@ -7874,7 +7875,7 @@ Policy, roles and criteria: Chapter 3.
 <!-- table sop-3-07-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 3-07. MODE template WF-SOP3-07 |
+| 1. Identifier | SOP 3-07. MODE template: WF-SOP3-07 |
 | 2. Purpose | Protect essential City functions during disruption. |
 | 3. Scope | Covers essential functions of all City departments, including the CDRRMO and the EOC. It does not set recovery times without a business impact analysis. |
 | 4. Authority and References | NDRRMC–OCD PSCP Guidebook |
@@ -7908,7 +7909,7 @@ Policy, roles and criteria: Chapter 3.
 <!-- table sop-3-08-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 3-08. MODE template WF-SOP3-08 |
+| 1. Identifier | SOP 3-08. MODE template: WF-SOP3-08 |
 | 2. Purpose | Maintain a verified and quality-reviewed status of all Barangay DRRM Plans. |
 | 3. Scope | Covers the review, support, status tracking and testing of plans of the 85 barangays. It does not transfer plan ownership or approval from the barangay. |
 | 4. Authority and References | RA 10121 Sec. 12(c)(6); DILG issuances on BDRRM plans; DILG MC 2025-035 (Listo si KAP); EO No. 2023-0085 |
@@ -7941,7 +7942,7 @@ Policy, roles and criteria: Chapter 3.
 <!-- table sop-3-09-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 3-09. MODE template WF-SOP3-09 |
+| 1. Identifier | SOP 3-09. MODE template: WF-SOP3-09 |
 | 2. Purpose | Bring inclusion and protective-ecosystem evidence into risk assessment and preparedness. |
 | 3. Scope | Covers consultation, disaggregated evidence and ecosystem monitoring for each CDRA or plan update. It does not transfer environmental regulation to the CDRRMO. |
 | 4. Authority and References | RA 9710; RA 7277 as amended; RA 9994; RA 10821; RA 8371; RA 10173; RA 9729 as amended |
@@ -7976,7 +7977,7 @@ Policy, roles and criteria: Chapter 4.
 <!-- table sop-4-01-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 4-01. MODE template PR-WARNING-RECEIPT |
+| 1. Identifier | SOP 4-01. MODE template: PR-WARNING-RECEIPT |
 | 2. Purpose | Authenticate, time-stamp and classify every incoming warning product or significant local report, and take it to the right decision-maker without changing its meaning. |
 | 3. Scope | Covers official products and local reports received by the OpCen or the activated EOC. It does not authorise a public warning or a protective action. |
 | 4. Authority and References | RA 10121 Sec. 12(c); DILG VIII Memorandum R08-LGCDD-2025-02-26-008 (RDRRMC VIII Res. No. 12-006, s. 2023)<br>Read with: SOP HR-05 (duty); SOP 4-02, 4-03 |
@@ -8007,7 +8008,7 @@ Policy, roles and criteria: Chapter 4.
 <!-- table sop-4-02-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 4-02. MODE template PR-WARNING-DISSEM, PR-FLASHFLOOD-EARLY |
+| 1. Identifier | SOP 4-02. MODE template: PR-WARNING-DISSEM, PR-FLASHFLOOD-EARLY |
 | 2. Purpose | Turn a verified warning into an authorised, clear and accessible message or protective action, and confirm that it was received. |
 | 3. Scope | Covers the decision, approval, release, acknowledgement and correction of City warning messages. It does not change the technical meaning of an official product or give the CDRRMO power to order action. |
 | 4. Authority and References | RA 10121 Sec. 12(c); Ordinance No. 003, s. 2013; Ordinance No. 135, s. 2023, as amended by Ordinance No. 189, s. 2025; RA 11106 (Filipino Sign Language); RDRRMC VIII Res. No. 12-006, s. 2023, Table 2 (circulated by DILG VIII)<br>Read with: SOP 4-01, 4-06; SOP GOV-05 (public notice of a State of Imminent Disaster) |
@@ -8039,7 +8040,7 @@ Policy, roles and criteria: Chapter 4.
 <!-- table sop-4-03-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 4-03. MODE template PR-PDRA |
+| 1. Identifier | SOP 4-03. MODE template: PR-PDRA |
 | 2. Purpose | Organise a documented risk assessment and readiness process when a warning or verified observation shows rising risk. |
 | 3. Scope | Covers the PDRA, readiness options and assignment of early actions. It does not declare a State of Imminent Disaster or authorise use of funds; those follow SOP GOV-05 and Chapter 6. |
 | 4. Authority and References | RA 12287 and its IRR (2026); NDRRMC-OCD CP Guidebook (2020), Chapter IV<br>Read with: SOP 3-06 (contingency plans); SOP GOV-05 |
@@ -8071,7 +8072,7 @@ Policy, roles and criteria: Chapter 4.
 <!-- table sop-4-04-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 4-04. MODE template PR-EOC-ACTIVATE |
+| 1. Identifier | SOP 4-04. MODE template: PR-EOC-ACTIVATE |
 | 2. Purpose | Raise the EOC to the right level under proper authority, call its staff and clusters, and open it ready to work. |
 | 3. Scope | Covers activation, upgrade, downgrade review, staffing notice and opening of the EOC. It does not declare a State of Calamity or a State of Imminent Disaster and does not appoint the Incident Commander. |
 | 4. Authority and References | NDRRMC Memorandum No. 131, s. 2018, Secs. 9.2.1 to 9.2.5 and 9.3; RDRRMC VIII Res. No. 12-006, s. 2023 (DILG VIII reporting SOP, part IV.3)<br>Read with: SOP HR-06 (designations); SOP 3-07 (continuity and alternate EOC); SOP 4-09 (deactivation) |
@@ -8103,7 +8104,7 @@ Policy, roles and criteria: Chapter 4.
 <!-- table sop-4-05-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 4-05. MODE template PR-ICS-INTERFACE |
+| 1. Identifier | SOP 4-05. MODE template: PR-ICS-INTERFACE |
 | 2. Purpose | Give the EOC and the Incident Commander one agreed contact route, one situation picture and one request route, without duplicating field command. |
 | 3. Scope | Covers EOC support to an Incident Commander or IMT from first notice to shift handover. It does not cover tactical decisions, which stay with the Incident Commander. |
 | 4. Authority and References | NDRRMC Memorandum Circular No. 4, s. 2012 (ICS); NDRRMC Memorandum No. 131, s. 2018, Sec. 9.2.6; CDRRMC Res. No. 09, s. 2024; CP Guidebook CP Forms 10, 11<br>Read with: SOP 4-10 (Geo-COP); SOP 4-07 |
@@ -8135,7 +8136,7 @@ Policy, roles and criteria: Chapter 4.
 <!-- table sop-4-06-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 4-06. MODE template PR-EVACUATION |
+| 1. Identifier | SOP 4-06. MODE template: PR-EVACUATION |
 | 2. Purpose | Support an authorised evacuation so that people move in time, stay with their families, arrive at safe centres and return only when it is safe. |
 | 3. Scope | Covers assessment, recommendation, communication, services, monitoring and return for pre-emptive and forced evacuation. It creates no power to order evacuation and does not replace the camp management plan of the CSWDO. |
 | 4. Authority and References | RA 10121; Ordinance No. 003, s. 2013; RA 12076; RA 10821; DSWD-DILG-DOH-DepEd JMC No. 2 s. 2021 (CCCM and IDP protection)<br>Read with: SOP 4-02; SOP 3-09 (inclusion) |
@@ -8166,7 +8167,7 @@ Policy, roles and criteria: Chapter 4.
 <!-- table sop-4-07-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 4-07. MODE template PR-RESOURCE-REQUEST |
+| 1. Identifier | SOP 4-07. MODE template: PR-RESOURCE-REQUEST |
 | 2. Purpose | Take each resource request from receipt to delivery, referral or refusal, with one record and proper approval. |
 | 3. Scope | Covers requests from the IMT, barangays and clusters during an activation, and escalation when local resources fall short. It creates no spending, procurement or mutual-aid authority. |
 | 4. Authority and References | NDRRMC Memorandum No. 131, s. 2018, Sec. 9.2.6; RA 10121 Sec. 21; RA 12009 and its IRR<br>Read with: Chapter 6; SOP 4-05 |
@@ -8198,7 +8199,7 @@ Policy, roles and criteria: Chapter 4.
 <!-- table sop-4-08-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 4-08. MODE template PR-SITREP-CYCLE |
+| 1. Identifier | SOP 4-08. MODE template: PR-SITREP-CYCLE |
 | 2. Purpose | Produce accurate, approved and traceable situation reports on the current template and send them on time. |
 | 3. Scope | Covers pre-disaster, during, post-disaster and terminal reports of the City EOC. It does not cover public releases, which follow SOP 4-02, or the 45-day report under RA 12287, which follows Chapter 7. |
 | 4. Authority and References | DILG VIII Memorandum R08-LGCDD-2025-02-26-008, Tables 3 and 4<br>Read with: SOP 4-05, 4-06 |
@@ -8230,7 +8231,7 @@ Policy, roles and criteria: Chapter 4.
 <!-- table sop-4-09-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 4-09. MODE template PR-EOC-DEACTIVATE |
+| 1. Identifier | SOP 4-09. MODE template: PR-EOC-DEACTIVATE |
 | 2. Purpose | Close or lower the EOC under proper authority, transfer every open task and turn lessons into corrected plans. |
 | 3. Scope | Covers downgrade to White, handover, record closing and after-action review. It does not lift a State of Calamity or a State of Imminent Disaster. |
 | 4. Authority and References | NDRRMC Memorandum No. 131, s. 2018, Secs. 9.2.6 and 9.2.7; CP Guidebook (2020) Chapter IV; NEDA Disaster Rehabilitation and Recovery Planning Guide<br>Read with: Chapter 7 (learning); Chapter 5 (recovery) |
@@ -8262,7 +8263,7 @@ Policy, roles and criteria: Chapter 4.
 <!-- table sop-4-10-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 4-10. MODE template WF-GEO-COP |
+| 1. Identifier | SOP 4-10. MODE template: WF-GEO-COP |
 | 2. Purpose | Keep one validated and time-stamped map of incidents, affected areas, facilities, resources and operations for decision-makers. |
 | 3. Scope | Covers the map layers, incident plotting, checks, products and archive used by the EOC, and their upkeep in normal operations. Source data and hazard maps follow SOP 3-01 and SOP 3-02. The map supports decisions; it does not issue warnings or orders. Formerly SOP 6-GIS-01. |
 | 4. Authority and References | NDRRMC Memorandum No. 131, s. 2018 (common operating picture); RA 10121 Sec. 12(c); RA 10173<br>Read with: SOP 3-01; SOP 3-02; SOP 4-05; SOP 4-08; SOP 7-04; SOP 7-09; SOP GOV-12 |
@@ -8300,7 +8301,7 @@ Policy, roles and criteria: Chapter 5.
 <!-- table sop-5-01-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 5-01. MODE template WF-REC-FRAMEWORK |
+| 1. Identifier | SOP 5-01. MODE template: WF-REC-FRAMEWORK |
 | 2. Purpose | Agree roles, PDNA activation, temporary shelter, debris management, scalable PPAs and recovery fund sources before an event. |
 | 3. Scope | Covers the yearly preparation, adoption and update of the Ormoc Pre-Disaster Recovery Framework by the CDRRMO, CPDO and lead offices. It does not appropriate funds or replace the contingency plans. |
 | 4. Authority and References | RA 10121; NEDA (2020) Part 2 §I; UNDRR Scorecard Essential 10<br>Read with: Chapter 3 (CDRA, SOP 3-06 contingency plans, PSCP); Chapter 6 (LDRRMFIP) |
@@ -8331,7 +8332,7 @@ Policy, roles and criteria: Chapter 5.
 <!-- table sop-5-02-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 5-02. MODE template PR-PDNA |
+| 1. Identifier | SOP 5-02. MODE template: PR-PDNA |
 | 2. Purpose | Decide on, carry out and approve a PDNA that gives the programme a reliable account of damage, losses and recovery needs. |
 | 3. Scope | Covers the step from RDANA results to the PDNA decision, field work, approval and transmittal for a disaster in two or more barangays. It does not cover the RDANA itself, which is part of response (Chapter 4). |
 | 4. Authority and References | RA 10121; NEDA (2020) Part 2 §II.A; OCD PDNA Guidance Notes<br>Read with: SOP 4-08 (SitRep), SOP 4-09; SOP 5-04 |
@@ -8363,7 +8364,7 @@ Policy, roles and criteria: Chapter 5.
 <!-- table sop-5-03-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 5-03. MODE template PR-RECOVERY-TRANSITION |
+| 1. Identifier | SOP 5-03. MODE template: None yet (proposed: PR-RECOVERY-TRANSITION) |
 | 2. Purpose | Give every open item on the Chapter 4 transition register a named recovery owner and start early recovery without a gap. |
 | 3. Scope | Covers the period from EOC deactivation or scale-down until each transferred item is closed or moved into the programme. It does not cover the deactivation decision, which follows SOP 4-09. |
 | 4. Authority and References | NEDA (2020) Part 2; JMC No. 2 s. 2021; Chapter 4 SOP 4-09<br>Read with: SOP 4-09; SOP 5-02, 5-06, 5-07 |
@@ -8394,7 +8395,7 @@ Policy, roles and criteria: Chapter 5.
 <!-- table sop-5-04-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 5-04. MODE template WF-REC-PROGRAM |
+| 1. Identifier | SOP 5-04. MODE template: None yet (proposed: WF-REC-PROGRAM) |
 | 2. Purpose | Produce a programme with Build Back Better and resettlement provisions, approved through the proper route and kept up to date. |
 | 3. Scope | Covers formulation, consultation, endorsement, approval and yearly updating of the local rehabilitation and recovery programme. Inclusion of a project does not authorise spending; Chapter 6 governs funds and procurement. |
 | 4. Authority and References | RA 10121; RA 7160; NEDA (2020) Part 2 §II<br>Read with: SOP 5-02, 5-05; Chapter 6 (budget and procurement) |
@@ -8426,7 +8427,7 @@ Policy, roles and criteria: Chapter 5.
 <!-- table sop-5-05-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 5-05. MODE template PR-BBB-SCREEN |
+| 1. Identifier | SOP 5-05. MODE template: None yet (proposed: PR-BBB-SCREEN) |
 | 2. Purpose | Confirm, before a recovery project is funded, that it reduces risk compared with the pre-disaster situation. |
 | 3. Scope | Covers every recovery PPA that builds, repairs, relocates or restores a structure, lifeline, settlement or ecosystem. It does not issue permits, change zoning, order relocation or set design standards. |
 | 4. Authority and References | PD 1096; RA 12076; CLUP and Zoning Ordinance; NEDA (2020); Sendai Priority 4<br>Read with: Chapter 5, Table 5.10; Chapter 3 hazard maps; Chapter 8 (Part C interfaces) |
@@ -8457,7 +8458,7 @@ Policy, roles and criteria: Chapter 5.
 <!-- table sop-5-06-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 5-06. MODE template PR-RECOVERY-REFERRAL |
+| 1. Identifier | SOP 5-06. MODE template: None yet (proposed: PR-RECOVERY-REFERRAL) |
 | 2. Purpose | Connect affected people to the recovery services they need through one screening and referral process, with consent and privacy. |
 | 3. Scope | Covers referrals from camp desks, barangays, health facilities and the feedback desk to City service offices. It does not decide eligibility, which stays with each receiving office. |
 | 4. Authority and References | RA 11036; JMC No. 2 s. 2021; RA 10173; RA 9710; RA 7277 as amended<br>Read with: Chapter 5 (referral pathway); SOP 5-08; Chapter 4 SOP 4-06 |
@@ -8488,7 +8489,7 @@ Policy, roles and criteria: Chapter 5.
 <!-- table sop-5-07-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 5-07. MODE template WF-REC-MONITOR |
+| 1. Identifier | SOP 5-07. MODE template: None yet (proposed: WF-REC-MONITOR) |
 | 2. Purpose | Track every recovery PPA, whatever its fund source, from approval to completion, and evaluate the outcome. |
 | 3. Scope | Covers all recovery PPAs, including partner-funded ones, from approval or first early recovery action to closeout. Financial reporting rules are in Chapter 6 and corrective actions in Chapter 7. |
 | 4. Authority and References | NEDA (2020) Part 5; Sendai Framework Targets C and D<br>Read with: Chapter 6 (financial reports); Chapter 7 (AAR, corrective action, knowledge management) |
@@ -8520,7 +8521,7 @@ Policy, roles and criteria: Chapter 5.
 <!-- table sop-5-08-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 5-08. MODE template PR-REC-FEEDBACK |
+| 1. Identifier | SOP 5-08. MODE template: None yet (proposed: PR-REC-FEEDBACK) |
 | 2. Purpose | Keep affected people informed and give them a channel to raise problems and get an answer. |
 | 3. Scope | Covers public communication on recovery, and feedback and grievances about recovery assistance and projects. Emergency warnings and response information follow Chapter 4. |
 | 4. Authority and References | NEDA (2020) Part 4 §III; RA 10173; Chapter 1 full-disclosure provisions<br>Read with: Chapter 5 (communication, feedback and grievance); SOP 5-06, 5-07 |
@@ -8555,7 +8556,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-01-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-01. MODE template WF-BUDGET-CYCLE |
+| 1. Identifier | SOP 6-01. MODE template: WF-BUDGET-CYCLE |
 | 2. Purpose | Compute the LDRRMF on the correct base and turn the LDRRMP into an approved, costed investment plan that shows the AA, EOC, stock replenishment and insurance lines. |
 | 3. Scope | Covers the annual 5% computation, the 70/30 split, the AA ceiling and the LDRRMFIP from drafting to loading in MODE, including supplemental budgets and realignment. It does not cover release or spending (SOP 6-02). |
 | 4. Authority and References | RA 10121 Sec. 21; JMC 2013-1; RA 12287 IRR Rule V Sec. 1(b); NDRRMC Memo No. 147, s. 2017<br>Read with: SOPs 6-02, 6-05, 6-09, 6-11; Chapter 3 (LDRRMP); Chapter 1 (CDRRMC) |
@@ -8589,7 +8590,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-02-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-02. MODE template WF-BUDGET-CYCLE |
+| 1. Identifier | SOP 6-02. MODE template: WF-BUDGET-CYCLE |
 | 2. Purpose | Keep each LDRRMFIP line moving from allotment to use, report it each quarter and disclose it. |
 | 3. Scope | Covers release requests, monthly tracking, reconciliation, the quarterly report and Full Disclosure Policy posting for the 70% component, QRF and STF. It does not replace the books of the City Accountant. |
 | 4. Authority and References | JMC 2013-1; COA Circular No. 2012-002; DILG Full Disclosure Policy issuances, including MC No. 2012-141<br>Read with: SOPs 6-01, 6-03, 6-10; Chapter 7 (reporting calendar) |
@@ -8621,7 +8622,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-03-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-03. MODE template WF-SOP6-03, WF-SOP5-03 |
+| 1. Identifier | SOP 6-03. MODE template: WF-SOP6-03 |
 | 2. Purpose | Use every unexpended LDRRMF balance for DRRM within its five-year period. |
 | 3. Scope | Covers the transfer of unexpended 70% and QRF balances to the STF, ageing by year of origin, flagging, programming and reporting. It does not cover current-year LDRRMFIP lines (SOP 6-01). |
 | 4. Authority and References | RA 10121 Sec. 21; COA Circular No. 2012-002; RA 12287 IRR Rule V Secs. 1(b)(i) and 3<br>Read with: SOPs 6-01, 6-05 |
@@ -8652,7 +8653,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-04-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-04. MODE template PR-QRF-USE |
+| 1. Identifier | SOP 6-04. MODE template: PR-QRF-USE |
 | 2. Purpose | Release the QRF quickly, only for relief and recovery, and only under its legal trigger. |
 | 3. Scope | Covers QRF requests, certification, purchase, receipt, distribution and reporting once the SP has declared a State of Calamity covering the City or affected barangays. It does not cover spending before a declaration or under a State of Imminent Disaster (SOP 6-05). |
 | 4. Authority and References | RA 10121 Secs. 16 and 21; JMC 2013-1; COA Circular No. 2012-002<br>Read with: SOP GOV-04; SOPs 6-07, 6-11; Chapter 4 SOP 4-07 |
@@ -8684,7 +8685,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-05-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-05. MODE template PR-AA-FUNDS |
+| 1. Identifier | SOP 6-05. MODE template: PR-AA-FUNDS |
 | 2. Purpose | Release AA funds immediately and lawfully once a State of Imminent Disaster is declared, within the 10% ceiling and the tranche rule, and account for them in the 45-day report. |
 | 3. Scope | Covers AA funds from the LDRRMFIP line, STF, donations and partners while a declaration is in force. It does not open the QRF, and it does not cover short-lead hazards handled by city-level early action without a declaration. |
 | 4. Authority and References | RA 12287 Secs. 6–7; IRR Rule IV; Rule V Secs. 1–3; Rule VI Sec. 1; RA 12009 Sec. 35(b)<br>Read with: SOP GOV-05 (PR-SOID-REQUEST, PR-LIFT-REPORT); Chapter 4 PDRA and AA execution; SOPs 6-07, 6-11; Chapter 7 (45-day report) |
@@ -8717,7 +8718,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-06-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-06. MODE template WF-SOP6-06, WF-SOP5-06 |
+| 1. Identifier | SOP 6-06. MODE template: WF-SOP6-06 |
 | 2. Purpose | Make emergency and AA purchases fast and lawful by agreeing suppliers, items and prices before the event. |
 | 3. Scope | Covers recurrent emergency and AA items, specifications, framework agreements, the supplier register and call-down tests. It does not cover purchases made without a prior agreement (SOP 6-07). |
 | 4. Authority and References | RA 12009 Secs. 16 and 35(b) and IRR; GPPB Circular No. 07-2026; RA 12287 IRR Rule IV<br>Read with: SOPs 6-05, 6-07, 6-11, 6-12 |
@@ -8748,7 +8749,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-07-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-07. MODE template PR-EMERGENCY-PROCURE |
+| 1. Identifier | SOP 6-07. MODE template: PR-EMERGENCY-PROCURE |
 | 2. Purpose | Buy what an emergency requires, quickly and with its legal ground on record. |
 | 3. Scope | Covers negotiated procurement – emergency cases under RA 12009 Sec. 35(b), when stock, framework agreements or mutual aid cannot meet the need. It does not apply where the ground does not exist. GPPB Circular No. 08-2026 is not an authority under this SOP until the BAC Secretariat holds a certified copy. |
 | 4. Authority and References | RA 12009 Sec. 35(b) and IRR; GPPB Circular No. 06-2026<br>Read with: Chapter 4 SOP 4-07; SOPs 6-04, 6-05, 6-06 |
@@ -8780,7 +8781,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-08-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-08. MODE template WF-SOP6-08, WF-SOP5-08 |
+| 1. Identifier | SOP 6-08. MODE template: WF-SOP6-08 |
 | 2. Purpose | Receive donations transparently and use them as the donor and the law intend. |
 | 3. Scope | Covers cash and in-kind donations and external assistance, from offer to disclosure. It does not cover City purchases or partner agreements negotiated under Chapter 8. |
 | 4. Authority and References | SP Res. No. 2024-102; COA Circular No. 2012-002; RA 12287 IRR Rule V Sec. 2; RA 10173<br>Read with: SOP 6-11; Chapter 8 (partners) |
@@ -8811,7 +8812,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-09-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-09. MODE template WF-SOP6-09, WF-SOP5-09 |
+| 1. Identifier | SOP 6-09. MODE template: WF-SOP6-09 |
 | 2. Purpose | Know how far City funds and stocks cover a severe credible event, and close the gap with insurance and pre-arranged sources. |
 | 3. Scope | Covers the annual cost and funds comparison for the most severe credible flood and tropical cyclone scenarios, and the insurance of City DRRM assets. It does not approve premiums or commit funds. |
 | 4. Authority and References | RA 10121 Sec. 21; RA 656; RA 10174 (PSF); UNDRR Scorecard Essential 3; NEDA (2020)<br>Read with: SOP 6-01; Chapter 5 SOP 5-01 (recovery financing map) |
@@ -8841,7 +8842,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-10-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-10. MODE template WF-SOP6-10, WF-SOP5-10 |
+| 1. Identifier | SOP 6-10. MODE template: WF-SOP6-10 |
 | 2. Purpose | Prevent common findings and close COA observations on DRRM funds, stocks and property. |
 | 3. Scope | Covers the pre-audit check, physical count, logging of observations, replies, tracking and closure. It does not replace COA's own requirements or the City's internal audit. |
 | 4. Authority and References | COA Circular No. 2012-002; COA rules on AOMs and Annual Audit Reports; COA property rules<br>Read with: Pre-Audit Checklist (Annex G); Chapter 7 (corrective action register) |
@@ -8872,7 +8873,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-11-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-11. MODE template WF-SOP6-11 |
+| 1. Identifier | SOP 6-11. MODE template: None yet (proposed: WF-SOP6-11) |
 | 2. Purpose | Keep relief stocks at levels set from the contingency plan scenarios, safe, rotated before expiry and replenished in time. |
 | 3. Scope | Covers stock levels, warehouse checks, receipt, rotation, replenishment, issue and counts of prepositioned relief goods. It does not set priorities among requests during an event (SOP 4-07). |
 | 4. Authority and References | RA 10121; NDRRMC Disaster Preparedness Minimum Standards Vol. 2; COA property rules; RA 10173<br>Read with: Chapter 3 SOP 3-06; Chapter 4 (prepositioning) and SOP 4-07; SOPs 6-04, 6-05, 6-06 |
@@ -8904,7 +8905,7 @@ Policy, roles and criteria: Chapter 6.
 <!-- table sop-6-12-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 6-12. MODE template WF-SOP6-12 |
+| 1. Identifier | SOP 6-12. MODE template: WF-SOP6-12 |
 | 2. Purpose | Give the EOC one current view of City, barangay, partner and supplier resources and the commitments behind them. |
 | 3. Scope | Covers City DRRM equipment and vehicles, barangay equipment and stocks, and partner and supplier resources under signed commitments. It does not authorise release: each owner decides on its own resources. |
 | 4. Authority and References | RA 10121; ICS resource management (NDRRMC Memorandum Circular No. 4, s. 2012); RA 12287 IRR Rule IV<br>Read with: Chapter 4 SOP 4-07; SOP 6-06; Chapter 8 (agreements) |
@@ -8939,7 +8940,7 @@ Policy, roles and criteria: Chapter 7.
 <!-- table sop-7-01-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 7-01. MODE template WF-SOP7-01 |
+| 1. Identifier | SOP 7-01. MODE template: WF-SOP7-01 |
 | 2. Purpose | Measure the LDRRMP and the City’s DRRM governance against their indicators, and give the CDRRMC an evidence-based results report each year. |
 | 3. Scope | Covers the LDRRMP indicator set, the yearly data call, the annual results report and the governance performance measures. It does not cover fund reports (Chapter 6) or the IAT (SOPs 7-02 and 7-03). |
 | 4. Authority and References | RA 10121 Sec. 11(b); NDRRMP 2020–2030 RBME Plan; NDRRMC LDRRMP Formulation Guidebook (2022); NDRRMC Memorandum No. 147, s. 2017<br>Read with: Chapter 3 (LDRRMP); Chapter 6 (FIN-F03); SOPs 7-02, 7-05 |
@@ -9033,7 +9034,7 @@ Policy, roles and criteria: Chapter 7.
 <!-- table sop-7-04-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 7-04. MODE template PR-AAR |
+| 1. Identifier | SOP 7-04. MODE template: PR-AAR |
 | 2. Purpose | Learn from every significant event and exercise, and turn findings into tracked corrective actions. |
 | 3. Scope | Covers after-action reviews of events and near misses, and evaluation of exercises and drills. It does not cover the conduct of exercises (Chapter 9) or individual discipline. |
 | 4. Authority and References | RA 10121 Sec. 11(b); NDRRMC Memorandum No. 131, s. 2018 (EOC management); EOC Capability Assessment Checklist<br>Read with: Chapter 4 SOP 4-09; Chapter 9 (exercises); SOP 7-05 |
@@ -9065,7 +9066,7 @@ Policy, roles and criteria: Chapter 7.
 <!-- table sop-7-05-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 7-05. MODE template WF-SOP7-05 |
+| 1. Identifier | SOP 7-05. MODE template: WF-SOP7-05 |
 | 2. Purpose | Track every finding from any source to verified, effective closure in one register for the whole Manual. |
 | 3. Scope | Covers every corrective and preventive action arising under this Manual. It does not replace audit replies or disciplinary processes, which follow their own rules. |
 | 4. Authority and References | Chapter 7 CAPA rules (Table 7.11, Table 7.12); RA 10121 Sec. 11(b)<br>Read with: SOPs 7-01, 7-03, 7-04; Chapter 6 SOP 6-10; Chapter 5 SOP 5-07 |
@@ -9096,7 +9097,7 @@ Policy, roles and criteria: Chapter 7.
 <!-- table sop-7-06-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 7-06. MODE template PR-LIFT-REPORT |
+| 1. Identifier | SOP 7-06. MODE template: PR-LIFT-REPORT |
 | 2. Purpose | Submit the report required by RA 12287 IRR Rule VI Sec. 1 on time, complete and consistent with the books, and learn from the declaration. |
 | 3. Scope | Covers compiling, signing, submitting and learning from the 45-day report. Lifting itself follows SOP GOV-05, and AA fund closure follows SOP 6-05. |
 | 4. Authority and References | RA 12287; IRR Rule VI Sec. 1; Rule V Sec. 3<br>Read with: Chapter 1 SOP GOV-05; Chapter 6 SOP 6-05 step 8; SOP 7-04 |
@@ -9128,7 +9129,7 @@ Policy, roles and criteria: Chapter 7.
 <!-- table sop-7-07-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 7-07. MODE template WF-SOP7-07 |
+| 1. Identifier | SOP 7-07. MODE template: WF-SOP7-07 |
 | 2. Purpose | Keep one standard, sourced record of every disaster that affected the City, for planning, risk assessment and Sendai monitoring. |
 | 3. Scope | Covers past and new disaster events in Ormoc City, by barangay and in aggregate counts. It does not hold names or other personal data. |
 | 4. Authority and References | RA 10121 Sec. 12(c); Sendai Framework indicators; DesInventar methodology; RA 10173<br>Read with: Chapter 3 (CDRA); Chapter 4 (SitReps); Chapter 5 (PDNA) |
@@ -9158,7 +9159,7 @@ Policy, roles and criteria: Chapter 7.
 <!-- table sop-7-08-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 7-08. MODE template WF-SOP7-08 |
+| 1. Identifier | SOP 7-08. MODE template: WF-SOP7-08 |
 | 2. Purpose | Turn lessons from the City’s own events and from other LGUs and networks into documented changes, including new versions of this Manual. |
 | 3. Scope | Covers lessons, peer exchanges and all changes to the Manual after approval. Partnership agreements follow Chapter 8. |
 | 4. Authority and References | UNDRR Scorecard 6.6.1; MCR2030; RA 10121 Sec. 12(c)<br>Read with: All chapters; Chapter 8 (networks); Chapter 7 (control rules for the Manual) |
@@ -9189,7 +9190,7 @@ Policy, roles and criteria: Chapter 7.
 <!-- table sop-7-09-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 7-09. MODE template WF-SOP7-09 |
+| 1. Identifier | SOP 7-09. MODE template: WF-SOP7-09 |
 | 2. Purpose | Handle personal data in DRRM lawfully and securely, and respond to breaches as the National Privacy Commission requires. |
 | 3. Scope | Covers all personal data collected or used for DRRM by City offices, barangays and partners that share it with the CDRRMO. It does not replace the City’s general privacy rules. |
 | 4. Authority and References | RA 10173 and IRR; NPC Circular No. 16-03; NPC Circular No. 2023-06<br>Read with: Chapter 7 data protection controls (Table 7.14); Chapters 4 and 5 (registration and relief forms); Chapter 6 (distribution records) |
@@ -9225,7 +9226,7 @@ Policy, roles and criteria: Chapter 8.
 <!-- table sop-8-01-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 8-01. MODE template WF-SOP8-01 |
+| 1. Identifier | SOP 8-01. MODE template: WF-SOP8-01 |
 | 2. Purpose | Bring every DRRM partnership under a written, authorised, registered and reviewed agreement. |
 | 3. Scope | Covers every DRRM agreement between the City and an outside partner, from proposal to renewal or end. It does not cover interface agreements between City offices (SOP 8-04) or supplier framework agreements (SOP 6-06). |
 | 4. Authority and References | RA 7160 Secs. 22(c), 34–36; RA 10121 Secs. 12(c), 13<br>Read with: SOPs 8-06, 8-07; Chapter 6 SOP 6-12; Chapter 7 SOP 7-09 |
@@ -9257,7 +9258,7 @@ Policy, roles and criteria: Chapter 8.
 <!-- table sop-8-02-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 8-02. MODE template WF-SOP8-02, PR-MUTUAL-AID |
+| 1. Identifier | SOP 8-02. MODE template: WF-SOP8-02, PR-MUTUAL-AID |
 | 2. Purpose | Keep standing, reciprocal, technical mutual aid with neighbouring LGUs and use it in order when needed. |
 | 3. Scope | Covers agreements with Kananga, Albuera, Merida, Isabel and the Province, and the request, reception and release of aid under them. It does not cover augmentation through the vertical route (SOP 8-03) or one-off assistance to other LGUs (SOP 8-08). |
 | 4. Authority and References | RA 7160 Secs. 22(c), 33; RA 10121 Sec. 12(c); NDRRMC Memorandum Circular No. 4, s. 2012 (ICS)<br>Read with: SOP 8-01; Chapter 4 SOPs 4-05, 4-07; Chapter 6 SOP 6-12 |
@@ -9289,7 +9290,7 @@ Policy, roles and criteria: Chapter 8.
 <!-- table sop-8-03-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 8-03. MODE template PR-AUGMENT-REQUEST |
+| 1. Identifier | SOP 8-03. MODE template: PR-AUGMENT-REQUEST |
 | 2. Purpose | Request outside help early, through the right route, and absorb it in order. |
 | 3. Scope | Covers requests to the Province, the RDRRMC VIII and national agencies, and the reception and release of the teams they send. It does not cover the RA 12287 request for a State of Imminent Disaster (SOP GOV-05) or mutual aid between LGUs (SOP 8-02). |
 | 4. Authority and References | National Disaster Response Plan; RA 10121; NDRRMC Memorandum Circular No. 4, s. 2012 (ICS); regional SOPs<br>Read with: Chapter 4 SOPs 4-05, 4-07, 4-08; SOP 8-02 |
@@ -9320,7 +9321,7 @@ Policy, roles and criteria: Chapter 8.
 <!-- table sop-8-04-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 8-04. MODE template WF-SOP8-04 |
+| 1. Identifier | SOP 8-04. MODE template: WF-SOP8-04 |
 | 2. Purpose | Give every Part C interface an owner, a plan and a yearly review, and report the Interface Index. |
 | 3. Scope | Covers the 15 Part C indicators and the lead offices that own them. It does not set the technical content of their work, which stays with each lead office and Chapters 3 to 6. |
 | 4. Authority and References | IAT v1.7 Part C; RA 12287 IRR Rule IV; UNDRR Scorecard<br>Read with: Table 8.4; Chapter 7 SOPs 7-02, 7-05 |
@@ -9350,7 +9351,7 @@ Policy, roles and criteria: Chapter 8.
 <!-- table sop-8-05-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 8-05. MODE template WF-SOP8-05 |
+| 1. Identifier | SOP 8-05. MODE template: WF-SOP8-05 |
 | 2. Purpose | Agree before events which facilities are restored first, how utilities and the EOC exchange status, and what backup each utility provides. |
 | 3. Scope | Covers LEYECO V, NGCP, telecommunications providers and water services, and the City facilities on the priority list. It does not direct utility operations; each utility decides within its regulatory obligations. |
 | 4. Authority and References | RA 12287 IRR Rule IV Sec. 4(c)(ii)–(iv); UNDRR Scorecard Essential 8; RA 10639<br>Read with: SOP 8-01; Chapter 2; Chapter 4 |
@@ -9380,7 +9381,7 @@ Policy, roles and criteria: Chapter 8.
 <!-- table sop-8-06-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 8-06. MODE template WF-SOP8-06 |
+| 1. Identifier | SOP 8-06. MODE template: WF-SOP8-06 |
 | 2. Purpose | Keep every partner seat of the CDRRMC filled by an eligible, accredited and active organisation. |
 | 3. Scope | Covers the CSO, private-sector and academe seats of the CDRRMC. It does not cover the seats of City offices and national agencies, which Chapter 1 governs. |
 | 4. Authority and References | RA 10121 Sec. 11; RA 7160 Secs. 34–36 and DILG rules on CSO accreditation<br>Read with: Chapter 1; Annex I; SOP 8-01 |
@@ -9410,7 +9411,7 @@ Policy, roles and criteria: Chapter 8.
 <!-- table sop-8-07-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 8-07. MODE template WF-SOP8-07 |
+| 1. Identifier | SOP 8-07. MODE template: WF-SOP8-07 |
 | 2. Purpose | Meet all partners at least once a year before the typhoon season to confirm roles, contacts and commitments, and to learn from the last season. |
 | 3. Scope | Covers all registered partners, Part C lead offices, barangay representatives, and sectoral and faith-based groups. The forum does not create or change an agreement; changes follow SOP 8-01. |
 | 4. Authority and References | RA 10121 Sec. 12(c); UNDRR Scorecard 6.1.2, 6.1.4<br>Read with: SOPs 8-01, 8-05; Chapter 6 SOP 6-12; Chapter 7 SOP 7-08 |
@@ -9440,7 +9441,7 @@ Policy, roles and criteria: Chapter 8.
 <!-- table sop-8-08-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 8-08. MODE template WF-SOP8-08 |
+| 1. Identifier | SOP 8-08. MODE template: WF-SOP8-08 |
 | 2. Purpose | Give help to other LGUs through a lawful, documented route that does not weaken the City's own readiness. |
 | 3. Scope | Covers cash, goods or teams given to another LGU, with or without a mutual aid agreement. It does not cover aid the City receives (SOPs 8-02 and 8-03). |
 | 4. Authority and References | RA 7160 Sec. 33; RA 10121; JMC 2013-1 and the applicable proclamation or rule on use of the LDRRMF for other LGUs<br>Read with: Chapter 6 (SOPs 6-02, 6-04); SOP 8-02 |
@@ -9474,7 +9475,7 @@ Policy, roles and criteria: Chapter 9.
 <!-- table sop-9-01-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 9-01. MODE template WF-SOP9-01 |
+| 1. Identifier | SOP 9-01. MODE template: WF-SOP9-01 |
 | 2. Purpose | Base the City's DRRM training on measured needs across offices, barangays, schools, responders and volunteers, and know each year what skills the City has. |
 | 3. Scope | Covers City offices, the EOC roster, BDRRMCs, BHERTs, schools, responders and volunteers. The needs of CDRRMO staff are analysed under SOP HR-04 and folded into the one plan. |
 | 4. Authority and References | RA 10121 Secs. 12(c), 14; CDRRMC Res. No. 09, s. 2024<br>Read with: Chapter 2 (HR-04); Chapter 6 (SOP 6-01); Chapter 7 (SOP 7-04) |
@@ -9504,7 +9505,7 @@ Policy, roles and criteria: Chapter 9.
 <!-- table sop-9-02-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 9-02. MODE template WF-SOP9-02 |
+| 1. Identifier | SOP 9-02. MODE template: WF-SOP9-02 |
 | 2. Purpose | Deliver training that produces competence, keep verifiable records, and refresh skills before they lapse. |
 | 3. Scope | Covers every course in the annual plan, from preparation to refresher. It does not cover drills and exercises (SOP 9-03). |
 | 4. Authority and References | RA 10121 Sec. 14; NDRRMC Memorandum Circular No. 4, s. 2012<br>Read with: SOP 9-01; Chapter 2 (HR-04) |
@@ -9535,7 +9536,7 @@ Policy, roles and criteria: Chapter 9.
 <!-- table sop-9-03-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 9-03. MODE template WF-SOP9-03 |
+| 1. Identifier | SOP 9-03. MODE template: WF-SOP9-03 |
 | 2. Purpose | Test plans, the EOC and people in a planned progression every year, and turn the findings into improvements. |
 | 3. Scope | Covers drills, tabletop, functional and full-scale exercises led by the City, including those with barangays, schools, hospitals and partner LGUs. Schools and hospitals keep their own internal drills. |
 | 4. Authority and References | NDRRMC NSED guidelines; EOC Capability Assessment Checklist; RA 10121<br>Read with: Chapter 3 (contingency plans); Chapter 4 (protocols); Chapter 7 (SOP 7-04); Chapter 8 (partners) |
@@ -9567,7 +9568,7 @@ Policy, roles and criteria: Chapter 9.
 <!-- table sop-9-04-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 9-04. MODE template WF-SOP9-04 |
+| 1. Identifier | SOP 9-04. MODE template: WF-SOP9-04 |
 | 2. Purpose | Reach every barangay each year with clear, accessible preparedness messages, and measure the reach. |
 | 3. Scope | Covers public awareness between events in all 85 barangays. Warnings and public information during events follow Chapter 4. |
 | 4. Authority and References | RA 10121 Sec. 12(c); RA 11106; RA 7277 as amended; RA 10639<br>Read with: Chapter 3 (hazard maps); Chapter 4 (warnings); SOP 9-05 |
@@ -9597,7 +9598,7 @@ Policy, roles and criteria: Chapter 9.
 <!-- table sop-9-05-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 9-05. MODE template WF-SOP9-05 |
+| 1. Identifier | SOP 9-05. MODE template: WF-SOP9-05 |
 | 2. Purpose | Have a designated public information officer and an approved plan for consistent, accurate and inclusive public communication, including rumour management. |
 | 3. Scope | Covers the designation, the plan, its yearly test and its review. It does not cover the issue of warnings and notices during events (Chapter 4). |
 | 4. Authority and References | RA 10121; RA 11106; RA 10173<br>Read with: Chapter 4 (event-time communication); SOP 9-04 |
@@ -9627,7 +9628,7 @@ Policy, roles and criteria: Chapter 9.
 <!-- table sop-9-06-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 9-06. MODE template WF-SOP9-06 |
+| 1. Identifier | SOP 9-06. MODE template: WF-SOP9-06 |
 | 2. Purpose | Know each year how well each of the 85 BDRRMCs functions, and support the weakest first. |
 | 3. Scope | Covers all 85 BDRRMCs, including their BHERTs and the 12-hour welfare check. It does not cover the review of barangay DRRM plans (Chapter 3), and it does not direct barangay decisions. |
 | 4. Authority and References | RA 10121; DILG MC No. 2025-035 (Listo si KAP); Ordinance No. 171, s. 2024<br>Read with: Chapter 3 (BDRRMP review, EO 2023-0085); SOPs 9-02, 9-03 |
@@ -9657,7 +9658,7 @@ Policy, roles and criteria: Chapter 9.
 <!-- table sop-9-07-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 9-07. MODE template WF-SOP9-07 |
+| 1. Identifier | SOP 9-07. MODE template: WF-SOP9-07 |
 | 2. Purpose | Keep a trained, insured and accredited volunteer reserve that can be tasked safely through the EOC. |
 | 3. Scope | Covers accredited community disaster volunteers, organised volunteer groups and spontaneous volunteers. It does not cover paid surge staff, whose rules are in Chapter 2. |
 | 4. Authority and References | RA 10121 Sec. 13; RA 9418; Ordinance No. 160, s. 2024; CDRRMC Res. Nos. 03–04, s. 2022 and No. 07, s. 2024; RA 12287 IRR Rule IV Sec. 5<br>Read with: Chapter 2; Chapter 8 (CPR-RIMT MOA); Chapter 4 (tasking); Chapter 7 (SOP 7-09) |
@@ -9688,7 +9689,7 @@ Policy, roles and criteria: Chapter 9.
 <!-- table sop-9-08-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 9-08. MODE template WF-SOP9-08 |
+| 1. Identifier | SOP 9-08. MODE template: WF-SOP9-08 |
 | 2. Purpose | Know whether each evacuation centre meets the standards, and improve centres in priority order. |
 | 3. Scope | Covers all designated evacuation centres, including schools and private alternate centres. It does not cover the running of a centre during an event (Chapter 4). |
 | 4. Authority and References | RA 12076; DSWD standards; NDRRMC Disaster Preparedness Minimum Standards Vol. 2; RA 10821; RA 7277 as amended<br>Read with: Chapter 4 (evacuation); Chapter 6 (funding); Chapter 8 (C2.1) |
@@ -9718,7 +9719,7 @@ Policy, roles and criteria: Chapter 9.
 <!-- table sop-9-09-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 9-09. MODE template WF-SOP9-09 |
+| 1. Identifier | SOP 9-09. MODE template: WF-SOP9-09 |
 | 2. Purpose | Hear each year from women, children and youth, older persons, persons with disabilities and other at-risk groups whether they were engaged, and act on what they say. |
 | 3. Scope | Covers engagement in plans, training, drills, messages and evacuation centre improvements. Individual complaints and protection cases follow Chapters 5 and 8. |
 | 4. Authority and References | RA 9710; RA 7277 as amended; RA 9994; RA 10821; RA 8371; RA 12287 IRR Rule IV Sec. 1(a)<br>Read with: SOPs 9-04, 9-08; Chapter 7 (SOP 7-08) |
@@ -9750,7 +9751,7 @@ Policy, roles and criteria: Chapter 10.
 <!-- table sop-10-01-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 10-01. MODE template WF-SOP10-01 |
+| 1. Identifier | SOP 10-01. MODE template: WF-SOP10-01 |
 | 2. Purpose | Check each year that the legal, human, financial, digital and knowledge foundations are in place, and update the resilience roadmap. |
 | 3. Scope | Covers the CDRRMO, the EOC and the instruments, people, budget lines, systems and records that support them. It does not replace the IAT cycle in Chapter 7 or change any instrument owned by another chapter. |
 | 4. Authority and References | RA 10121 Secs. 11–12; JMC 2014-1; Ordinance No. 008, s. 2014 as amended<br>Read with: Chapters 1, 2, 6 and 7; SOP 10-05 |
@@ -9780,7 +9781,7 @@ Policy, roles and criteria: Chapter 10.
 <!-- table sop-10-02-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 10-02. MODE template PR-LEADERSHIP-TRANSITION |
+| 1. Identifier | SOP 10-02. MODE template: PR-LEADERSHIP-TRANSITION |
 | 2. Purpose | Keep DRRM functions continuous through elections, changes of the CDRRMO Head and absences of key officers. |
 | 3. Scope | Covers the CDRRMO Head, unit leads, EOC Manager, duty officers and City focal persons. It does not replace Civil Service rules on appointment and designation. |
 | 4. Authority and References | RA 7160; Civil Service rules on designation; RA 10121 Sec. 12<br>Read with: Chapter 2 (SOP HR-05, SOP HR-06); Chapter 1 (CDRRMC) |
@@ -9810,7 +9811,7 @@ Policy, roles and criteria: Chapter 10.
 <!-- table sop-10-03-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 10-03. MODE template WF-SOP10-03 |
+| 1. Identifier | SOP 10-03. MODE template: WF-SOP10-03 |
 | 2. Purpose | Make sure MODE and the digital systems of the EOC can be recovered and stay secure. |
 | 3. Scope | Covers MODE hosting, backups, restore tests, accounts, EOC connectivity and security incidents. Breaches of personal data follow SOP 7-09. |
 | 4. Authority and References | RA 10173; NPC Circulars No. 2023-06 and No. 16-03; ADR-002, ADR-021, ADR-026<br>Read with: Chapter 7 (SOP 7-09); DEPLOY.md (turnover and backup parts); docs/runbook-backup-restore.md |
@@ -9841,7 +9842,7 @@ Policy, roles and criteria: Chapter 10.
 <!-- table sop-10-04-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 10-04. MODE template WF-SOP10-04 |
+| 1. Identifier | SOP 10-04. MODE template: WF-SOP10-04 |
 | 2. Purpose | Prove once a year that essential DRRM functions continue if the EOC, its power, its network or its people are lost. |
 | 3. Scope | Covers the primary EOC, an alternate EOC where one is designated, and the CDRRMO's essential functions under the PSCP. It does not require the City to have an alternate EOC (Memorandum No. 131, Sec. 9.1.6). |
 | 4. Authority and References | NDRRMC Memorandum No. 131, s. 2018; PSCP Guidebook; EOC Capability Assessment Checklist (OCD, 2017)<br>Read with: Chapter 2 (EOC facility); Chapter 3 (PSCP); Chapter 9 (SOP 9-03); Chapter 7 (SOP 7-04) |
@@ -9871,7 +9872,7 @@ Policy, roles and criteria: Chapter 10.
 <!-- table sop-10-05-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 10-05. MODE template WF-SOP10-05 |
+| 1. Identifier | SOP 10-05. MODE template: WF-SOP10-05 |
 | 2. Purpose | Take part each year with complete, truthful evidence, and turn every gap found into an improvement. |
 | 3. Scope | Covers the Gawad KALASAG Seal for Local DRRM Councils and Offices and the disaster preparedness part of the SGLG. It does not predict or decide the City's rating. |
 | 4. Authority and References | NDRRMC MC No. 03, s. 2025; OCD Memorandum No. 763, s. 2026; RA 11292<br>Read with: Chapter 7 (Vault, CAPA); SOP 10-01 |
@@ -9901,7 +9902,7 @@ Policy, roles and criteria: Chapter 10.
 <!-- table sop-10-06-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 10-06. MODE template WF-SOP10-06 |
+| 1. Identifier | SOP 10-06. MODE template: WF-SOP10-06 |
 | 2. Purpose | Try new ideas safely, evaluate them, and adopt only what works. |
 | 3. Scope | Covers pilots of new tools, methods and financing proposed by staff, partners or peers. It does not authorise operational use of a pilot tool or any spending outside approved budgets. |
 | 4. Authority and References | RA 10121; RA 10173; UNDRR Scorecard<br>Read with: Chapter 7 (SOPs 7-08, 7-09); Chapter 8 (partners) |
@@ -9931,7 +9932,7 @@ Policy, roles and criteria: Chapter 10.
 <!-- table sop-10-07-a w=25,75 sop -->
 | Element | Entry |
 |--|--|
-| 1. Identifier | SOP 10-07. MODE template WF-SOP10-07 |
+| 1. Identifier | SOP 10-07. MODE template: WF-SOP10-07 |
 | 2. Purpose | Leave the City in full control of the Manual and MODE, with no dependence on the developer. |
 | 3. Scope | Covers the Manual, its source files, MODE, its accounts and keys, runbooks and training materials. It applies at the end of the engagement and when the custodian or hosting changes. |
 | 4. Authority and References | Engagement contract; RA 10173; RA 9470; ADR-002<br>Read with: Chapters 1 and 7; SOP 10-03 |
@@ -10009,23 +10010,23 @@ The register lists every procedure of the Manual once: 93 procedures with one ow
 | SOP 4-10 | Geospatial Common Operating Picture | 4 | EOC Planning function (GIS custodian) during activation; Research and Planning Unit in normal operations | WF-GEO-COP | EOC-GIS-REF Reference Check; EOC-GIS-01 Data Inventory; EOC-GIS-02 Data Validation Sheet; EOC-GIS-03 Incident Georeferencing; EOC-GIS-04 Map Product and Dissemination Register; EOC-GIS-06 Evacuation Centre and Route Status |
 | SOP 5-01 | Pre-Disaster Recovery Framework: Preparation, Adoption and Annual Update | 5 | CDRRMO Research and Planning Unit, with the CPDO as technical lead | WF-REC-FRAMEWORK | REC-F01; Annex G (framework outline); Annex G (minimum baseline data) |
 | SOP 5-02 | Damage and Needs Assessment: RDANA to PDNA Decision and PDNA Conduct | 5 | CDRRMO Head as PDNA lead; PDNA coordinator for the designated team | PR-PDNA | REC-F03; RDANA forms (Chapter 4); OCD PDNA templates |
-| SOP 5-03 | Response-to-Recovery Transition and Early Recovery Coordination | 5 | CDRRMO Head, with the EOC Manager handing over and the recovery lead offices receiving | PR-RECOVERY-TRANSITION | ER-F05 (Chapter 4); REC-F02 |
-| SOP 5-04 | Rehabilitation and Recovery Programme: Formulation, Approval and Updating | 5 | CPDO as technical lead, with the CDRRMO as secretariat; Rehabilitation and Recovery Committee [P] | WF-REC-PROGRAM | REC-F04; Annex G (framework outline); Table 5.8 |
-| SOP 5-05 | Build-Back-Better Screening of Recovery Projects | 5 | Proponent office, with the Building Official, the CPDO and Zoning Administrator, the CSWDO and the ENRO as reviewers | PR-BBB-SCREEN | REC-F07 |
-| SOP 5-06 | Psychosocial, Social Protection and Livelihood Referral Pathway | 5 | CSWDO as pathway coordinator, with the CHO, PESO, BPLO, City Agriculture and the housing office | PR-RECOVERY-REFERRAL | REC-F05 (restricted) |
-| SOP 5-07 | Recovery Monitoring, Tracking to Completion and Closeout | 5 | Recovery monitoring unit (CDRRMO Research and Planning Unit with CPDO monitoring staff) [P] | WF-REC-MONITOR | REC-F06; REC-F09; Annex F (REC-F06 fields) |
-| SOP 5-08 | Recovery Communication, Feedback and Grievance Handling | 5 | Communication focal person with the recovery spokesperson; CDRRMO feedback desk | PR-REC-FEEDBACK | REC-F08 |
+| SOP 5-03 | Response-to-Recovery Transition and Early Recovery Coordination | 5 | CDRRMO Head, with the EOC Manager handing over and the recovery lead offices receiving | None yet (proposed: PR-RECOVERY-TRANSITION) | ER-F05 (Chapter 4); REC-F02 |
+| SOP 5-04 | Rehabilitation and Recovery Programme: Formulation, Approval and Updating | 5 | CPDO as technical lead, with the CDRRMO as secretariat; Rehabilitation and Recovery Committee [P] | None yet (proposed: WF-REC-PROGRAM) | REC-F04; Annex G (framework outline); Table 5.8 |
+| SOP 5-05 | Build-Back-Better Screening of Recovery Projects | 5 | Proponent office, with the Building Official, the CPDO and Zoning Administrator, the CSWDO and the ENRO as reviewers | None yet (proposed: PR-BBB-SCREEN) | REC-F07 |
+| SOP 5-06 | Psychosocial, Social Protection and Livelihood Referral Pathway | 5 | CSWDO as pathway coordinator, with the CHO, PESO, BPLO, City Agriculture and the housing office | None yet (proposed: PR-RECOVERY-REFERRAL) | REC-F05 (restricted) |
+| SOP 5-07 | Recovery Monitoring, Tracking to Completion and Closeout | 5 | Recovery monitoring unit (CDRRMO Research and Planning Unit with CPDO monitoring staff) [P] | None yet (proposed: WF-REC-MONITOR) | REC-F06; REC-F09; Annex F (REC-F06 fields) |
+| SOP 5-08 | Recovery Communication, Feedback and Grievance Handling | 5 | Communication focal person with the recovery spokesperson; CDRRMO feedback desk | None yet (proposed: PR-REC-FEEDBACK) | REC-F08 |
 | SOP 6-01 | LDRRMF Computation and LDRRMFIP Formulation, Approval and Adoption | 6 | Research and Planning Unit; City Budget Office for the computation | WF-BUDGET-CYCLE | FIN-F01; FIN-F02 ; GOV-F03 (CDRRMC resolution) |
 | SOP 6-02 | LDRRMF Execution, Utilisation Monitoring, Quarterly Reporting and Disclosure | 6 | Administration and Warning Unit, with the Research and Planning Unit for the report | WF-BUDGET-CYCLE | FIN-F03 |
-| SOP 6-03 | Special Trust Fund Ledger, Ageing and Programming | 6 | City Accountant for the ledger; Research and Planning Unit for programming | WF-SOP6-03, WF-SOP5-03 | FIN-F04 |
+| SOP 6-03 | Special Trust Fund Ledger, Ageing and Programming | 6 | City Accountant for the ledger; Research and Planning Unit for programming | WF-SOP6-03 | FIN-F04 |
 | SOP 6-04 | Quick Response Fund Use Under a State of Calamity | 6 | CDRRMO Head as CDRRMC secretariat; EOC Finance/Administration function during activation | PR-QRF-USE | FIN-F05; FIN-F07 if emergency procurement is used; LOG-F01 for stock replenished |
 | SOP 6-05 | Anticipatory Action Funding and Disbursement Under a State of Imminent Disaster | 6 | CDRRMO Head; EOC Finance/Administration function during activation | PR-AA-FUNDS | FIN-F06; FIN-F07; FIN-F09 (donations); LOG-F01 |
-| SOP 6-06 | Pre-Arranged Supply: Supplier List, Framework Agreements and Standard Specifications | 6 | Administration and Warning Unit, with the CGSO and the BAC Secretariat | WF-SOP6-06, WF-SOP5-06 | FIN-F08; LOG-F03 (commitment entry) |
+| SOP 6-06 | Pre-Arranged Supply: Supplier List, Framework Agreements and Standard Specifications | 6 | Administration and Warning Unit, with the CGSO and the BAC Secretariat | WF-SOP6-06 | FIN-F08; LOG-F03 (commitment entry) |
 | SOP 6-07 | Emergency Procurement (Negotiated Procurement – Emergency Cases) | 6 | EOC Finance/Administration function and the requesting office, with the BAC | PR-EMERGENCY-PROCURE | FIN-F07; EOC-F06 (resource request) |
-| SOP 6-08 | Donations and External Assistance: Receipt, Recording, Custody, Use and Disclosure | 6 | CSWDO for relief goods, CGSO for property and City Treasurer for cash; the CDRRMO coordinates through the EOC | WF-SOP6-08, WF-SOP5-08 | FIN-F09; LOG-F01 |
-| SOP 6-09 | Fund Adequacy Test and Risk Financing, Including Insurance of Public Assets | 6 | Research and Planning Unit, with the City Budget Office, CGSO and CPDO | WF-SOP6-09, WF-SOP5-09 | FIN-F10 |
-| SOP 6-10 | Audit Readiness, COA Observations and Internal Control | 6 | Administration and Warning Unit, with the City Accountant and the Internal Audit Service, where constituted | WF-SOP6-10, WF-SOP5-10 | FIN-F11 |
-| SOP 6-11 | Prepositioned Relief Stocks: Levels, Warehousing, Rotation and Replenishment | 6 | CSWDO for custody of relief goods; CGSO for warehousing and property; Administration and Warning Unit for coordination | WF-SOP6-11 | LOG-F01; LOG-F02; Stock Planning Worksheet (Annex F) |
+| SOP 6-08 | Donations and External Assistance: Receipt, Recording, Custody, Use and Disclosure | 6 | CSWDO for relief goods, CGSO for property and City Treasurer for cash; the CDRRMO coordinates through the EOC | WF-SOP6-08 | FIN-F09; LOG-F01 |
+| SOP 6-09 | Fund Adequacy Test and Risk Financing, Including Insurance of Public Assets | 6 | Research and Planning Unit, with the City Budget Office, CGSO and CPDO | WF-SOP6-09 | FIN-F10 |
+| SOP 6-10 | Audit Readiness, COA Observations and Internal Control | 6 | Administration and Warning Unit, with the City Accountant and the Internal Audit Service, where constituted | WF-SOP6-10 | FIN-F11 |
+| SOP 6-11 | Prepositioned Relief Stocks: Levels, Warehousing, Rotation and Replenishment | 6 | CSWDO for custody of relief goods; CGSO for warehousing and property; Administration and Warning Unit for coordination | None yet (proposed: WF-SOP6-11) | LOG-F01; LOG-F02; Stock Planning Worksheet (Annex F) |
 | SOP 6-12 | DRRM Resource Inventory and Pre-Arranged Commitments | 6 | Administration and Warning Unit as inventory custodian, with the Operations, Training and Field Monitoring Unit for serviceability, the CGSO, BDRRMCs and partners | WF-SOP6-12 | LOG-F03 |
 | SOP 7-01 | LDRRMP Monitoring, Annual Results Report and Review | 7 | Research and Planning Unit (M&E), with the CDRRMP Technical Working Group | WF-SOP7-01 | ME-F01; ME-F02 |
 | SOP 7-02 | Annual Institutional Assessment Cycle (IAT): Planning, Fieldwork and Scoring | 7 | Research and Planning Unit, with designated assessors | None yet | MODE assessment responses and evidence; ME-F05 for gaps |
@@ -10133,7 +10134,7 @@ Table B.1 lists the 36 EOC positions **[P]**: 25 seats a shift at Red and 11 clu
 
 ## B.3 Barangays Served by Each Liaison Desk
 
-Table B.2 lists the 85 barangays by desk. The groups follow the six districts of the City Social Welfare and Development Office **[E]**; their use for the EOC desks is **[P]**. The CDRRMO Head and the CSWDO confirm the list before the desks open.
+Table B.2 lists the 85 barangays by desk. The clusters are the six districts of the City Social Welfare and Development Office, already used as one catchment area each for services, like a service delivery network **[E]**. Seating one EOC desk for each cluster is **[P]**.
 
 **Table B.2**
 
@@ -10149,7 +10150,7 @@ Table B.2 lists the 85 barangays by desk. The groups follow the six districts of
 | D5 | 18 | Alta Vista, Bayog, Cabulihan, Cagbuhangin, Catmon, Concepcion, Don Potenciano Larrazabal, Guintigui-an, Hibunawon, Juaton, Kadaohan, Labrador, Matica-a, Monterico, Nasunogan, Sabang Bao, San Jose, Valencia |
 | D6 | 12 | Bagong Buhay, Barangay East, Barangay North, Barangay South, Barangay West, Cogon Combado, Don Felipe Larrazabal, Donghol, Doña Feliza Z. Mejia, Mahayag, Patag, San Isidro |
 
-*Note.* Source: CSWD district list ("DISTRICT Clusters"), as encoded in the MODE migration of 23 November 2026. Spelling follows the Philippine Standard Geographic Code list held in MODE.
+*Note.* Source: CSWD district list ("DISTRICT Clusters"), as encoded in the MODE migration of 23 November 2026. The basis of the clustering was confirmed by the lead consultant on 28 December 2026. Spelling follows the Philippine Standard Geographic Code list held in MODE.
 
 ## B.4 Staffing Sources and Controls
 
@@ -10610,7 +10611,7 @@ Table E.18 is the sheet for this position.
 | Item | Entry |
 |---|---|
 | Reports To | Situation Unit during activation; Research and Planning Unit in normal operations. [P] |
-| Staffing Source | Proposed barangay cluster coordinators, one desk for each of the six barangay clusters D1 to D6. Pilot in D1 and D3, June to November 2027. [P] |
+| Staffing Source | Proposed barangay cluster coordinators, one desk for each of the six barangay clusters D1 to D6 (CSWD districts). Pilot in D1 and D3, June to November 2027. [P] |
 | On Arrival | Get the list of barangays in the cluster and their contacts and alternates.<br>Test contact with each barangay. The D1 desk must be able to use radio or satellite, because D1 can be cut off.<br>Note the last report received from each barangay. |
 | Each Shift | Confirm that each barangay received and acknowledged warnings and instructions.<br>Collect barangay reports before the internal cut-off. Mark barangays that have not reported.<br>Pass needs and requests to Logistics or the responsible cluster desk.<br>Advise the barangay on procedure and give feedback on requests.<br>Flag isolation, families still in danger areas and gaps in help for persons who need assistance. |
 | Hands Over | Barangays not reached and the channel tried.<br>Reports missing and requests open, by barangay. |
@@ -13344,7 +13345,7 @@ Table L.2 carries the 18 decisions of the City's review tracker.
 | OD-05 | Which EOC establishment EO, activation authority, EOC Manager, IC/IMT appointments and cluster structure will be formally adopted? | City Mayor’s Office | City Legal Office; OCD VIII; CDRRMO | 1; 2; 4 |
 | OD-06 | Which cluster leads and members are formally designated in the actual EOC EO and ICS EO? | CDRRMO Head | OCD VIII; all proposed cluster leads | 4; 8; 9 |
 | OD-07 | Is there a valid Camp Management Committee issuance and CSWDO camp management plan consistent with JMC No. 2, s. 2021? | CSWDO | City Legal Office; CDRRMC | 4; 8; 9 |
-| OD-08 | Is 85 the authoritative barangay count for current operating forms, with a signed crosswalk from legacy 110-barangay plans? | CPDO | City Secretary; DILG City LGOO; CDRRMO | Introduction; 3; 4; 5 |
+| OD-08 | Is 85 the authoritative barangay count for current operating forms, with a signed crosswalk from older plans that use the pre-merger count? | CPDO | City Secretary; DILG City LGOO; CDRRMO | Introduction; 3; 4; 5 |
 | OD-09 | What City fund structure, account controls and budget parameters will support anticipatory action within RA 12287 and pending DBM–COA guidelines? | City Budget Office | Accounting; Treasury; CLO; DBM/COA/OCD validators | 4; 6 |
 | OD-10 | Which RA 12009 / GPPB emergency procurement rules and AA procurement templates apply, supported by certified issuances? | BAC Secretariat | City Legal Office; Budget; Accounting | 6 |
 | OD-11 | Should the City create a Rehabilitation and Recovery Committee or assign the function to the CDRRMP TWG under EO 2022-00020? | CDRRMC | City Legal Office; OCD VIII; DEPDev VIII | 5 |
@@ -13487,37 +13488,36 @@ Table L.4 lists the points found while Draft 2.0 was written.
 | NV-37 | 4 | Whether the request tracker sits with Logistics or Operations; EOC posture during a State of Imminent Disaster | CDRRMO Head; CDRRMC; OCD Region VIII |
 | NV-38 | 4 | Times for input cut-off, briefings and shift change; backup channel between the OpCen and the WASAR site | EOC Manager; CDRRMO Head |
 | NV-39 | 4 | Who is seated to lead Planning and to clear public information at Blue, before the full command staff opens at Red | City Mayor; CDRRMO Head |
-| NV-40 | 4 | List of barangays served by each liaison desk (Annex B) | CDRRMO Head; CSWDO |
-| NV-41 | 5 | IAT v1.7 scores and evidence for A9, A8.7, A10.6, A3.4 and the Part C rows. | CDRRMO; assessment team |
-| NV-42 | 5 | Periods for assigning ER-F05 items and for routing and answering grievances; reporting intervals. | CDRRMC |
-| NV-43 | 5 | Official name of the City environment office: City records use both ENRO and CENRO. | HRMO; Mayor's Office |
-| NV-44 | 6 | Whether stock bought from the AA line for an imminent threat, and not used because the hazard did not occur, is carried as AA-funded stock or moved to the regular stock line. | City Legal Office; OCD VIII; City Accountant |
-| NV-45 | 6 | How AA obligations made before an automatic lifting, and not yet paid, are settled. | City Accountant; City Legal Office |
-| NV-46 | 6 | Status, title, capacity and hazard exposure of the seven planned storage sites. | CGSO; CDRRMO Head |
-| NV-47 | 6 | The one-owner allocation in the table in the chapter, including equipment duties of the Operations, Training and Field Monitoring Unit. | City Mayor; CDRRMO Head |
-| NV-48 | 7 | Check the item numbers of RA 10121 Sec. 12(c) cited in IAT v1.7 for A5.4 and A10.4 against the official text. | City Legal Office |
-| NV-49 | 7 | Confirm ME-F05 as the one CAPA form in place of GOV-F15. | CDRRMO Head |
-| NV-50 | 7 | Confirm the governance performance targets. | CDRRMC |
-| NV-51 | 7 | Decide who approves Manual versions while the City Mayor is Acting Department Head, by written delegation where needed. Designate the Manual custodian. | City Mayor; CDRRMO Head |
-| NV-52 | 7 | Confirm that the City DPO covers DRRM data, supported by a CDRRMO compliance officer. | City Administrator; City DPO |
-| NV-53 | 7 | One entry deadline for corrective actions: SOP 7-05 allows 5 working days, other procedures 5 to 30 days | CDRRMO Head; Research and Planning Unit |
-| NV-54 | 8 | Part C scores and lead offices, including written acceptance by each lead office | Part C lead offices; CDRRMO Head |
-| NV-55 | 8 | Item number of RA 10121 Sec. 12(c) on linkages, cited in IAT v1.7 as item (15) | City Legal Office |
-| NV-56 | 8 | Time within which an unanswered augmentation request is followed up; to be set by the CDRRMO Head for SOPs GOV-06 and 8-03 | CDRRMO Head |
-| NV-57 | 8 | Default deployment period, cost sharing and liability terms for mutual aid; to be set by the parties | City Legal Office; partner LGUs |
-| NV-58 | 8 | Target date of the amending EO on Council seats: Chapter 1 gives December 2026, now due, and Chapter 8 gives first quarter 2027 | City Mayor; CDRRMO |
-| NV-59 | 9 | The split of training work between the two units, and whether an instrument should adopt it | City Mayor; CDRRMO Head |
-| NV-60 | 9 | Support-tier thresholds for BDRRMCs; to be set by the CDRRMC after the first assessment | CDRRMC |
-| NV-61 | 9 | Reach targets per barangay; to be set by the CDRRMO Head in the yearly programme | CDRRMO Head |
-| NV-62 | 9 | Item numbers of RA 10121 Sec. 12(c) cited in IAT v1.7 | City Legal Office |
-| NV-63 | 9 | Minimum age and fitness rules for volunteers; to be set by the CDRRMC under the adopted guidelines | CDRRMC |
-| NV-64 | 9 | Insurance cover for accredited volunteers: policy and proof of purchase | CDRRMO Head; City HRMO |
-| NV-65 | 9 | One set of training forms: keep CAP-F02 and CAP-F03, and retire GOV-F20 | CDRRMO Head; HRMO |
-| NV-66 | 10 | Whether the City will designate an alternate EOC, and the target time for restoring EOC functions | City Mayor; CDRRMO Head |
-| NV-67 | 10 | Recalculation of the IAT headline results after B2.7 was scored not applicable | Lead assessor; CDRRMC |
-| NV-68 | 10 | How the three working units carry the functions and staffing in JMC No. 2014-1 | City Legal Office; HRMO; SP |
-| NV-69 | 10 | Review of the 10-Year Plan by the reviewing authority, and SP accreditation of the CSO members | CDRRMO Head; SP |
-| NV-70 | 10 | City custodian by position, and end date of the engagement for the handover | City Mayor; CDRRMO Head |
+| NV-40 | 5 | IAT v1.7 scores and evidence for A9, A8.7, A10.6, A3.4 and the Part C rows. | CDRRMO; assessment team |
+| NV-41 | 5 | Periods for assigning ER-F05 items and for routing and answering grievances; reporting intervals. | CDRRMC |
+| NV-42 | 5 | Official name of the City environment office: City records use both ENRO and CENRO. | HRMO; Mayor's Office |
+| NV-43 | 6 | Whether stock bought from the AA line for an imminent threat, and not used because the hazard did not occur, is carried as AA-funded stock or moved to the regular stock line. | City Legal Office; OCD VIII; City Accountant |
+| NV-44 | 6 | How AA obligations made before an automatic lifting, and not yet paid, are settled. | City Accountant; City Legal Office |
+| NV-45 | 6 | Status, title, capacity and hazard exposure of the seven planned storage sites. | CGSO; CDRRMO Head |
+| NV-46 | 6 | The one-owner allocation in the table in the chapter, including equipment duties of the Operations, Training and Field Monitoring Unit. | City Mayor; CDRRMO Head |
+| NV-47 | 7 | Check the item numbers of RA 10121 Sec. 12(c) cited in IAT v1.7 for A5.4 and A10.4 against the official text. | City Legal Office |
+| NV-48 | 7 | Confirm ME-F05 as the one CAPA form in place of GOV-F15. | CDRRMO Head |
+| NV-49 | 7 | Confirm the governance performance targets. | CDRRMC |
+| NV-50 | 7 | Decide who approves Manual versions while the City Mayor is Acting Department Head, by written delegation where needed. Designate the Manual custodian. | City Mayor; CDRRMO Head |
+| NV-51 | 7 | Confirm that the City DPO covers DRRM data, supported by a CDRRMO compliance officer. | City Administrator; City DPO |
+| NV-52 | 7 | One entry deadline for corrective actions: SOP 7-05 allows 5 working days, other procedures 5 to 30 days | CDRRMO Head; Research and Planning Unit |
+| NV-53 | 8 | Part C scores and lead offices, including written acceptance by each lead office | Part C lead offices; CDRRMO Head |
+| NV-54 | 8 | Item number of RA 10121 Sec. 12(c) on linkages, cited in IAT v1.7 as item (15) | City Legal Office |
+| NV-55 | 8 | Time within which an unanswered augmentation request is followed up; to be set by the CDRRMO Head for SOPs GOV-06 and 8-03 | CDRRMO Head |
+| NV-56 | 8 | Default deployment period, cost sharing and liability terms for mutual aid; to be set by the parties | City Legal Office; partner LGUs |
+| NV-57 | 8 | Target date of the amending EO on Council seats: Chapter 1 gives December 2026, now due, and Chapter 8 gives first quarter 2027 | City Mayor; CDRRMO |
+| NV-58 | 9 | The split of training work between the two units, and whether an instrument should adopt it | City Mayor; CDRRMO Head |
+| NV-59 | 9 | Support-tier thresholds for BDRRMCs; to be set by the CDRRMC after the first assessment | CDRRMC |
+| NV-60 | 9 | Reach targets per barangay; to be set by the CDRRMO Head in the yearly programme | CDRRMO Head |
+| NV-61 | 9 | Item numbers of RA 10121 Sec. 12(c) cited in IAT v1.7 | City Legal Office |
+| NV-62 | 9 | Minimum age and fitness rules for volunteers; to be set by the CDRRMC under the adopted guidelines | CDRRMC |
+| NV-63 | 9 | Insurance cover for accredited volunteers: policy and proof of purchase | CDRRMO Head; City HRMO |
+| NV-64 | 9 | One set of training forms: keep CAP-F02 and CAP-F03, and retire GOV-F20 | CDRRMO Head; HRMO |
+| NV-65 | 10 | Whether the City will designate an alternate EOC, and the target time for restoring EOC functions | City Mayor; CDRRMO Head |
+| NV-66 | 10 | Recalculation of the IAT headline results after B2.7 was scored not applicable | Lead assessor; CDRRMC |
+| NV-67 | 10 | How the three working units carry the functions and staffing in JMC No. 2014-1 | City Legal Office; HRMO; SP |
+| NV-68 | 10 | Review of the 10-Year Plan by the reviewing authority, and SP accreditation of the CSO members | CDRRMO Head; SP |
+| NV-69 | 10 | City custodian by position, and end date of the engagement for the handover | City Mayor; CDRRMO Head |
 
 # Annex M. Reference Register
 

@@ -299,7 +299,7 @@ A cluster is not automatically part of the EOC. When activated, a needed cluster
 
 ### 1.6.9 Barangays
 
-The barangay acts first. Each BDRRMC takes initial action, reports to the City, relays warnings, identifies households at risk and confirms conditions on the ground [M: RA 10121 Secs. 12 and 15; L: Ordinance No. 008, s. 2014]. The punong barangay leads. The City uses the count of 85 barangays. Older plans that cite 110 predate the merger of barangays and need a crosswalk before use (OD-08). Six barangay clusters (D1 to D6) are proposed as a coordination aid and do not add a level of government [P].
+The barangay acts first. Each BDRRMC takes initial action, reports to the City, relays warnings, identifies households at risk and confirms conditions on the ground [M: RA 10121 Secs. 12 and 15; L: Ordinance No. 008, s. 2014]. The punong barangay leads. The City uses the count of 85 barangays. Older plans that cite 110 predate the merger of barangays and need a crosswalk before use (OD-08). The City groups them in six clusters, D1 to D6, which follow the CSWD districts [E]. The clusters are a coordination aid and do not add a level of government.
 
 ### 1.6.10 Sector Offices and Partners
 

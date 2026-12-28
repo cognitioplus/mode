@@ -84,7 +84,7 @@ export function DocumentPage() {
           {isAuthor && <Button variant="secondary" tip="Write a new draft version of this section. Published versions stay unchanged" icon={FilePen} onClick={startEdit}>New version</Button>}
         </div>} />
       <UnderValidation items={data.validation} what="document" />
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-10">
+      <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-10">
         <article>
           {shown ? (
             <>

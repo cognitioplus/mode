@@ -1,0 +1,70 @@
+-- OPTIONAL. Set aside the 58 Draft 1.0 annexes, forms and SOP 6-GIS-01 that Consolidated Draft 2.0 replaces.
+-- Run by hand after seed parts 43a onward, when the CDRRMO Head agrees. Not part of the automatic load.
+-- The Library then lists them under superseded sections. Their text and versions stay readable.
+-- Approved sections are not touched. To undo: run again with 'superseded' and 'draft' exchanged.
+begin;
+update public.moo_documents set status = 'superseded'
+ where status in ('draft','in_review') and id in (
+  '07c8c36f-3092-5f21-8bb0-5df842023f5c'::uuid /* Annex 1-A */,
+  'eee45c0c-b84d-5f47-ad35-0d4fab001f7c'::uuid /* Annex 1-B */,
+  'ea2a9893-b34d-56d4-b144-106afe26ed06'::uuid /* Annex 1-C */,
+  '2ad29b21-b115-57cb-8bc8-cc638387a41e'::uuid /* Annex 1-F */,
+  '1a2135aa-84f2-5ac2-97ff-f5ba295fcf32'::uuid /* Annex 1-G */,
+  'a0e2909e-16d5-5e0b-b5ca-09486535a866'::uuid /* Annex 1-H */,
+  '698ca834-11a8-591a-9641-5a0f89094bef'::uuid /* Annex 2-A */,
+  'e9a12841-51c7-599e-988d-4fe06e37c718'::uuid /* Annex 2-B */,
+  '728a6ccb-5518-592c-9406-76c7dc998ae2'::uuid /* Annex 2-C */,
+  '28d81dcf-4bf7-51ee-8a3f-ed571ec8d617'::uuid /* Annex 2-D */,
+  '4c27e9a2-75d0-5ab4-8d30-de80e669aab0'::uuid /* Annex 2-E */,
+  '8f35192b-ad03-56b9-904a-60cb2594d593'::uuid /* Annex 2-F */,
+  '9cd3b25d-8b71-5b03-8180-37534b5a11e3'::uuid /* FORM HR-F01 */,
+  'a4cfafbe-4b4c-5421-8684-628260e3bcc9'::uuid /* FORM HR-F02 */,
+  'bd2bda56-0e37-5910-ba8d-2107a7590b33'::uuid /* FORM HR-F03 */,
+  '3fb35d44-6b35-5977-80d1-49a0037adc37'::uuid /* FORM HR-F04 */,
+  '51870f29-6811-5c03-8d0b-1df106573bc8'::uuid /* FORM HR-F05 */,
+  '957e7bed-18fa-529e-b5d8-e38b08b21f65'::uuid /* FORM HR-F06 */,
+  'b6874943-8b79-5a4f-b897-36d98f054ea6'::uuid /* FORM HR-F07 */,
+  '8016a091-d567-5dcd-89a2-19624f79f243'::uuid /* FORM HR-F08 */,
+  '01d89334-45a7-5217-86f7-e28f30184ca1'::uuid /* Annex 2-W */,
+  'b76900a1-d745-5b8a-a3bd-09b1b25792f2'::uuid /* Annex 3-A */,
+  'e0e7eae4-41d7-57cf-a334-3a71d73c4917'::uuid /* Annex 3-B */,
+  '9f3a52ba-ab8e-531a-ad9a-84833f0a6ea5'::uuid /* Annex 3-C */,
+  'e7b3e024-7d39-52cf-a4ee-55550a7c16b8'::uuid /* Annex 3-D */,
+  '90c1dec6-06ac-5832-a1f9-8b356a61d78e'::uuid /* Annex 3-E */,
+  '46a8c9fd-c613-58c1-9879-078061eecd35'::uuid /* Annex 3-F */,
+  '9408a317-5f2d-5396-bfd1-9eaad44254d6'::uuid /* Annex 3-G */,
+  '84f5dd93-d2d8-5de7-b21a-e2ff7911517c'::uuid /* Annex 3-H */,
+  'ae91e295-4eee-5511-965a-8a53ea3b2b19'::uuid /* Annex 3-I */,
+  '62fd7931-d11e-5a0f-b471-804bba6800ea'::uuid /* Annex 3-J */,
+  '26c123c7-cb03-5d9a-8dce-52900f5e108d'::uuid /* Annex 3-K */,
+  'd323303a-0f9e-5c64-93d6-de5b941aebca'::uuid /* Annex 3-L */,
+  '1e6d98b2-b29d-52c9-9f6d-537cf7b2e265'::uuid /* Annex 3-M */,
+  '3189595e-e334-59f9-829b-ac4fb4757c40'::uuid /* Annex 3-N */,
+  '3a03dcd8-4583-513d-8a37-b0df0d1da45a'::uuid /* Annex 4-A */,
+  '65b84ccd-4200-5e2b-8ada-e6d670cbc855'::uuid /* Annex 4-B */,
+  '35d5f0ee-1c6a-52de-adec-5234a23a0022'::uuid /* Annex 4-C */,
+  '4a1db36a-0364-55dc-a164-3a87bbc73f09'::uuid /* Annex 4-D */,
+  '5dd059f9-29d7-5059-a659-a11a61bed766'::uuid /* Annex 6-A */,
+  '70916b63-9696-5ef7-b223-aea1ac114527'::uuid /* Annex 6-B */,
+  '5158987f-c383-5e1b-9579-4e44f391eac2'::uuid /* Annex 6-C */,
+  '041b6980-a73c-572a-abd6-65df749fb4f9'::uuid /* Annex 6-D */,
+  'a77a3f29-f160-5f96-ac25-e8bbb357e6e8'::uuid /* Annex 5-A */,
+  '4e4e65a0-6865-52e2-a314-05fab33c5395'::uuid /* Annex 5-B */,
+  '4744143d-bf31-58ae-a850-aa662ce66fd7'::uuid /* Annex 5-C */,
+  '331670a4-51ad-58d6-b959-6e99b51b8d48'::uuid /* Annex 5-D */,
+  '497fd21a-3aee-5932-9466-f989cdd0d8b6'::uuid /* Annex 5-E */,
+  'dc1c4086-d8bb-592d-b44e-2cbe3f900597'::uuid /* Annex 7-A */,
+  '7d4d0440-bc6c-5e93-94dc-62c804432e55'::uuid /* Annex 7-B */,
+  'b81dbeb4-0ca3-5539-ad44-fbd6fe409922'::uuid /* Annex 7-C */,
+  'e61be13d-6512-5352-9b3b-5b8178fee3cc'::uuid /* Annex 7-D */,
+  'b83a91de-80b0-53ca-b792-f9e4baf07a63'::uuid /* Annex 7-E */,
+  '19accd5e-3619-5fb2-8a61-2e9ad4691fdf'::uuid /* Annex 8-A */,
+  '56d898cb-21cb-5848-9051-be21ae734dc6'::uuid /* Annex 8-B */,
+  '8611a789-4246-5172-90b9-a283ff80c42f'::uuid /* Annex 8-C */,
+  'c01c2a2c-ad39-5d76-8c53-cd7de830f341'::uuid /* Annex 8-D */,
+  'd47f0498-4189-5772-9e6c-fecd708e1cbc'::uuid /* SOP 6-GIS-01 */
+);
+-- The Geo-COP checklist opens from SOP 4-10 instead of the section set aside.
+update public.protocol_templates set document_id = 'd18cd8e0-48ba-5a11-a9a7-3cda64f90f63'
+ where document_id = 'd47f0498-4189-5772-9e6c-fecd708e1cbc';
+commit;

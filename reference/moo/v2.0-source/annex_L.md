@@ -33,7 +33,7 @@ The validation workshop took place on 10 and 11 December 2026. Signed results we
 | OD-05 | Which EOC establishment EO, activation authority, EOC Manager, IC/IMT appointments and cluster structure will be formally adopted? | City Mayor’s Office | City Legal Office; OCD VIII; CDRRMO | 1; 2; 4 |
 | OD-06 | Which cluster leads and members are formally designated in the actual EOC EO and ICS EO? | CDRRMO Head | OCD VIII; all proposed cluster leads | 4; 8; 9 |
 | OD-07 | Is there a valid Camp Management Committee issuance and CSWDO camp management plan consistent with JMC No. 2, s. 2021? | CSWDO | City Legal Office; CDRRMC | 4; 8; 9 |
-| OD-08 | Is 85 the authoritative barangay count for current operating forms, with a signed crosswalk from legacy 110-barangay plans? | CPDO | City Secretary; DILG City LGOO; CDRRMO | Introduction; 3; 4; 5 |
+| OD-08 | Is 85 the authoritative barangay count for current operating forms, with a signed crosswalk from older plans that use the pre-merger count? | CPDO | City Secretary; DILG City LGOO; CDRRMO | Introduction; 3; 4; 5 |
 | OD-09 | What City fund structure, account controls and budget parameters will support anticipatory action within RA 12287 and pending DBM–COA guidelines? | City Budget Office | Accounting; Treasury; CLO; DBM/COA/OCD validators | 4; 6 |
 | OD-10 | Which RA 12009 / GPPB emergency procurement rules and AA procurement templates apply, supported by certified issuances? | BAC Secretariat | City Legal Office; Budget; Accounting | 6 |
 | OD-11 | Should the City create a Rehabilitation and Recovery Committee or assign the function to the CDRRMP TWG under EO 2022-00020? | CDRRMC | City Legal Office; OCD VIII; DEPDev VIII | 5 |
@@ -170,34 +170,33 @@ The validation workshop took place on 10 and 11 December 2026. Signed results we
 | NV-37 | 4 | Whether the request tracker sits with Logistics or Operations; EOC posture during a State of Imminent Disaster | CDRRMO Head; CDRRMC; OCD Region VIII |
 | NV-38 | 4 | Times for input cut-off, briefings and shift change; backup channel between the OpCen and the WASAR site | EOC Manager; CDRRMO Head |
 | NV-39 | 4 | Who is seated to lead Planning and to clear public information at Blue, before the full command staff opens at Red | City Mayor; CDRRMO Head |
-| NV-40 | 4 | List of barangays served by each liaison desk (Annex B) | CDRRMO Head; CSWDO |
-| NV-41 | 5 | IAT v1.7 scores and evidence for A9, A8.7, A10.6, A3.4 and the Part C rows. | CDRRMO; assessment team |
-| NV-42 | 5 | Periods for assigning ER-F05 items and for routing and answering grievances; reporting intervals. | CDRRMC |
-| NV-43 | 5 | Official name of the City environment office: City records use both ENRO and CENRO. | HRMO; Mayor's Office |
-| NV-44 | 6 | Whether stock bought from the AA line for an imminent threat, and not used because the hazard did not occur, is carried as AA-funded stock or moved to the regular stock line. | City Legal Office; OCD VIII; City Accountant |
-| NV-45 | 6 | How AA obligations made before an automatic lifting, and not yet paid, are settled. | City Accountant; City Legal Office |
-| NV-46 | 6 | Status, title, capacity and hazard exposure of the seven planned storage sites. | CGSO; CDRRMO Head |
-| NV-47 | 6 | The one-owner allocation in the table in the chapter, including equipment duties of the Operations, Training and Field Monitoring Unit. | City Mayor; CDRRMO Head |
-| NV-48 | 7 | Check the item numbers of RA 10121 Sec. 12(c) cited in IAT v1.7 for A5.4 and A10.4 against the official text. | City Legal Office |
-| NV-49 | 7 | Confirm ME-F05 as the one CAPA form in place of GOV-F15. | CDRRMO Head |
-| NV-50 | 7 | Confirm the governance performance targets. | CDRRMC |
-| NV-51 | 7 | Decide who approves Manual versions while the City Mayor is Acting Department Head, by written delegation where needed. Designate the Manual custodian. | City Mayor; CDRRMO Head |
-| NV-52 | 7 | Confirm that the City DPO covers DRRM data, supported by a CDRRMO compliance officer. | City Administrator; City DPO |
-| NV-53 | 7 | One entry deadline for corrective actions: SOP 7-05 allows 5 working days, other procedures 5 to 30 days | CDRRMO Head; Research and Planning Unit |
-| NV-54 | 8 | Part C scores and lead offices, including written acceptance by each lead office | Part C lead offices; CDRRMO Head |
-| NV-55 | 8 | Item number of RA 10121 Sec. 12(c) on linkages, cited in IAT v1.7 as item (15) | City Legal Office |
-| NV-56 | 8 | Time within which an unanswered augmentation request is followed up; to be set by the CDRRMO Head for SOPs GOV-06 and 8-03 | CDRRMO Head |
-| NV-57 | 8 | Default deployment period, cost sharing and liability terms for mutual aid; to be set by the parties | City Legal Office; partner LGUs |
-| NV-58 | 8 | Target date of the amending EO on Council seats: Chapter 1 gives December 2026, now due, and Chapter 8 gives first quarter 2027 | City Mayor; CDRRMO |
-| NV-59 | 9 | The split of training work between the two units, and whether an instrument should adopt it | City Mayor; CDRRMO Head |
-| NV-60 | 9 | Support-tier thresholds for BDRRMCs; to be set by the CDRRMC after the first assessment | CDRRMC |
-| NV-61 | 9 | Reach targets per barangay; to be set by the CDRRMO Head in the yearly programme | CDRRMO Head |
-| NV-62 | 9 | Item numbers of RA 10121 Sec. 12(c) cited in IAT v1.7 | City Legal Office |
-| NV-63 | 9 | Minimum age and fitness rules for volunteers; to be set by the CDRRMC under the adopted guidelines | CDRRMC |
-| NV-64 | 9 | Insurance cover for accredited volunteers: policy and proof of purchase | CDRRMO Head; City HRMO |
-| NV-65 | 9 | One set of training forms: keep CAP-F02 and CAP-F03, and retire GOV-F20 | CDRRMO Head; HRMO |
-| NV-66 | 10 | Whether the City will designate an alternate EOC, and the target time for restoring EOC functions | City Mayor; CDRRMO Head |
-| NV-67 | 10 | Recalculation of the IAT headline results after B2.7 was scored not applicable | Lead assessor; CDRRMC |
-| NV-68 | 10 | How the three working units carry the functions and staffing in JMC No. 2014-1 | City Legal Office; HRMO; SP |
-| NV-69 | 10 | Review of the 10-Year Plan by the reviewing authority, and SP accreditation of the CSO members | CDRRMO Head; SP |
-| NV-70 | 10 | City custodian by position, and end date of the engagement for the handover | City Mayor; CDRRMO Head |
+| NV-40 | 5 | IAT v1.7 scores and evidence for A9, A8.7, A10.6, A3.4 and the Part C rows. | CDRRMO; assessment team |
+| NV-41 | 5 | Periods for assigning ER-F05 items and for routing and answering grievances; reporting intervals. | CDRRMC |
+| NV-42 | 5 | Official name of the City environment office: City records use both ENRO and CENRO. | HRMO; Mayor's Office |
+| NV-43 | 6 | Whether stock bought from the AA line for an imminent threat, and not used because the hazard did not occur, is carried as AA-funded stock or moved to the regular stock line. | City Legal Office; OCD VIII; City Accountant |
+| NV-44 | 6 | How AA obligations made before an automatic lifting, and not yet paid, are settled. | City Accountant; City Legal Office |
+| NV-45 | 6 | Status, title, capacity and hazard exposure of the seven planned storage sites. | CGSO; CDRRMO Head |
+| NV-46 | 6 | The one-owner allocation in the table in the chapter, including equipment duties of the Operations, Training and Field Monitoring Unit. | City Mayor; CDRRMO Head |
+| NV-47 | 7 | Check the item numbers of RA 10121 Sec. 12(c) cited in IAT v1.7 for A5.4 and A10.4 against the official text. | City Legal Office |
+| NV-48 | 7 | Confirm ME-F05 as the one CAPA form in place of GOV-F15. | CDRRMO Head |
+| NV-49 | 7 | Confirm the governance performance targets. | CDRRMC |
+| NV-50 | 7 | Decide who approves Manual versions while the City Mayor is Acting Department Head, by written delegation where needed. Designate the Manual custodian. | City Mayor; CDRRMO Head |
+| NV-51 | 7 | Confirm that the City DPO covers DRRM data, supported by a CDRRMO compliance officer. | City Administrator; City DPO |
+| NV-52 | 7 | One entry deadline for corrective actions: SOP 7-05 allows 5 working days, other procedures 5 to 30 days | CDRRMO Head; Research and Planning Unit |
+| NV-53 | 8 | Part C scores and lead offices, including written acceptance by each lead office | Part C lead offices; CDRRMO Head |
+| NV-54 | 8 | Item number of RA 10121 Sec. 12(c) on linkages, cited in IAT v1.7 as item (15) | City Legal Office |
+| NV-55 | 8 | Time within which an unanswered augmentation request is followed up; to be set by the CDRRMO Head for SOPs GOV-06 and 8-03 | CDRRMO Head |
+| NV-56 | 8 | Default deployment period, cost sharing and liability terms for mutual aid; to be set by the parties | City Legal Office; partner LGUs |
+| NV-57 | 8 | Target date of the amending EO on Council seats: Chapter 1 gives December 2026, now due, and Chapter 8 gives first quarter 2027 | City Mayor; CDRRMO |
+| NV-58 | 9 | The split of training work between the two units, and whether an instrument should adopt it | City Mayor; CDRRMO Head |
+| NV-59 | 9 | Support-tier thresholds for BDRRMCs; to be set by the CDRRMC after the first assessment | CDRRMC |
+| NV-60 | 9 | Reach targets per barangay; to be set by the CDRRMO Head in the yearly programme | CDRRMO Head |
+| NV-61 | 9 | Item numbers of RA 10121 Sec. 12(c) cited in IAT v1.7 | City Legal Office |
+| NV-62 | 9 | Minimum age and fitness rules for volunteers; to be set by the CDRRMC under the adopted guidelines | CDRRMC |
+| NV-63 | 9 | Insurance cover for accredited volunteers: policy and proof of purchase | CDRRMO Head; City HRMO |
+| NV-64 | 9 | One set of training forms: keep CAP-F02 and CAP-F03, and retire GOV-F20 | CDRRMO Head; HRMO |
+| NV-65 | 10 | Whether the City will designate an alternate EOC, and the target time for restoring EOC functions | City Mayor; CDRRMO Head |
+| NV-66 | 10 | Recalculation of the IAT headline results after B2.7 was scored not applicable | Lead assessor; CDRRMC |
+| NV-67 | 10 | How the three working units carry the functions and staffing in JMC No. 2014-1 | City Legal Office; HRMO; SP |
+| NV-68 | 10 | Review of the 10-Year Plan by the reviewing authority, and SP accreditation of the CSO members | CDRRMO Head; SP |
+| NV-69 | 10 | City custodian by position, and end date of the engagement for the handover | City Mayor; CDRRMO Head |

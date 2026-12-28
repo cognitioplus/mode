@@ -1,10 +1,10 @@
-// 1.31.0: Consolidated Draft 1.0 and the runnable Chapter 9 and 10 templates (scripts/generate_seed.py).
-import { statSync } from 'node:fs';
+// 1.38.0: Consolidated Draft 2.0 (scripts/library_manual_v2.py). 1.31.0: the runnable Chapter 9 and 10 templates (scripts/generate_seed.py).
+import { existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import ref from './reference.json';
 
-type Doc = { id: string; code: string; chapter_no: number | null; kind: string };
+type Doc = { id: string; parent_id: string | null; code: string; chapter_no: number | null; kind: string };
 type Ver = { document_id: string; label: string; body_md: string };
 type Tpl = { id: string; code: string; category: string; document_id: string; status: string };
 type Step = { template_id: string; form_code: string };
@@ -14,7 +14,7 @@ const tpls = ref.protocol_templates as Tpl[];
 const steps = ref.protocol_steps as Step[];
 const forms = new Set((ref.form_templates as { code: string }[]).map((f) => f.code));
 
-describe('Consolidated Draft 1.0 in the offline bundle', () => {
+describe('Consolidated Draft 2.0 in the offline bundle', () => {
   it('keeps one (the newest) version per document, so the bundle stays under the 4 MB precache limit', () => {
     const per = new Map<string, number>();
     for (const v of versions) per.set(v.document_id, (per.get(v.document_id) ?? 0) + 1);
@@ -26,10 +26,26 @@ describe('Consolidated Draft 1.0 in the offline bundle', () => {
       const d = docs.find((x) => x.code === `Chapter ${n}`);
       expect(d, `Chapter ${n}`).toBeTruthy();
       const v = versions.find((x) => x.document_id === d!.id)!;
-      expect(v.label).toBe(n <= 2 ? 'v1.3 working draft' : 'Consolidated Draft 1.0'); // Chapters 1 and 2 have newer drafts
+      expect(v.label).toBe('Consolidated Draft 2.0');
       expect(v.body_md.startsWith(`# Chapter ${n}. `)).toBe(true);
     }
-    expect(docs.some((d) => d.code === 'Annex A')).toBe(true);
+  });
+  it('has every SOP and Annexes A to O as sections of their own, under a section that exists', () => {
+    const v2 = new Set(versions.filter((v) => v.label === 'Consolidated Draft 2.0').map((v) => v.document_id));
+    const sops = docs.filter((d) => d.kind === 'sop' && v2.has(d.id));
+    expect(sops).toHaveLength(93);
+    expect(sops.every((d) => d.chapter_no != null && docs.find((c) => c.id === d.parent_id)?.code === `Chapter ${d.chapter_no}`)).toBe(true);
+    for (const c of 'ABCDEFGHIJKLMNO') expect(v2.has(docs.find((d) => d.code === `Annex ${c}`)!.id), `Annex ${c}`).toBe(true);
+    expect(new Set(docs.map((d) => d.code)).size).toBe(docs.length);
+  });
+  it('links only to Library sections and figures that exist', () => {
+    const ids = new Set(docs.map((d) => d.id));
+    for (const v of versions.filter((x) => x.label === 'Consolidated Draft 2.0')) {
+      for (const m of v.body_md.matchAll(/\/library\/doc\/([0-9a-f-]{36})/g)) expect(ids.has(m[1]!)).toBe(true);
+      for (const m of v.body_md.matchAll(/\]\((\/library\/[\w-]+\/[\w.-]+)\)/g)) {
+        if (!m[1]!.startsWith('/library/doc/')) expect(existsSync(join(__dirname, '../../public', m[1]!)), m[1]).toBe(true);
+      }
+    }
   });
 });
 

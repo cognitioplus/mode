@@ -6,7 +6,7 @@ import type reference from '@/data/reference.json';
 import { db, getMeta, setMeta } from './db';
 import { DEFAULT_AA_PARAMS } from '@/domain/aa';
 
-export const REFERENCE_VERSION = 'iat-1.7/2026-12-27-wash-cluster';
+export const REFERENCE_VERSION = 'iat-1.7/2026-12-28-manual-draft-2';
 
 type Ref = typeof reference;
 
