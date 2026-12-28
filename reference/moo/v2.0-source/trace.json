@@ -1,0 +1,2389 @@
+[
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Document Control (Tables FM.1–FM.3)",
+  "new": "Front matter page; I.10",
+  "action": "moved",
+  "note": "Tables belong to the front matter pages outside this file; approval route and review cycle kept; personal names left to Chapter 2."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Abbreviations",
+  "new": "Front matter page",
+  "action": "moved",
+  "note": "Not part of this file; the list stays in the front matter."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Glossary of Terms",
+  "new": "Front matter page",
+  "action": "moved",
+  "note": "Not part of this file; entries on units and the EOC need the new structure."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "How to Use This Manual",
+  "new": "I.8",
+  "action": "updated",
+  "note": "Replaced by a table by role."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Quality Management Approach (Figures FM.1, FM.2; Table FM.4)",
+  "new": "I.6",
+  "action": "condensed",
+  "note": "One passage on systems thinking and quality; the two diagrams are not used."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Standard Anatomy of a Standard Operating Procedure (Table FM.5)",
+  "new": "I.9; SOP Compendium",
+  "action": "condensed",
+  "note": "SOP elements listed in one line; the Compendium shows them."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Executive Summary 1. Strategic Context and Institutional Transformation",
+  "new": "Executive Summary",
+  "action": "condensed",
+  "note": "Purpose and coverage kept."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Executive Summary 1.1 Institutional Assessment and Diagnostic Baseline",
+  "new": "Executive Summary; I.5.3",
+  "action": "condensed",
+  "note": "All index values kept."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Executive Summary 1.2 Systems Diagnosis and Institutional Leverage Points",
+  "new": "I.5.3",
+  "action": "condensed",
+  "note": "Three patterns kept."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Executive Summary 2. Scope, Architecture, and Institutional Contributions",
+  "new": "I.4",
+  "action": "merged",
+  "note": "One chapter table and the new map; Figure ES.2 not used."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Executive Summary 3. Strategic Priorities and Actionable Institutional Improvements",
+  "new": "Executive Summary",
+  "action": "condensed",
+  "note": "First priorities kept; full lists are in the chapters' implementation priorities. Illustrative anticipatory-action amounts belong to Chapter 6."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Executive Summary 4. Governance Accountability and Responsibility Assignment",
+  "new": "I.7; chapter RACI tables",
+  "action": "condensed",
+  "note": "RACI limit kept."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Executive Summary 5. Implementation Roadmap and Institutionalisation",
+  "new": "Executive Summary",
+  "action": "updated",
+  "note": "Three phases kept; alternate EOC action became a test of EOC continuity."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Executive Summary 6. Expected Institutional Outcomes and Strategic Value",
+  "new": "Executive Summary",
+  "action": "condensed",
+  "note": "One closing paragraph."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Executive Summary 7. Conclusion and Call to Institutional Action",
+  "new": "Executive Summary",
+  "action": "condensed",
+  "note": "Replaced by the decisions the City must take first."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "Document Status and Legal Qualification",
+  "new": "Executive Summary; I.1",
+  "action": "condensed",
+  "note": "Draft status kept."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "1. Purpose and Application of the Manual",
+  "new": "I.1",
+  "action": "condensed",
+  "note": "Three rules kept."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "2. Ormoc City and Its Disaster Risk Context",
+  "new": "I.2",
+  "action": "condensed",
+  "note": "Hazards and events placed in a table."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "3. Legal and Policy Basis",
+  "new": "I.3",
+  "action": "updated",
+  "note": "Anchors tabled with status labels; Memorandum No. 131 added."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "4. Structure and Organisation of the Manual",
+  "new": "I.4",
+  "action": "updated",
+  "note": "Chapters grouped in four; SOP Compendium added."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "5. Assessment Method and Evidence Framework",
+  "new": "I.5",
+  "action": "condensed",
+  "note": "Structure, scores, bands and evidence rules kept."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "6. Design Principles",
+  "new": "I.6",
+  "action": "condensed",
+  "note": "Five principles kept."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "7. Systems Thinking, Quality Management and Coherence",
+  "new": "I.6",
+  "action": "condensed",
+  "note": "One passage."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "8. Institutional Invariants and Authority Boundaries",
+  "new": "I.7",
+  "action": "updated",
+  "note": "Placed in a table; co-location, clusters, status of the Office and family rules added."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "9. Review, Validation and Institutional Decision-Making",
+  "new": "I.10",
+  "action": "condensed",
+  "note": "Roles and closure rules kept."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "10. The Manual and the MODE Platform",
+  "new": "I.11; Chapter 10",
+  "action": "condensed",
+  "note": "Limits, access and custody kept; turnover list is in Chapter 10."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "11. Behavioural Design and Stakeholder Action: Applying the B = MAP Framework",
+  "new": "I.12",
+  "action": "condensed",
+  "note": "Held to 80 words."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "12. Document Conventions and Instructions for Use",
+  "new": "I.9; I.8",
+  "action": "updated",
+  "note": "Status labels M, L, E and P added."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "13. National Issuances, Regulatory Updates and Change Control",
+  "new": "I.10",
+  "action": "merged",
+  "note": "Joined with review."
+ },
+ {
+  "chapter": "Front Matter and Introduction",
+  "old": "References and Source Notes",
+  "new": "Annex M; front_refs.json",
+  "action": "moved",
+  "note": "One reference register."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "1. Introduction (1.1–1.4)",
+  "new": "1.5; 1.15",
+  "action": "condensed",
+  "note": "One findings table replaces the narrative; fund detail belongs to Chapter 6 and unit commitments to Chapter 2."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "2. Purpose",
+  "new": "1.1",
+  "action": "condensed",
+  "note": "Eight aims reduced to a statement of use."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "3. Scope and Application",
+  "new": "1.1",
+  "action": "condensed",
+  "note": "Actors in one paragraph; operating conditions kept as a table; limits added from the Introduction."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "4. Legal, Policy and Standards Framework",
+  "new": "1.2; 1.3; 1.4; Annex K",
+  "action": "merged",
+  "note": "National laws and issuances share one table with status and flags; hierarchy moved ahead of it."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "5. Systems-Thinking Framework for DRRM Governance",
+  "new": "1.6; 1.8; Introduction",
+  "action": "condensed",
+  "note": "Office–EOC comparison and interface owners kept; theory left to the Introduction."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "6. Governance Structure and Institutional Mandates",
+  "new": "1.6; 1.7; Chapter 2; Chapter 4",
+  "action": "updated",
+  "note": "Three-unit arrangement and Memorandum No. 131 rules applied; EOC levels and modules moved to Chapter 4."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "7. Institutional Governance Processes and Workflows",
+  "new": "1.8; 1.9; 1.10; SOP Compendium",
+  "action": "moved",
+  "note": "Policy stays; workflow steps go to SOP GOV-01 to GOV-06 and SOP 7-05."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "8. Responsibility Assignment and RACI Framework",
+  "new": "1.7; 1.8.2; 1.10.3; 1.13",
+  "action": "merged",
+  "note": "One RACI table with a legal decision-maker column; interface RACI joined with the owner table."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "9. Total Quality Management and Institutional Performance",
+  "new": "1.10.4; 1.14; Introduction; Chapter 7",
+  "action": "condensed",
+  "note": "Theory removed; measures, register fields and closure rule kept."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "10. Alignment With the MCR2030 Ten Essentials",
+  "new": "1.12",
+  "action": "condensed",
+  "note": "One compact table."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "11. Institutional Improvement Priorities Arising From the Assessment",
+  "new": "1.15",
+  "action": "kept",
+  "note": "All actions, leads and targets kept; phases reduced to one paragraph."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "12. Required SOPs, Forms and Institutional Records",
+  "new": "1.10; Annex F; SOP Compendium",
+  "action": "updated",
+  "note": "GOV-09 merged into SOP 7-01 and GOV-10 into SOP 7-05; blanks listed as values to be set."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "13. Governance Controls, Documentation and Records Management",
+  "new": "1.11",
+  "action": "condensed",
+  "note": "Document, records and data protection rules kept."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "14. Implementation, Review and Institutional Assurance",
+  "new": "1.11.1; 1.14",
+  "action": "condensed",
+  "note": "Review schedule and three tests kept."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "15. Technical Validation Notes and Outstanding Decisions",
+  "new": "1.16; Annex L",
+  "action": "updated",
+  "note": "VR and OD numbers added; new points added."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "16. Relationship With the Succeeding Chapters",
+  "new": "Front matter; chapter glance table",
+  "action": "removed",
+  "note": "The chapter map is held once in the front matter."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "17. Concluding Notes",
+  "new": "None",
+  "action": "removed",
+  "note": "Summary text with no rule."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "References",
+  "new": "Annex M",
+  "action": "moved",
+  "note": "Handled through ch1_refs.json."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Institutional Implementation Package",
+  "new": "None",
+  "action": "removed",
+  "note": "Project packaging text."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Annex Register and Cross-Reference Guide",
+  "new": "Annexes list in front matter",
+  "action": "removed",
+  "note": "Replaced by the new annex letters."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Annex 1-A Proposed CDRRMO Institutionalisation Ordinance",
+  "new": "Annex I",
+  "action": "moved",
+  "note": "Still to be recast as an amendment of Ordinance No. 008, s. 2014."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Annex 1-B Proposed CDRRMC Reconstitution Executive Order",
+  "new": "Annex I",
+  "action": "moved",
+  "note": "Declaration and instrument templates sit together."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Annex 1-C Proposed EOC Establishment Executive Order",
+  "new": "Annex I",
+  "action": "moved",
+  "note": "Its Level 0–3 scale conflicts with White, Blue and Red and needs correction there."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Annex 1-D SOP GOV-04",
+  "new": "SOP Compendium; Annex I; 1.9.2",
+  "action": "moved",
+  "note": "Policy rules kept in the chapter; steps in SOP GOV-04."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Annex 1-E SOP GOV-05",
+  "new": "SOP Compendium; Annex I; 1.9.3",
+  "action": "moved",
+  "note": "Policy rules kept in the chapter; steps in SOP GOV-05."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Annex 1-F Master RACI and Institutional Interface Matrix",
+  "new": "1.8.2; 1.13; Annex A; Annex B",
+  "action": "merged",
+  "note": "Checked against the chapter RACI; double A/R entries resolved."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Annex 1-G Governance Forms",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Codes GOV-F01 to GOV-F20 unchanged."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Annex 1-H Implementation Roadmap",
+  "new": "1.15",
+  "action": "merged",
+  "note": "Chapter priorities follow the IAT Action Plan; the 30/60/90/120-day plan is superseded."
+ },
+ {
+  "chapter": "Chapter 1",
+  "old": "Annex 1-I. Register of Local DRRM Issuances",
+  "new": "Annex K",
+  "action": "moved",
+  "note": "All 121 entries kept; counts, gaps and filing errors added."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "1. Introduction and Rationale",
+  "new": "2.1.1",
+  "action": "condensed",
+  "note": "Generic theory and assessment narration cut; the five broken or repeated objectives restated as clean aims."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "(2. Objectives, heading lost in v1.3; broken items 8 and 9)",
+  "new": "2.1.1",
+  "action": "updated",
+  "note": "Stray IAT priority formula had been pasted into objective 8; rewritten."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "3. Scope and Application",
+  "new": "2.1.2",
+  "action": "condensed",
+  "note": "Limits kept; actor table replaced by the unit mandates and the RACI."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "4. Legal, Policy and Administrative Framework",
+  "new": "2.2",
+  "action": "updated",
+  "note": "Ordinance No. 008, s. 2014, RA 12287 IRR, RA 11058 and Memorandum No. 131 added with standing tags."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "5. Organisational Design Principles",
+  "new": "2.3.3, 2.7.1, 2.9.3 and 2.13",
+  "action": "merged",
+  "note": "Each principle now sits with the rule that applies it."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "6. CDRRMO Organisational Structure and Functional Architecture",
+  "new": "2.3, 2.4.5 and 2.6",
+  "action": "updated",
+  "note": "Follows the Agreed Understanding; names moved to one register; ordinance contents added."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "7. Functional Mandates and Unit-Level Responsibilities",
+  "new": "2.4",
+  "action": "condensed",
+  "note": "One mandate table per unit with functions, outputs, limits and interfaces."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "8. Staffing Establishment, Plantilla and Workforce Planning",
+  "new": "2.7",
+  "action": "updated",
+  "note": "Staff counts, OpCen calculation and gap findings recovered from the earlier text."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "9. Position Descriptions, Authority and Accountability",
+  "new": "2.8",
+  "action": "condensed",
+  "note": "Minimum contents and delegation rules kept."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "10. EOC Staffing Interface and Operational Augmentation",
+  "new": "2.9 and 2.10",
+  "action": "updated",
+  "note": "25 seats itemised; depth rule added; all eight coordinator conditions kept; tag counts corrected."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "11. Duty Systems, Availability and Continuity of Personnel",
+  "new": "2.11",
+  "action": "condensed",
+  "note": "Handover contents taken in from the old duty handover checklist."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "12. Competency Development and Professionalisation",
+  "new": "2.12",
+  "action": "condensed",
+  "note": "Seven groups kept; training split between two units under one plan."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "13. Personnel Welfare, Occupational Safety and Psychosocial Support",
+  "new": "2.13",
+  "action": "condensed",
+  "note": "Controls arranged by stage; insurance findings kept."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "14. Human Resource Administration, Performance and Conduct",
+  "new": "2.14 and 2.15",
+  "action": "condensed",
+  "note": "Volunteers given their own section."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "15. Workforce Governance Workflows",
+  "new": "SOP HR-01, HR-03, HR-04, HR-06 and HR-07",
+  "action": "moved",
+  "note": "Step lists belong in the SOP Compendium."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "16. RACI and Coordination Matrices",
+  "new": "2.16 and 2.17",
+  "action": "merged",
+  "note": "Two overlapping RACI tables and the interface matrix merged; budget-cycle RACI kept."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "17. Performance Standards, Records and Quality Assurance",
+  "new": "2.18",
+  "action": "condensed",
+  "note": "PDCA table removed; measures and records kept."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "18. Priority Institutional Improvement Actions",
+  "new": "2.19",
+  "action": "updated",
+  "note": "Leads changed to current units; past target marked; handover action added."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "19. Required SOPs, Forms and Controlled Records",
+  "new": "2.1.3 and 2.18.1",
+  "action": "merged",
+  "note": "ORG-SOP and ORG-F codes merged into the HR series."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "20. Implementation, Review and Chapter Conclusion",
+  "new": "2.1.2 and 2.18.3",
+  "action": "condensed",
+  "note": "Limits and review rule kept; closing narrative removed."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "21. Integrated Process Architecture and Process Flows",
+  "new": "2.7.5 and SOP HR-01 to HR-08",
+  "action": "moved",
+  "note": "Duplicate flows go to the SOPs; the hold point on new posts is kept."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "22. Standard Operating Procedures and Protocols",
+  "new": "2.1.3 and 2.17",
+  "action": "merged",
+  "note": "SOP register and master RACI combined with their counterparts."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "References",
+  "new": "Annex M",
+  "action": "moved",
+  "note": "One reference register for the Manual."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-A",
+  "new": "Annex F (HR-F02)",
+  "action": "merged",
+  "note": "Position description template."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-B",
+  "new": "Annex F (HR-F01)",
+  "action": "merged",
+  "note": "Workforce matrix."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-C",
+  "new": "Annex F (HR-F03)",
+  "action": "merged",
+  "note": "Competency and training matrix."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-D",
+  "new": "Annex F (HR-F05)",
+  "action": "merged",
+  "note": "EOC designation register."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-E",
+  "new": "2.11.2 and Annex F (HR-F04)",
+  "action": "merged",
+  "note": "Handover contents kept in the chapter and form."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-F",
+  "new": "2.20 and Annex L",
+  "action": "merged",
+  "note": "Validation issues."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-G",
+  "new": "SOP HR-01 (SOP Compendium)",
+  "action": "moved",
+  "note": "SOP written separately."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-H",
+  "new": "SOP HR-02 (SOP Compendium)",
+  "action": "moved",
+  "note": "SOP written separately."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-I",
+  "new": "SOP HR-03 (SOP Compendium)",
+  "action": "moved",
+  "note": "SOP written separately."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-J",
+  "new": "SOP HR-04 (SOP Compendium)",
+  "action": "moved",
+  "note": "SOP written separately."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-K",
+  "new": "SOP HR-05 (SOP Compendium)",
+  "action": "moved",
+  "note": "SOP written separately."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-L",
+  "new": "SOP HR-06 (SOP Compendium)",
+  "action": "moved",
+  "note": "SOP written separately."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-M",
+  "new": "SOP HR-07 (SOP Compendium)",
+  "action": "moved",
+  "note": "SOP written separately."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-N",
+  "new": "SOP HR-08 (SOP Compendium)",
+  "action": "moved",
+  "note": "SOP written separately."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-O",
+  "new": "Annex F (HR-F01)",
+  "action": "moved",
+  "note": "Form moved to the forms register."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-P",
+  "new": "Annex F (HR-F02)",
+  "action": "moved",
+  "note": "Form moved to the forms register."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-Q",
+  "new": "Annex F (HR-F03)",
+  "action": "moved",
+  "note": "Form moved to the forms register."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-R",
+  "new": "Annex F (HR-F04)",
+  "action": "moved",
+  "note": "Form moved to the forms register."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-S",
+  "new": "Annex F (HR-F05)",
+  "action": "moved",
+  "note": "Form moved to the forms register."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-T",
+  "new": "Annex F (HR-F06)",
+  "action": "moved",
+  "note": "Form moved to the forms register."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-U",
+  "new": "Annex F (HR-F07)",
+  "action": "moved",
+  "note": "Form moved to the forms register."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-V",
+  "new": "Annex F (HR-F08)",
+  "action": "moved",
+  "note": "Form moved to the forms register."
+ },
+ {
+  "chapter": "Chapter 2",
+  "old": "Annex 2-W",
+  "new": "2.1.3, 2.18.1, Annex A and Annex F",
+  "action": "merged",
+  "note": "SOP and form cross-reference absorbed by the registers."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Chapter at a Glance",
+  "new": "Chapter 3 at a Glance",
+  "action": "updated",
+  "note": "Recast in the common format with a standing row; workshop date corrected."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "1. Introduction and Assessment-Informed Rationale",
+  "new": "3.1.1, 3.1.4",
+  "action": "condensed",
+  "note": "Rationale cut to the purpose and a one-paragraph IAT baseline."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "2. Purpose and Intended Results",
+  "new": "3.1.1",
+  "action": "condensed",
+  "note": "Results kept as one list; the inclusion result moved to 3.15."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "3. Scope, Boundaries and Interfaces",
+  "new": "3.1.2, 3.1.3, 3.3, 3.17",
+  "action": "merged",
+  "note": "The mandate table repeated the ownership and RACI tables; the limits are kept."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "4. Legal, Policy and Methodological Framework",
+  "new": "3.2; 3.6.2; 3.6.3",
+  "action": "condensed",
+  "note": "Instrument table kept with status tags; source-verification findings placed where they are used."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "5. Systems-Thinking and TQM Operating Principles",
+  "new": "3.1.1, 3.4, 3.16",
+  "action": "condensed",
+  "note": "Working rules kept (provenance, uncertainty, decision use, mandates); theory left to the Introduction."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "6. Institutional Roles and Process Ownership",
+  "new": "3.3; 3.17",
+  "action": "updated",
+  "note": "Owners use the three-unit structure; contributors are in the RACI table."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "7. Risk Information Governance and Authoritative Hazard Data",
+  "new": "3.4",
+  "action": "kept",
+  "note": "Source and metadata table kept; the EO update cycle and the proposed shorter cycle added."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "8. Hazard Information Acquisition, Validation and Mapping",
+  "new": "3.5; SOP 3-01",
+  "action": "condensed",
+  "note": "The nine steps duplicated SOP 3-01; policy and use categories remain."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "9. Climate and Disaster Risk Assessment (CDRA)",
+  "new": "3.6; SOP 3-03",
+  "action": "condensed",
+  "note": "Stage table duplicated SOP 3-03; gaps and evidence are now two tables."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "10. Exposure, Vulnerability, Loss and Impact-chain Analysis",
+  "new": "3.7; 3.4.2",
+  "action": "condensed",
+  "note": "Content table kept; the privacy rule moved to data governance."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "11. Critical Facilities, Lifelines and Cascading-Failure Analysis",
+  "new": "3.8; SOP 3-04",
+  "action": "condensed",
+  "note": "Steps are in the SOP; minimum asset list, validation rule and priority criteria kept."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "12. Risk-Informed Planning and Investment Mainstreaming",
+  "new": "3.9; 3.10",
+  "action": "updated",
+  "note": "Plan status table, Ordinance No. 37 and the prevention and mitigation programmes added from the source set."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "13. Contingency Planning and Exercise Programme",
+  "new": "3.11",
+  "action": "updated",
+  "note": "Plan portfolio with status added; content table condensed; exercise rules kept."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "14. Public Service Continuity Planning (PSCP)",
+  "new": "3.13; SOP 3-07",
+  "action": "condensed",
+  "note": "Element table turned into text; the BIA rule kept; alternate EOC corrected to 'as needed'."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "15. Barangay DRRM Planning and Quality Assurance",
+  "new": "3.6.4; 3.14; SOP 3-08",
+  "action": "updated",
+  "note": "Crosswalk separated; Review Team under EO No. 2023-0085 added."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "16. Inclusive DRRM and Ecosystem-Based Risk Reduction",
+  "new": "3.15; SOP 3-09",
+  "action": "condensed",
+  "note": "Requirements kept; ecosystem reporting duty stated."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "17. Process Workflows and Decision Controls",
+  "new": "SOP Compendium (SOP 3-01 to 3-09)",
+  "action": "moved",
+  "note": "Step tables are rendered from data; the rule that a more specific official method prevails is in 3.1.3."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "18. Responsibility Assignment (RACI)",
+  "new": "3.17",
+  "action": "updated",
+  "note": "One accountable office per row; decision routes are in 3.3."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "19. Performance Monitoring, Records and Corrective Action",
+  "new": "3.18; 3.16",
+  "action": "condensed",
+  "note": "All nine performance areas kept."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "20. Priority Implementation and Validation Agenda",
+  "new": "3.19; 3.20",
+  "action": "updated",
+  "note": "Targets added from the IAT v1.7 action plan; open points separated."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "21. Conclusion",
+  "new": "-",
+  "action": "removed",
+  "note": "Repeated the purpose; the traceability principle is in 3.1.1."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "References",
+  "new": "Annex M",
+  "action": "moved",
+  "note": "References consolidated in the Reference Register."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-A Indicator-to-Process Traceability Matrix",
+  "new": "Annex J",
+  "action": "moved",
+  "note": "Consolidated assessment traceability."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-B Form 3-01 Risk Information and Map Request",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-C Form 3-02 Dataset Metadata and Quality Checklist",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-D Form 3-03 CDRA Hazard-Impact Scoping Matrix",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-E Form 3-04 CDRA Major Decision Area Register",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-F Form 3-05 Critical Facilities and Dependency Register",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-G Form 3-06 Contingency Plan Quality and Exercise Record",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-H Form 3-07 Essential Functions Inventory and BIA",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-I Form 3-08 Barangay DRRM Plan Review Status",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-J Form 3-09 DRR/CCA Project Screening",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-K Form 3-10 Consultation and Inclusion Validation Record",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-L Form 3-11 Corrective Action and Document Revision Register",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Form kept under its code."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-M Source and Methodology Register",
+  "new": "Annex M",
+  "action": "moved",
+  "note": "Merged with the Reference Register; edition checks stay in 3.2 and 3.19."
+ },
+ {
+  "chapter": "Chapter 3",
+  "old": "Annex 3-N Glossary of Terms Used in This Chapter",
+  "new": "Front matter glossary",
+  "action": "moved",
+  "note": "Terms needed for reading are defined at first use."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "1. Introduction and Assessment-Informed Rationale",
+  "new": "4.1; 4.3.1; 4.27; 4.28",
+  "action": "condensed",
+  "note": "Narrative and history cut; rationale tables became rules, the eight-stage chain and the gap summary."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "2. Purpose and Intended Results",
+  "new": "4.1; 4.5.1",
+  "action": "condensed",
+  "note": "Results became the operational objectives of the EOC."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "3. Scope, Application and Institutional Boundaries",
+  "new": "4.1; 4.5.1; 4.12; 4.13; 4.26",
+  "action": "merged",
+  "note": "Boundaries sit with the rule they limit; the four-section structure table was replaced by the three units."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "4. Legal, Policy and Operational Framework",
+  "new": "4.2; 4.5.2",
+  "action": "condensed",
+  "note": "Instruments kept in one table; Memorandum No. 131 rules moved to their own table."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "5. Systems-Thinking and TQM Principles for Early Warning and Response",
+  "new": "Introduction; 4.3; 4.15; 4.24",
+  "action": "removed",
+  "note": "Theory is held in the Introduction; its working controls are kept as rules here."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "6. Early Warning and Risk Communication Architecture",
+  "new": "4.3",
+  "action": "condensed",
+  "note": "Sources, verification, matrix, dissemination and last mile kept."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "7. Operational Readiness, Heightened Preparedness and Anticipatory Action",
+  "new": "4.4",
+  "action": "condensed",
+  "note": "Steps are in SOP 4-03; criteria kept."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "8. EOC Activation, Scaling and Deactivation",
+  "new": "4.7; 4.8",
+  "action": "updated",
+  "note": "Triggers of Memorandum No. 131 and scenario modules added."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "9. Incident Management and EOC–ICS Coordination",
+  "new": "4.13; 4.16",
+  "action": "updated",
+  "note": "Non-co-location, single request route and transfer rules added."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "10. Emergency Response and Protective Actions",
+  "new": "4.21; 4.22",
+  "action": "kept",
+  "note": "Safety content kept; family unity and management of the dead and missing added."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "11. Operational Records, Reporting and Data Protection",
+  "new": "4.15; 4.16; 4.17; 4.24",
+  "action": "condensed",
+  "note": "Split by use: information, rhythm, SitRep and records."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "12. Resource Coordination and External Assistance Interface",
+  "new": "4.18; 4.19",
+  "action": "condensed",
+  "note": "Steps are in SOP 4-07; authority limits kept."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "13. Transition, Demobilisation and Early Recovery Handover",
+  "new": "4.25",
+  "action": "kept",
+  "note": "Handover domains and owners kept."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "14. Standard Operating Procedures",
+  "new": "SOP Compendium",
+  "action": "moved",
+  "note": "SOP 4-01 to 4-09 are rendered from data with the overlay sops_ch4.json."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "15. Responsibility Assignment (RACI)",
+  "new": "4.26",
+  "action": "updated",
+  "note": "New unit names, one accountable office per row, separate legal column."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "16. Performance Monitoring, Quality Assurance and Corrective Action",
+  "new": "4.27",
+  "action": "condensed",
+  "note": "ICS interface and learning measures are held in SOP 4-05 and SOP 4-09; corrective action rules in Chapter 7."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "17. Implementation, Validation and Institutionalisation Priorities",
+  "new": "4.28; Chapter 8 (Part C interfaces)",
+  "action": "updated",
+  "note": "Targets taken from the IAT v1.7 action plan and Chapters 2 and 10."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "18. Forms, Registers and Annexes",
+  "new": "4.24; Annex F",
+  "action": "moved",
+  "note": "Form titles, users and layouts are in the Forms and Records Register."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "19. Relationship With Other Chapters",
+  "new": "4 at a Glance (Read With)",
+  "action": "condensed",
+  "note": "Cross-references appear where they apply."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "20. Conclusion",
+  "new": "None",
+  "action": "removed",
+  "note": "Narrative only; no rule lost."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "References",
+  "new": "ch4_refs.json; Annex M",
+  "action": "moved",
+  "note": "One Reference Register for the Manual."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "Validation and Source Control Register",
+  "new": "4.29; Annex L",
+  "action": "updated",
+  "note": "VR and OD numbers added; VR-012 (requirement mapping) is held in Annex J."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "Annex 4-A IAT and Master Requirements Traceability Register",
+  "new": "Annex J",
+  "action": "moved",
+  "note": "Rows are not repeated in the chapter."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "Annex 4-B EOC and Incident Coordination RACI With Legal Decision Authority",
+  "new": "4.20; 4.26",
+  "action": "merged",
+  "note": "Legal authority column is in the RACI and the decision table."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "Annex 4-C Hazard-Specific Warning and Activation Matrix Register",
+  "new": "Annex C",
+  "action": "moved",
+  "note": "Regional triggers stay reference only."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "Annex 4-D Gawad KALASAG CY 2026 Evidence Crosswalk",
+  "new": "Annex J",
+  "action": "moved",
+  "note": "Evidence crosswalk held with assessment traceability."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "Chapter 1, 6.3 Emergency Operations Center",
+  "new": "4.5 to 4.8; 4.12; 4.15.3",
+  "action": "moved",
+  "note": "EOC structure, levels, modules, clusters and Geo-COP now have one owner."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "Chapter 2, 10. EOC Staffing Interface and Operational Augmentation",
+  "new": "4.6.3; 4.9",
+  "action": "moved",
+  "note": "Incident-time staffing is here; employment, funding and pilot conditions stay in Chapter 2."
+ },
+ {
+  "chapter": "Chapter 4",
+  "old": "SOP 6-GIS-01 (proposed)",
+  "new": "SOP 4-10; 4.15.3",
+  "action": "moved",
+  "note": "Renumbered to the chapter that owns the EOC."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "1. Introduction and Assessment-Informed Rationale",
+  "new": "5.1, 5.3, 5.4",
+  "action": "condensed",
+  "note": "Theory cut; disasters, scores kept and the programmed-PPA table moved to annex5_extra.md; findings table replaced by the figure and five findings; design considerations absorbed by the topic sections."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "2. Purpose and Intended Results",
+  "new": "5.1, 5.15",
+  "action": "condensed",
+  "note": "Purpose kept; the intended results repeated later sections and now appear as measures."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "3. Scope, Application and Institutional Boundaries",
+  "new": "5.1.1–5.1.3",
+  "action": "condensed",
+  "note": "Lead-council rule set out as a table; authority table and three limits kept."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "4. Legal, Policy and Operational Framework",
+  "new": "5.2",
+  "action": "updated",
+  "note": "All instruments kept with their standing; City Ordinance No. 37, s. 1993 added; NDRRMF and DSWD cautions moved to 5.8 and 5.10."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "5. Systems-Thinking and TQM Principles for Recovery",
+  "new": "5.5–5.13",
+  "action": "removed",
+  "note": "Generic theory; each operating control is kept in the section that owns it."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "6. Pre-Disaster Recovery Planning",
+  "new": "5.5, 5.8",
+  "action": "condensed",
+  "note": "Financing options moved to their own section with the Chapter 6 interface."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "7. Damage, Loss and Needs Assessment",
+  "new": "5.6",
+  "action": "condensed",
+  "note": "Comparison table, decision rule, team and data standards kept."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "8. Rehabilitation and Recovery Programme",
+  "new": "5.7",
+  "action": "condensed",
+  "note": "Triggers, contents, phasing and approval route kept."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "9. Build Back Better",
+  "new": "5.9",
+  "action": "condensed",
+  "note": "Screening rule, criteria, limits, land use framework and resettlement safeguards kept."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "10. Sector Recovery Services",
+  "new": "5.10",
+  "action": "condensed",
+  "note": "Service table and referral pathway kept; consent and eligibility rules stated."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "11. Inclusion, Protection and Community Participation",
+  "new": "5.11",
+  "action": "updated",
+  "note": "Family-unity principle added from the controlling facts."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "12. Recovery Communication and Accountability",
+  "new": "5.12",
+  "action": "condensed",
+  "note": "Strategy table kept; feedback and grievance rules grouped."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "13. Recovery Monitoring, Tracking to Completion and Evaluation",
+  "new": "5.13, 5.15",
+  "action": "condensed",
+  "note": "Reporting intervals set out from SOP 5-07; MODE support reduced to two sentences."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "14. Standard Operating Procedures",
+  "new": "SOP Compendium",
+  "action": "moved",
+  "note": "SOPs 5-01 to 5-08 are rendered from data with the overlay; the chapter names each SOP where it applies."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "15. Responsibility Assignment (RACI)",
+  "new": "5.14",
+  "action": "merged",
+  "note": "Merged with Annex 5-B; one accountable owner per row."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "16. Performance Monitoring, Quality Assurance and Corrective Action",
+  "new": "5.15",
+  "action": "condensed",
+  "note": "All seven performance areas kept."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "17. Implementation, Validation and Institutionalisation Priorities",
+  "new": "5.16",
+  "action": "updated",
+  "note": "Targets added from the IAT Action Plan, the validation tracker and Chapter 8; passed date marked overdue."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "18. Forms, Registers and Annexes",
+  "new": "5.15, Annex F",
+  "action": "condensed",
+  "note": "Nine forms kept, with key fields in annex5_extra.md; annex list replaced by the new annex letters."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "19. Relationship With Other Chapters",
+  "new": "Chapter 5 at a Glance",
+  "action": "removed",
+  "note": "Links are stated where they apply."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "20. Conclusion",
+  "new": "5.1, 5.13.2",
+  "action": "removed",
+  "note": "Repeated earlier sections; the traceability rule is kept in 5.13.2."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "References",
+  "new": "Annex M",
+  "action": "moved",
+  "note": "Relied-on references are in ch5_refs.json."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "Validation and Source Control Register",
+  "new": "5.17",
+  "action": "updated",
+  "note": "VR and OD numbers added from the validation tracker; items on chapter cross-references and SOP renumbering are complete and closed."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "Annex 5-A. IAT and Master Requirements Traceability Register",
+  "new": "Annex J",
+  "action": "moved",
+  "note": "Consolidated assessment traceability; targets used in 5.16."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "Annex 5-B. Recovery RACI With Legal Decision Authority",
+  "new": "5.14",
+  "action": "merged",
+  "note": "Legal decision-maker is now a column of the chapter RACI."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "Annex 5-C. Pre-Disaster Recovery Framework Outline",
+  "new": "Annex G",
+  "action": "moved",
+  "note": "All 15 parts kept in annex5_extra.md."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "Annex 5-D. Recovery Monitoring Matrix Fields (REC-F06)",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "All nine field groups kept in annex5_extra.md."
+ },
+ {
+  "chapter": "Chapter 5",
+  "old": "Annex 5-E. Minimum Data for the Recovery Baseline",
+  "new": "Annex G",
+  "action": "moved",
+  "note": "All nine data elements kept in annex5_extra.md."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "1. Introduction and Assessment-Informed Rationale",
+  "new": "6.2",
+  "action": "condensed",
+  "note": "Findings table replaced by the score figure; findings used where they matter; full rows go to Annex J."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "2. Purpose and Intended Results",
+  "new": "6.1.1; 6.16",
+  "action": "condensed",
+  "note": "Ten intended results are carried by the measures table and topic rules."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "3. Scope, Application and Institutional Boundaries",
+  "new": "6.1.1; 6.1.2",
+  "action": "condensed",
+  "note": "Cross-chapter table became a list; legal holders table kept."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "4. Legal, Policy and Operational Framework",
+  "new": "6.3",
+  "action": "updated",
+  "note": "Memorandum No. 131 added; verify flags moved into the table; GPPB Circular No. 08-2026 marked not an authority."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "5. Systems Thinking and TQM Principles for DRRM Finance and Resources",
+  "new": "6.1.2; 6.6; 6.13",
+  "action": "condensed",
+  "note": "Theory cut; plan-to-proof chain, separation of duties and audit findings kept as rules."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "6. LDRRMF Planning and Allocation",
+  "new": "6.4",
+  "action": "updated",
+  "note": "Funding windows and the 2022 thematic split added."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "7. Budget Execution, Utilisation and Disclosure",
+  "new": "6.6",
+  "action": "kept",
+  "note": "Rules and formulas unchanged."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "8. Special Trust Fund Management",
+  "new": "6.7",
+  "action": "kept",
+  "note": "Five-year rule, ledger and approval route unchanged."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "9. Quick Response Fund",
+  "new": "6.8",
+  "action": "updated",
+  "note": "Gap between automatic lifting and a State of Calamity stated."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "10. Anticipatory Action Financing Under RA 12287",
+  "new": "6.9",
+  "action": "updated",
+  "note": "Checked against the IRR; President's approval, CSWDO custody and early-preparedness funding added."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "11. Procurement for DRRM",
+  "new": "6.10",
+  "action": "kept",
+  "note": "Grounds and conditions unchanged."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "12. Donations and External Assistance",
+  "new": "6.11",
+  "action": "kept",
+  "note": "All seven rules kept."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "13. Resource Management and Prepositioned Stocks",
+  "new": "6.12",
+  "action": "updated",
+  "note": "Seven storage sites named from the 10-Year Plan; equipment duty moved to the field unit."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "14. Property and Asset Accountability",
+  "new": "6.13",
+  "action": "kept",
+  "note": "Rules unchanged."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "15. Risk Financing and Insurance",
+  "new": "6.14",
+  "action": "updated",
+  "note": "New four-layer figure used."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "16. Standard Operating Procedures",
+  "new": "SOP Compendium",
+  "action": "moved",
+  "note": "SOP 6-01 to 6-12 are rendered from data with this chapter's overlay."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "17. Responsibility Assignment (RACI)",
+  "new": "6.15",
+  "action": "updated",
+  "note": "One A per row; legal decision-maker has its own column; field unit added."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "18. Performance Monitoring, Quality Assurance and Corrective Action",
+  "new": "6.16; 6.18",
+  "action": "condensed",
+  "note": "Measures kept; legal readings moved to Points for Validation."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "19. Implementation, Validation and Institutionalisation Priorities",
+  "new": "6.17; 6.16",
+  "action": "updated",
+  "note": "Targets tied to the past workshop marked overdue."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "20. Forms, Registers and Annexes",
+  "new": "Annex F; 6.16",
+  "action": "moved",
+  "note": "Forms table is in annex6_extra.md."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "21. Relationship With Other Chapters",
+  "new": "6.1.1; glance table",
+  "action": "merged",
+  "note": "Links reduced to a list."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "22. Concluding Notes",
+  "new": "6.16",
+  "action": "removed",
+  "note": "Only the exercise condition for SOPs 6-04, 6-05 and 6-11 was operative; it is kept."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "References",
+  "new": "Annex M (ch6_refs.json)",
+  "action": "moved",
+  "note": "Chapters carry no reference list."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "Annex 6-A. IAT and Master Requirements Traceability",
+  "new": "Annex J",
+  "action": "moved",
+  "note": "Owned by the consolidated traceability annex; not rewritten here."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "Annex 6-B. Pre-Audit Checklist for DRRM Transactions",
+  "new": "Annex G",
+  "action": "moved",
+  "note": "Full 17 checks in annex6_extra.md."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "Annex 6-C. Anticipatory Action Funding Pathway and Tranche Worksheet",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Full pathway and worksheet in annex6_extra.md."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "Annex 6-D. Prepositioned Stock Planning Worksheet",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Full worksheet in annex6_extra.md; unit note added to line d."
+ },
+ {
+  "chapter": "Chapter 6",
+  "old": "Validation and Source Control Register",
+  "new": "6.3; 6.18",
+  "action": "merged",
+  "note": "Every verify flag is in the legal table or Points for Validation."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "Chapter at a Glance",
+  "new": "Chapter opening table",
+  "action": "updated",
+  "note": "New format, new unit names and status tags."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "1. Introduction and Assessment-Informed Rationale",
+  "new": "7.3",
+  "action": "condensed",
+  "note": "The score table is replaced by the indicator figure; detail goes to Annex J."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "1.1 What the Records Show",
+  "new": "7.2; 7.3; 7.4.1",
+  "action": "condensed",
+  "note": "Mandates moved to the legal table; findings kept in three points."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "1.2 Design Considerations",
+  "new": "7.4.4; 7.5; 7.7; 7.10",
+  "action": "merged",
+  "note": "Each principle now appears as a rule where it applies."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "2. Purpose and Intended Results",
+  "new": "7.1; 7.14",
+  "action": "merged",
+  "note": "Intended results repeat the performance measures."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "3. Scope, Application and Institutional Boundaries",
+  "new": "7.1; 7.13",
+  "action": "condensed",
+  "note": "Role table merged with the RACI."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "4. Legal, Policy and Operational Framework",
+  "new": "7.2",
+  "action": "updated",
+  "note": "Status tags, the plan’s adopting resolutions and the DILG memorandum number added."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "5. Systems Thinking and the Learning Cycle",
+  "new": "7.3; 7.6; 7.7.1",
+  "action": "condensed",
+  "note": "Theory cut to one paragraph; source figure replaced by a table."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "6. Monitoring and Evaluation of the LDRRMP",
+  "new": "7.4",
+  "action": "updated",
+  "note": "Products corrected against Table 34 of the 10-Year Plan; governance measures added."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "7. The Institutional Assessment Cycle",
+  "new": "7.5",
+  "action": "condensed",
+  "note": "All scoring rules and formulas kept; cycle figure replaced by text."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "8. After-Action Reviews and Exercise Evaluation",
+  "new": "7.6",
+  "action": "kept",
+  "note": "All triggers and timings kept."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "9. Corrective and Preventive Action Management",
+  "new": "7.7",
+  "action": "merged",
+  "note": "Now also holds Chapter 1 CAPA rules, fields and GOV-10."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "10. Compliance Reporting and the Reporting Calendar",
+  "new": "7.8",
+  "action": "updated",
+  "note": "Status column and event-driven rules added; IRR text checked."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "11. Knowledge Management",
+  "new": "7.9",
+  "action": "condensed",
+  "note": "Manual revision rules moved to their own section."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "11.3 Lessons Register and Manual Revision",
+  "new": "7.9.3; 7.12",
+  "action": "moved",
+  "note": "Manual review, correction and re-issue is now a full section."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "12. Protection of DRRM Data",
+  "new": "7.10",
+  "action": "kept",
+  "note": "All seven controls kept; Chapter 1 information classes added."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "13. Management Review and Performance Reporting",
+  "new": "7.11; 7.4.5",
+  "action": "merged",
+  "note": "Governance indicators (GOV-09) and the three assurance tests from Chapter 1 added."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "14. Standard Operating Procedures",
+  "new": "SOP Compendium, SOP 7-01 to SOP 7-09",
+  "action": "moved",
+  "note": "Steps are rendered from data; corrections are in the overlay."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "15. Responsibility Assignment (RACI)",
+  "new": "7.13",
+  "action": "updated",
+  "note": "Legal decision-maker column added."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "16. Performance Monitoring, Quality Assurance and Corrective Action",
+  "new": "7.14",
+  "action": "kept",
+  "note": "All ten measures kept."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "17. Implementation, Validation and Institutionalisation Priorities",
+  "new": "7.15",
+  "action": "updated",
+  "note": "All ten actions kept; past dates marked overdue."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "18. Forms, Registers and Annexes",
+  "new": "7.14; Annex F",
+  "action": "moved",
+  "note": "The form list goes to Annex F."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "19. Relationship With Other Chapters",
+  "new": "7.1 and the opening table",
+  "action": "condensed",
+  "note": "Links reduced to the owning chapters."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "20. Concluding Notes",
+  "new": "None",
+  "action": "removed",
+  "note": "Motivational text; open conditions are in 7.15 and 7.16."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "References",
+  "new": "Annex M",
+  "action": "moved",
+  "note": "Listed in ch7_refs.json."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "Annex 7-A. IAT and Master Requirements Traceability",
+  "new": "Annex J",
+  "action": "moved",
+  "note": "Handled by the consolidated traceability annex."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "Annex 7-B. LDRRMP M&E Matrix Template",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Full content kept."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "Annex 7-C. After-Action Review Report Outline",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Full content kept."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "Annex 7-D. Post-Declaration (45-Day) Report Outline",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Full content kept, with status tags."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "Annex 7-E. Disaster Event and Loss Database Fields",
+  "new": "Annex F",
+  "action": "moved",
+  "note": "Full content kept."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "Validation and Source Control Register",
+  "new": "7.16",
+  "action": "updated",
+  "note": "Items carry VR-046 to VR-051 and OD-14 from the validation tracker."
+ },
+ {
+  "chapter": "Chapter 7",
+  "old": "Chapter 1, sections 7.7, 9.4 and 9.5; GOV-09 and GOV-10",
+  "new": "7.4.5; 7.7; 7.11",
+  "action": "merged",
+  "note": "Moved here as instructed; Chapter 1 should only point to this chapter."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "Chapter at a Glance",
+  "new": "ch8-glance",
+  "action": "updated",
+  "note": "Rewritten to the Draft 2.0 skeleton."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "Reading Note",
+  "new": "8.1.3",
+  "action": "kept",
+  "note": "Now the legal-limit callout."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "1. Introduction and Assessment-Informed Rationale",
+  "new": "8.1.2; 8.2.1",
+  "action": "condensed",
+  "note": "Scope and Part C baseline kept; the baseline table is replaced by the figure and Annex J."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "1.1 What the Records Show",
+  "new": "8.4.4; 8.5",
+  "action": "moved",
+  "note": "Inter-LGU assistance and existing instruments are listed where they apply."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "1.2 Design Considerations",
+  "new": "8.1.5",
+  "action": "merged",
+  "note": "Merged with the partnership principles."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "2. Purpose and Intended Results",
+  "new": "8.1.1",
+  "action": "kept",
+  "note": "All eight results kept."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "3. Scope, Application and Institutional Boundaries",
+  "new": "8.1.2; 8.1.3",
+  "action": "condensed",
+  "note": "Pointer table became a list; the authority table is kept."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "4. Legal, Policy and Operational Framework",
+  "new": "8.1.4; 8.5; 8.15",
+  "action": "condensed",
+  "note": "National instruments in one table, local ones in another; citation conflict moved to validation."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "5. Systems Thinking and Partnership Principles",
+  "new": "8.1.5; 8.9",
+  "action": "merged",
+  "note": "Theory cut; principles and the accountability rule kept."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "6. Interface Governance With City Offices (Part C)",
+  "new": "8.2",
+  "action": "kept",
+  "note": "All 15 interfaces, lead offices and priorities kept; scores are in the figure."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "7. Vertical Coordination: Province, Region and National Agencies",
+  "new": "8.3",
+  "action": "kept",
+  "note": "Partner table and request route kept."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "8. Horizontal Coordination: Mutual Aid With Other LGUs",
+  "new": "8.4",
+  "action": "kept",
+  "note": "All agreement elements kept; exercise lead assigned to the new unit."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "9. Private Sector and Utilities",
+  "new": "8.6",
+  "action": "condensed",
+  "note": "Partner table and fair-dealing rules kept."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "10. Civil Society, Volunteers, Faith-Based and Humanitarian Organisations",
+  "new": "8.7",
+  "action": "condensed",
+  "note": "Rules kept; volunteer programme detail points to Chapter 9."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "11. Academe, Science and Development Partners",
+  "new": "8.8",
+  "action": "condensed",
+  "note": "Partners and data-sharing rule kept."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "12. Communities and Accountability to Affected People",
+  "new": "8.9",
+  "action": "updated",
+  "note": "Family unity principle added from the Draft 2.0 controlling facts."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "13. The Partner Register and the Partnership Lifecycle",
+  "new": "8.10",
+  "action": "condensed",
+  "note": "Lifecycle figure replaced by text; register fields kept."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "14. Standard Operating Procedures",
+  "new": "SOP Compendium (SOPs 8-01 to 8-08)",
+  "action": "moved",
+  "note": "Step tables are rendered from data; corrections are in sops_ch8.json."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "15. Responsibility Assignment (RACI)",
+  "new": "8.12",
+  "action": "updated",
+  "note": "One A per row; legal decision-maker in its own column; new unit names."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "16. Performance Monitoring, Quality Assurance and Corrective Action",
+  "new": "8.13",
+  "action": "kept",
+  "note": "All eight measures kept."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "17. Implementation, Validation and Institutionalisation Priorities",
+  "new": "8.14",
+  "action": "updated",
+  "note": "Nine actions kept; the passed target is marked overdue."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "18. Forms, Registers and Annexes",
+  "new": "8.13; Annex F",
+  "action": "kept",
+  "note": "Seven form codes kept."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "19. Relationship With Other Chapters",
+  "new": "8.1.2",
+  "action": "condensed",
+  "note": "Reduced to the boundary list."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "20. Concluding Notes",
+  "new": "—",
+  "action": "removed",
+  "note": "Closing narrative; its open conditions are priorities 1, 4, 5 and 8."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "References",
+  "new": "ch8_refs.json; Annex M",
+  "action": "moved",
+  "note": "Master reference register."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "Annex 8-A. IAT and Master Requirements Traceability",
+  "new": "Annex J",
+  "action": "moved",
+  "note": "Consolidated assessment traceability; not rewritten here."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "Annex 8-B. Model Outline of a Technical Mutual Aid Agreement",
+  "new": "Annex I (annex8_extra.md)",
+  "action": "moved",
+  "note": "Moved in full."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "Annex 8-C. Model Outline of a Part C Interface Agreement",
+  "new": "Annex I (annex8_extra.md)",
+  "action": "moved",
+  "note": "Moved in full."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "Annex 8-D. Agenda of the Annual Partner Forum",
+  "new": "Annex I (annex8_extra.md)",
+  "action": "moved",
+  "note": "Moved in full."
+ },
+ {
+  "chapter": "Chapter 8",
+  "old": "Validation and Source Control Register",
+  "new": "8.15",
+  "action": "merged",
+  "note": "Open items became points for validation."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "Chapter at a Glance",
+  "new": "ch9-glance",
+  "action": "updated",
+  "note": "Rewritten to the Draft 2.0 skeleton."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "1. Introduction and Assessment-Informed Rationale",
+  "new": "9.1.4",
+  "action": "condensed",
+  "note": "Baseline kept as one paragraph and the score figure; indicator rows go to Annex J."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "1.1 What the Records Show",
+  "new": "9.1.3; 9.3.2; 9.6; 9.7",
+  "action": "moved",
+  "note": "Instruments and planned activities are cited where they apply."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "1.2 Design Considerations",
+  "new": "9.1.5; 9.2.1; 9.3.3; 9.4",
+  "action": "merged",
+  "note": "Principles became rules in the topic sections."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "2. Purpose and Intended Results",
+  "new": "9.1.1",
+  "action": "kept",
+  "note": "All eight results kept."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "3. Scope, Application and Institutional Boundaries",
+  "new": "9.1.2",
+  "action": "condensed",
+  "note": "Pointer table became a list; mandate boundaries kept."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "4. Legal, Policy and Operational Framework",
+  "new": "9.1.3",
+  "action": "updated",
+  "note": "Status tags added; volunteer resolutions and EO 2023-0085 added from the records section."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "5. Systems Thinking: Capacity as a Stock",
+  "new": "9.1.5",
+  "action": "condensed",
+  "note": "One paragraph and the figure."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "6. Public Awareness and Risk Communication",
+  "new": "9.2",
+  "action": "kept",
+  "note": "Channels, language, plan and anticipatory-action messaging kept; family unity message added."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "7. The City DRRM Training Programme",
+  "new": "9.3",
+  "action": "updated",
+  "note": "One plan kept; work divided between the two units."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "8. Drills and Exercises",
+  "new": "9.4",
+  "action": "updated",
+  "note": "Lead moved to the Operations, Training and Field Monitoring Unit; frequencies kept."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "9. Barangay and Community Resilience",
+  "new": "9.5",
+  "action": "kept",
+  "note": "Tiers, 12-hour check and BHERT rules kept."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "10. Volunteers",
+  "new": "9.6",
+  "action": "condensed",
+  "note": "Deployment rules listed; insurance evidence shown as records not obtained."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "11. Evacuation Centres, Schools, Hospitals and Inclusion",
+  "new": "9.7",
+  "action": "updated",
+  "note": "Family unity rule added; standards and priorities kept."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "12. MODE Support",
+  "new": "9.9",
+  "action": "condensed",
+  "note": "Platform limits and access rule kept."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "13. Standard Operating Procedures",
+  "new": "SOP Compendium (SOPs 9-01 to 9-09)",
+  "action": "moved",
+  "note": "Step tables are rendered from data; corrections are in sops_ch9.json."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "14. Responsibility Assignment (RACI)",
+  "new": "9.8",
+  "action": "updated",
+  "note": "One A per row; legal decision-maker in its own column; training split into three rows."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "15. Performance Monitoring, Quality Assurance and Corrective Action",
+  "new": "9.9",
+  "action": "kept",
+  "note": "All ten measures kept."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "16. Implementation, Validation and Institutionalisation Priorities",
+  "new": "9.10",
+  "action": "updated",
+  "note": "Nine actions kept; the passed target is marked overdue."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "17. Forms, Registers and Annexes",
+  "new": "9.9; Annex F",
+  "action": "kept",
+  "note": "Nine form codes kept."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "18. Relationship With Other Chapters",
+  "new": "9.1.2",
+  "action": "condensed",
+  "note": "Reduced to the boundary list."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "19. Concluding Notes",
+  "new": "—",
+  "action": "removed",
+  "note": "Closing narrative; its open conditions are priorities 2, 3 and 4."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "References",
+  "new": "ch9_refs.json; Annex M",
+  "action": "moved",
+  "note": "Master reference register."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "Annex 9-A. IAT and Master Requirements Traceability",
+  "new": "Annex J",
+  "action": "moved",
+  "note": "Consolidated assessment traceability; not rewritten here."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "Annex 9-B. Competency Matrix by Target Group",
+  "new": "Annex F (annex9_extra.md)",
+  "action": "moved",
+  "note": "Moved in full."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "Annex 9-C. Exercise Plan Outline",
+  "new": "Annex F (annex9_extra.md)",
+  "action": "moved",
+  "note": "Moved in full."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "Annex 9-D. Evacuation Centre Audit Checklist",
+  "new": "Annex G (annex9_extra.md)",
+  "action": "moved",
+  "note": "Moved in full, with a family unity note."
+ },
+ {
+  "chapter": "Chapter 9",
+  "old": "Validation and Source Control Register",
+  "new": "9.11",
+  "action": "merged",
+  "note": "Open items became points for validation."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "1. Introduction and Assessment-Informed Rationale",
+  "new": "10.2.1",
+  "action": "condensed",
+  "note": "Findings table became a list beside the score figure; motivational text removed."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "1.1 What the Records Show",
+  "new": "10.2.1; 10.5",
+  "action": "merged",
+  "note": "Record facts joined to the findings; platform facts moved to digital continuity."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "1.2 Design Considerations",
+  "new": "10.3; 10.6",
+  "action": "condensed",
+  "note": "Six considerations became four rules and the recognition rule."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "2. Purpose and Intended Results",
+  "new": "10.1",
+  "action": "condensed",
+  "note": "Seven results kept; alternate EOC result restated as continuity of EOC functions."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "3. Scope, Application and Institutional Boundaries",
+  "new": "10.1",
+  "action": "merged",
+  "note": "Ownership of subjects and boundaries kept in the scope text."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "4. Legal, Policy and Operational Framework",
+  "new": "10.2.2",
+  "action": "updated",
+  "note": "Status tags added; Memorandum No. 131 Sec. 9.1.6 stated."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "5. Institutional Sustainability",
+  "new": "10.3",
+  "action": "updated",
+  "note": "Three working units replace the earlier unit names; Acting Department Head stated."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "6. Continuity of Operations",
+  "new": "10.4",
+  "action": "updated",
+  "note": "Alternate EOC is optional; continuity test added where none is designated."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "7. Digital Continuity and Information Security",
+  "new": "10.5",
+  "action": "condensed",
+  "note": "All ten controls kept; map file store added from the current runbook."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "8. Recognition Systems",
+  "new": "10.6",
+  "action": "condensed",
+  "note": "Requirements, weights, tiers and dates kept."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "9. Deep Resilience: Beyond Compliance",
+  "new": "10.7",
+  "action": "condensed",
+  "note": "Roadmap figure replaced by a table of the same three horizons."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "10. Stewardship and Handover of the Manual and MODE",
+  "new": "10.8",
+  "action": "merged",
+  "note": "Joined with the custody text of the Introduction."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "11. Standard Operating Procedures",
+  "new": "SOP Compendium, SOP 10-01 to 10-07",
+  "action": "moved",
+  "note": "Steps are rendered from data in the Compendium."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "12. Responsibility Assignment (RACI)",
+  "new": "10.9",
+  "action": "updated",
+  "note": "Legal decision-maker has its own column; one A per row."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "13. Performance Monitoring, Quality Assurance and Corrective Action",
+  "new": "10.10",
+  "action": "kept",
+  "note": "All nine measures kept."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "14. Implementation, Validation and Institutionalisation Priorities",
+  "new": "10.11",
+  "action": "updated",
+  "note": "Ten actions kept; alternate EOC action became a decision; overdue date marked."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "15. Forms, Registers and Annexes",
+  "new": "10.10; Annex F",
+  "action": "merged",
+  "note": "Form list kept; forms in Annex F."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "16. Relationship With Other Chapters",
+  "new": "10.1",
+  "action": "merged",
+  "note": "Links stated in the scope text and the glance table."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "17. Concluding Notes for Chapter 10 and the Manual",
+  "new": "10.11",
+  "action": "condensed",
+  "note": "Conditions for leaving draft status kept; closing prose removed."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "References",
+  "new": "Annex M; ch10_refs.json",
+  "action": "moved",
+  "note": "One reference register for the Manual."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "Annex 10-A. IAT and Master Requirements Traceability",
+  "new": "Annex J",
+  "action": "moved",
+  "note": "Handled in the consolidated traceability."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "Annex 10-B. Gawad KALASAG Criteria and IAT Crosswalk",
+  "new": "Annex J (annex10_extra.md)",
+  "action": "moved",
+  "note": "Copied in full."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "Annex 10-C. Leadership Transition Pack Contents",
+  "new": "Annex G (annex10_extra.md)",
+  "action": "moved",
+  "note": "Copied in full."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "Annex 10-D. Stewardship and Handover Checklist",
+  "new": "Annex G (annex10_extra.md)",
+  "action": "moved",
+  "note": "Copied in full with the new unit names."
+ },
+ {
+  "chapter": "Chapter 10",
+  "old": "Validation and Source Control Register",
+  "new": "10.12",
+  "action": "merged",
+  "note": "Open items became points for validation."
+ }
+]
