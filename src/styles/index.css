@@ -42,6 +42,11 @@
   .prose-doc blockquote { @apply my-3 border-l-4 border-accent pl-3 text-muted; }
   .prose-doc table { @apply my-3 w-full border-collapse text-sm; }
   .prose-doc th, .prose-doc td { @apply border border-line px-2 py-1 text-left align-top; }
+  /* 1.38.0: on phones a wide table scrolls inside itself, so the text never runs past the screen edge. */
+  @media (max-width: 1023px) {
+    .manual-text table { @apply block overflow-x-auto; }
+    .manual-text th, .manual-text td { overflow-wrap: break-word; min-width: 5.5rem; }
+  }
   .prose-doc img { @apply my-4 h-auto max-w-full rounded-control border border-line bg-white; }
   .ics-learn .lgrid { @apply my-3 grid gap-3 sm:grid-cols-2; }
   .ics-learn .pillar { @apply rounded-control border border-line bg-surface p-3; }

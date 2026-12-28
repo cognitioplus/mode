@@ -262,7 +262,7 @@ Barangays are grouped into three support tiers [P] (Figure 9.4). The CDRRMC sets
 
 ![Flow diagram. BDRRMC functionality is assessed across all 85 barangays using Listo si KAP and CAP-F06. Barangays then fall into three tiers. Higher functioning: peer mentors for neighbouring barangays with light-touch support. Moderately functioning: targeted training, plan and drill support and a follow-up visit. Low functioning: a priority package of BDRRMP review, training, drill and equipment check with quarterly visits. All tiers lead to re-assessment the next year, where welfare-check time and drill results show change. Low-functioning barangays and those with the highest exposure are served first.](/library/moo-consolidated/fig-99.webp)
 
-The six barangay clusters D1 to D6 of Chapter 4 [P] may be used to group visits, training and peer mentoring. They do not change the tiers.
+The six barangay clusters D1 to D6 of Chapter 4 [E] may be used to group visits, training and peer mentoring. They do not change the tiers.
 
 ### 9.5.2 Accounting for Residents Within 12 Hours
 

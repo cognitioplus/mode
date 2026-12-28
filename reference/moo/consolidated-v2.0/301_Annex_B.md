@@ -56,7 +56,7 @@ Table B.1 lists the 36 EOC positions **[P]**: 25 seats a shift at Red and 11 clu
 
 ## B.3 Barangays Served by Each Liaison Desk
 
-Table B.2 lists the 85 barangays by desk. The groups follow the six districts of the City Social Welfare and Development Office **[E]**; their use for the EOC desks is **[P]**. The CDRRMO Head and the CSWDO confirm the list before the desks open.
+Table B.2 lists the 85 barangays by desk. The clusters are the six districts of the City Social Welfare and Development Office, already used as one catchment area each for services, like a service delivery network **[E]**. Seating one EOC desk for each cluster is **[P]**.
 
 **Table B.2**
 
@@ -72,7 +72,7 @@ Table B.2 lists the 85 barangays by desk. The groups follow the six districts of
 | D5 | 18 | Alta Vista, Bayog, Cabulihan, Cagbuhangin, Catmon, Concepcion, Don Potenciano Larrazabal, Guintigui-an, Hibunawon, Juaton, Kadaohan, Labrador, Matica-a, Monterico, Nasunogan, Sabang Bao, San Jose, Valencia |
 | D6 | 12 | Bagong Buhay, Barangay East, Barangay North, Barangay South, Barangay West, Cogon Combado, Don Felipe Larrazabal, Donghol, Doña Feliza Z. Mejia, Mahayag, Patag, San Isidro |
 
-*Note.* Source: CSWD district list ("DISTRICT Clusters"), as encoded in the MODE migration of 23 November 2026. Spelling follows the Philippine Standard Geographic Code list held in MODE.
+*Note.* Source: CSWD district list ("DISTRICT Clusters"), as encoded in the MODE migration of 23 November 2026. The basis of the clustering was confirmed by the lead consultant on 28 December 2026. Spelling follows the Philippine Standard Geographic Code list held in MODE.
 
 ## B.4 Staffing Sources and Controls
 

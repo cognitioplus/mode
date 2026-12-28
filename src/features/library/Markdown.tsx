@@ -25,7 +25,8 @@ export function Markdown({ source }: { source: string }) {
   const html = useMemo(() => {
     const clean = DOMPurify.sanitize(marked.parse(source, { async: false, gfm: true, breaks: false }) as string);
     // Uploaded figures: keep their path in data-mf and load them below (after sanitizing, so nothing new can run).
-    return clean.split(FIG).join('data-mf="');
+    // Tables scroll sideways on phones (index.css), so they take keyboard focus.
+    return clean.split(FIG).join('data-mf="').split('<table>').join('<table tabindex="0">');
   }, [source]);
   useEffect(() => {
     const urls: string[] = [];
@@ -40,5 +41,5 @@ export function Markdown({ source }: { source: string }) {
     }
     return () => { live = false; urls.forEach((u) => URL.revokeObjectURL(u)); };
   }, [html]);
-  return <div ref={box} className="prose-doc" dangerouslySetInnerHTML={{ __html: html }} />;
+  return <div ref={box} className="prose-doc manual-text" dangerouslySetInnerHTML={{ __html: html }} />;
 }

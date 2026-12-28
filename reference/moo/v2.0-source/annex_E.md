@@ -272,7 +272,7 @@ Print one sheet for each seat and keep the set in the EOC. The person seated fol
 | Item | Entry |
 |---|---|
 | Reports To | Situation Unit during activation; Research and Planning Unit in normal operations. [P] |
-| Staffing Source | Proposed barangay cluster coordinators, one desk for each of the six barangay clusters D1 to D6. Pilot in D1 and D3, June to November 2027. [P] |
+| Staffing Source | Proposed barangay cluster coordinators, one desk for each of the six barangay clusters D1 to D6 (CSWD districts). Pilot in D1 and D3, June to November 2027. [P] |
 | On Arrival | Get the list of barangays in the cluster and their contacts and alternates.<br>Test contact with each barangay. The D1 desk must be able to use radio or satellite, because D1 can be cut off.<br>Note the last report received from each barangay. |
 | Each Shift | Confirm that each barangay received and acknowledged warnings and instructions.<br>Collect barangay reports before the internal cut-off. Mark barangays that have not reported.<br>Pass needs and requests to Logistics or the responsible cluster desk.<br>Advise the barangay on procedure and give feedback on requests.<br>Flag isolation, families still in danger areas and gaps in help for persons who need assistance. |
 | Hands Over | Barangays not reached and the channel tried.<br>Reports missing and requests open, by barangay. |

@@ -1257,3 +1257,6 @@ def write_sql(o):
 
 if __name__ == '__main__':
     main()
+    # 1.38.0: reference.json was just rewritten from the workbooks; put Consolidated Draft 2.0 back (parts 43a onward).
+    import library_manual_v2
+    library_manual_v2.main()

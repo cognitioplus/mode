@@ -36,7 +36,7 @@ def group_of(s):
 
 
 def sop_md(s, heading='###'):
-    rows1 = [('1', 'Identifier', f"SOP {s['id']}" + (f". MODE template {s['mode']}" if s.get('mode') else '')), ('2', 'Purpose', s['purpose']), ('3', 'Scope', s['scope']),
+    rows1 = [('1', 'Identifier', f"SOP {s['id']}" + (f". MODE template: {s['mode']}" if s.get('mode') else '')), ('2', 'Purpose', s['purpose']), ('3', 'Scope', s['scope']),
              ('4', 'Authority and References', s['authority'] + (f"<br>Read with: {s['crossrefs']}" if s.get('crossrefs') else '')), ('5', 'Responsible Office or Position', s['owner']),
              ('6', 'Trigger', s['trigger']), ('7', 'Inputs and Resources', s['inputs'])]
     rows2 = [('9', 'Decision and Escalation Points', s['decision']), ('10', 'Required Documentation', s['records']), ('11', 'Outputs and Reporting', s['outputs']),

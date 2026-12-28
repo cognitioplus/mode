@@ -79,7 +79,7 @@ Three rules apply throughout:
 
 ## 0.2 Ormoc and Its Risk Context
 
-Ormoc is an independent component city in the Province of Leyte, Eastern Visayas (Region VIII). It has 85 barangays in the Philippine Standard Geographic Code (PSGC) of the Philippine Statistics Authority. Older plans and records count 110 barangays. Where an older source is used, state the count and convert it, so that trends and coverage are not compared on different units.
+Ormoc is an independent component city in the Province of Leyte, Eastern Visayas (Region VIII). It has 85 barangays in the Philippine Standard Geographic Code (PSGC) of the Philippine Statistics Authority. Older plans and records use the count from before the 2022 merger. Where an older source is used, state the count and convert it, so that trends and coverage are not compared on different units.
 
 Table 0.3 lists the hazards that this Manual covers and the events that shaped the City's experience.
 
